@@ -1,0 +1,458 @@
+# ADASKET Whitepaper
+
+**The Cardano Market: invest in Cardano projects and get things built**
+
+> **Status:** Draft v0.1, for community feedback. Not final.
+> **Date:** December 2026
+> **Network:** Cardano mainnet (Layer 1)
+> **License:** TBD (intended: open source)
+
+Items marked **[TBD]** are open decisions. Feedback is welcome through GitHub Issues.
+
+---
+
+## Contents
+
+1. [Summary](#1-summary)
+2. [The Problem](#2-the-problem)
+3. [The Vision: The Cardano Market](#3-the-vision-the-cardano-market)
+4. [Design Principles](#4-design-principles)
+5. [Phase 1: The Cardano Top 5 Index](#5-phase-1-the-cardano-top-5-index)
+6. [Phase 2: Build Your Own Basket](#6-phase-2-build-your-own-basket)
+7. [Phase 3: The Marketplace](#7-phase-3-the-marketplace)
+8. [Phase 4: Go Public (Milestone-Protected Project Funding)](#8-phase-4-go-public-milestone-protected-project-funding)
+9. [Technical Architecture](#9-technical-architecture)
+10. [Security](#10-security)
+11. [Fees and Sustainability](#11-fees-and-sustainability)
+12. [Governance and Upgrades](#12-governance-and-upgrades)
+13. [Market Context](#13-market-context)
+14. [Lessons From Earlier Attempts](#14-lessons-from-earlier-attempts)
+15. [Roadmap](#15-roadmap)
+16. [Risks](#16-risks)
+17. [Open Questions](#17-open-questions)
+18. [Glossary](#18-glossary)
+19. [References](#19-references)
+
+---
+
+## 1. Summary
+
+ADASKET is a crypto-only, non-custodial investment platform built directly on Cardano.
+
+It lets anyone with a Cardano wallet:
+
+- **Invest in the Cardano ecosystem with one token** through a rules-based index of leading Cardano projects, with ADA staking rewards built in.
+- **Build their own basket** from the Cardano tokens they already hold.
+- **Discover and research projects** through clear profiles and public listing standards.
+- **Fund new Cardano projects** through milestone-protected escrow, where a builder receives each tranche only after delivering the matching milestone.
+
+There is no fiat anywhere in the platform. Everything is crypto. In this document, **"real money" means real crypto on Cardano mainnet**, and **"test money" means worthless testnet tokens** used during development.
+
+Users keep control of their funds at all times. Withdrawals must always work, even if the ADASKET team, website or servers disappear.
+
+---
+
+## 2. The Problem
+
+### 2.1 Builders can't get funded
+
+Funding for Cardano builders is shrinking and getting harder to win:
+
+- Project Catalyst's 2026 pilot selected 12 projects from 117 applications for a grant pool of 2 million ADA [1].
+- Input Output cut its 2026 treasury request to about half of the previous year's, as it begins reducing its reliance on community money [2].
+- Treasury votes for core infrastructure have failed. Blockfrost, an API that much of the ecosystem depends on, is winding down after its community-ownership proposal didn't secure a mandate [3].
+- Established projects have closed. TapTools, an analytics platform, is winding down, and JPG Store shut down in May 2026 [4].
+
+Good projects die between "small grant" and "real investment." Cardano has no open, community-driven way to fund builders that also protects the people funding them.
+
+### 2.2 Investors can't navigate the ecosystem
+
+Someone who believes in Cardano but wants more than ADA faces a lot of friction:
+
+- They have to research dozens of projects with no standard information.
+- They have to buy and track many tokens by hand.
+- They can't easily judge which projects are real, active and safe.
+- They often don't understand where staking rewards come from or how they grow.
+
+### 2.3 Trust has been damaged
+
+Across crypto, launchpads have often handed raised funds to teams on day one, and some of those projects then disappeared. Investors need protection built into the system itself, not promises.
+
+### 2.4 Liquidity is thin
+
+All of Cardano DeFi held about $41.9M in value locked, with under $1M per day in DEX volume, as of November 2026 [5]. Any product that trades tokens has to be designed for this reality: careful rebalancing, liquidity minimums and deposit caps.
+
+---
+
+## 3. The Vision: The Cardano Market
+
+The long-term goal is a **"Cardano stock market"**: one place to invest in the Cardano economy and fund what gets built next. It is delivered in four phases, and each phase must be live, audited and earning before the next begins.
+
+| Phase | Product | What users get |
+|---|---|---|
+| **1** | **Cardano Top 5 Index** | One token holding a basket of top Cardano projects, plus ADA staking rewards |
+| **2** | **Build Your Own Basket** | Pick your own tokens and weights, using tokens you already hold |
+| **3** | **The Marketplace** | Project profiles, listing standards and multiple indexes |
+| **4** | **Go Public** | Fund new Cardano projects through milestone-protected escrow |
+
+All four phases run on the same core technology: a non-custodial vault that holds a basket of tokens and issues a share token representing ownership of that basket.
+
+---
+
+## 4. Design Principles
+
+1. **Non-custodial.** Smart contracts hold assets, never the team. Users can always redeem their share.
+2. **Cardano Layer 1 only.** No sidechains and no bridges. The platform doesn't depend on infrastructure that can disappear.
+3. **Crypto only.** No fiat deposits, withdrawals or banking.
+4. **Rules, not discretion.** Index membership, weights and rebalancing follow a published rulebook.
+5. **Audit before real money.** No mainnet deposits until an independent audit is complete and its findings are fixed.
+6. **Guarded launch.** Deposit caps start low and rise only as the system proves itself.
+7. **Guaranteed exit.** Withdrawals must work even if the team, website or batchers go offline.
+8. **Sustainable from day one.** A small protocol fee funds operations. The platform must not depend on treasury votes to survive.
+9. **Full transparency.** Open-source code, a published audit and a live public holdings page.
+10. **One product at a time.** Each phase ships, proves itself and earns before the next begins.
+
+---
+
+## 5. Phase 1: The Cardano Top 5 Index
+
+### 5.1 How it works (plain English)
+
+1. A user deposits ADA (or, later, any token in the index).
+2. They receive **index tokens** representing their share of the basket.
+3. The vault holds the five index tokens in set proportions, plus ADA.
+4. The vault's ADA is delegated to stake pools, earning staking rewards.
+5. The basket is rebalanced on a fixed schedule according to the rulebook.
+6. At any time, the user returns their index tokens and receives their share of the basket's value.
+
+### 5.2 Why five, not ten
+
+Current Cardano liquidity is too thin for a larger index to rebalance safely (see Section 2.4). The index starts with **five** constituents and grows toward ten only as eligible liquidity grows.
+
+### 5.3 The Index Rulebook (draft)
+
+**Eligibility.** A token must meet all of these to enter the index:
+
+| Criterion | Draft threshold |
+|---|---|
+| Native to Cardano | Required |
+| Minimum average daily trading volume (30-day) | **[TBD]** |
+| Minimum DEX liquidity depth | **[TBD]** |
+| Minimum time since launch | **[TBD]**, e.g. 12 months |
+| Smart contracts audited (if the project uses contracts) | Required |
+| Active development (public commits or releases in the last 90 days) | Required |
+| Not a stablecoin | Stablecoins are held separately as a defensive reserve, not as index members |
+
+**Weighting and caps**
+
+- Weighting method: **[TBD]**. The options are market-cap weighting with caps, liquidity weighting or equal weighting.
+- **Maximum weight per token: [TBD]**, e.g. 25–30%.
+- **ADA treatment:** ADA makes up roughly 88% of Cardano ecosystem market value [6]. Pure market-cap weighting would make the index almost entirely ADA. ADA is therefore held as the **staking base** and is not ranked as an index member. **[TBD]**: the ADA share of the vault.
+
+**Rebalancing**
+
+- Schedule: **[TBD]**, monthly or quarterly.
+- Each rebalance trade is size-limited relative to the token's DEX liquidity, to avoid moving prices.
+- Large rebalances are split across several transactions or epochs.
+
+**Removal**
+
+- A token that falls below the eligibility thresholds is removed at the next scheduled rebalance.
+- **Emergency removal** applies when a project is exploited, abandoned or delisted from major DEXes. **[TBD]**: who triggers it and how (see Section 12).
+
+### 5.4 Pricing and NAV
+
+The value of one index token (its **Net Asset Value**, or NAV) is the total value of the vault's holdings divided by the number of index tokens in circulation.
+
+- Prices come from **at least two independent sources** (DEX prices and oracle feeds).
+- If the price sources disagree beyond a threshold, or go stale, the vault **pauses deposits and rebalancing** and keeps trading on bad numbers out of the system.
+- **Withdrawals in kind**, meaning the user receives their actual share of each token, remain available even while prices are paused.
+
+Price and oracle logic is part of the audited code, not added after the audit.
+
+### 5.5 Staking (made clear)
+
+ADA held in the vault is delegated to independent, unsaturated stake pools. Staking rewards on Cardano come mainly from the protocol reserve, distributed every five-day epoch, and the network-wide rate is roughly 2–3% per year [7]. Staked ADA is never locked, and Cardano has no slashing.
+
+Every user sees a plain dashboard:
+
+> Your vault share: X ADA staked → earned Y ADA this epoch → ~Z% per year → paid every 5 days.
+
+Stake pool selection rules: **[TBD]**, e.g. saturation under 80%, low margin, consistent block production, and a preference for independent operators.
+
+---
+
+## 6. Phase 2: Build Your Own Basket
+
+The Phase 1 vault, with one change: **the user chooses the tokens and weights.**
+
+- Users can deposit tokens they already hold ("in-kind"), so they don't have to sell them for ADA first.
+- Only tokens that meet the platform's listing standards can be included.
+- Users choose a rebalancing preference, from "never" to a fixed schedule.
+- The basket is represented by a personal share token.
+
+**Putting tokens to work (optional, opt-in):**
+
+| Option | How it earns | Risk level |
+|---|---|---|
+| ADA staking | Protocol staking rewards | Lowest. ADA never leaves the user's control |
+| Lending (via established Cardano lending protocols) | Interest from borrowers | Medium. Smart-contract and liquidation risk |
+| Liquidity provision (via DEXes) | Trading fees | Higher. Smart-contract risk and impermanent loss |
+
+The platform never promises returns. Every option shows its risks before the user opts in.
+
+---
+
+## 7. Phase 3: The Marketplace
+
+A place to discover, research and invest in Cardano projects, like a stock market's company pages.
+
+**Project profiles** show:
+
+- What the project does, in plain language
+- The team (public or pseudonymous, with track record)
+- On-chain numbers: holders, liquidity, volume and activity
+- Audit status and links
+- Milestones and delivery history
+- Risks
+
+**Listing standards** apply equally to every project, including any project connected to the ADASKET team:
+
+- Minimum liquidity and holder-distribution thresholds
+- Audit requirements for projects with smart contracts
+- Regular public updates
+- Clear disclosure of any relationship with the platform
+
+**Independent risk ratings:** the platform may integrate third-party on-chain risk ratings rather than building its own rating system. **[TBD]**: provider and approach.
+
+**Trading:** the platform does **not** run its own exchange. Trades route through existing Cardano DEXes, so liquidity is available from day one.
+
+---
+
+## 8. Phase 4: Go Public (Milestone-Protected Project Funding)
+
+Builders raise crypto from the community. Investors are protected by escrow that releases funds only as work is delivered.
+
+### 8.1 How it works
+
+1. **A project applies** with its plan, team, budget, milestones and what investors receive in return (for example, project tokens).
+2. **The project passes the listing standards** (Section 7).
+3. **Investors commit tokens** into a **smart-contract escrow**. The funds go into a locked contract, not to the team.
+4. **Funds are released one milestone at a time**, only after the milestone is verified as delivered.
+5. **If a milestone is missed** past its deadline, the remaining funds are returned to investors automatically.
+6. **Investors receive the project's tokens** according to the published terms.
+7. **The platform takes a small fee** on funds successfully released.
+
+### 8.2 Milestone verification
+
+This is the most important trust question in the platform. Candidate models:
+
+| Model | How it works | Trade-off |
+|---|---|---|
+| Investor vote | Investors in the project vote to approve each milestone | Decentralized, but voter apathy and whale influence |
+| Independent reviewers | Pre-agreed reviewers approve each milestone | Expert judgment, but trust in individuals |
+| On-chain proof | Milestones tied to verifiable events (contract deployed, transactions live) | Objective, but only works for technical milestones |
+| Hybrid | On-chain proof where possible, reviewers plus investor veto otherwise | Balanced, but more complex |
+
+**[TBD]**: chosen model. A hybrid is the current preference.
+
+### 8.3 Staking-backed funding (ISPO option)
+
+A low-risk way to back a project, native to Cardano:
+
+- An investor delegates ADA to the project's stake pool. **The ADA never leaves their wallet.**
+- The project receives the staking rewards to fund its work.
+- The investor receives project tokens in return.
+- The investor can stop at any time. Their principal is never at risk; they only give up staking rewards.
+
+### 8.4 Launch condition
+
+Phase 4 launches only once the legal structure in the platform's chosen jurisdiction supports it.
+
+---
+
+## 9. Technical Architecture
+
+### 9.1 On-chain
+
+- **Language:** Aiken, the most widely used Cardano smart-contract language [8].
+- **Model:** Cardano's eUTXO model. Contract state lives in discrete UTxOs, not global account balances.
+- **Share tokens:** CIP-0113 programmable tokens, so transfer rules (lock-ups or allowlists, if ever needed) are enforced at the ledger level. **[TBD]**: confirm CIP-0113 readiness at build time.
+- **Metadata:** CIP-68 for on-chain NAV and vault metadata.
+- **Concurrency:** many users acting at once is handled with a **request-and-batch** pattern (users submit requests, batchers settle them in groups) and, if needed, **multiple vault shards**.
+
+### 9.2 Off-chain
+
+- **Transaction building:** Lucid Evolution or MeshJS.
+- **Chain data:** self-operated Ogmios and Kupo (and Oura for event streams). The platform must not depend on any single third-party API. The planned wind-down of Blockfrost shows why.
+- **Batchers:** open and permissionless where possible, so anyone can settle pending requests.
+
+### 9.3 Guaranteed exit (escape hatch)
+
+If batchers stop working for a defined period, users can **withdraw directly from the contract** in kind, without any batcher, server or website. This is enforced by the contract itself.
+
+---
+
+## 10. Security
+
+1. **Testing:** full unit tests and property-based tests in Aiken, covering extreme and adversarial scenarios.
+2. **Testnet first:** the whole system runs on Preprod with test money before mainnet.
+3. **Independent audit:** an experienced Cardano auditor reviews the smart contracts and the off-chain boundaries. The auditor is booked during development, and the report is published with all critical and high findings fixed.
+4. **Guarded launch:** low deposit caps at mainnet launch, raised in steps as stability holds.
+5. **Bug bounty** from mainnet launch. **[TBD]**: size and platform.
+6. **Oracle safety:** multiple price sources, with an automatic pause if they go stale or diverge.
+7. **Pause scope:** emergency pauses can stop deposits and rebalancing but can **never** block withdrawals.
+
+---
+
+## 11. Fees and Sustainability
+
+Sustainability is a design requirement, not an afterthought.
+
+| Fee | Draft | Notes |
+|---|---|---|
+| Index management fee | **[TBD]**, e.g. 0.5–1% per year | Accrued on-chain from vault assets |
+| Deposit and withdrawal fee | **[TBD]**, possibly 0% | |
+| Go Public success fee | **[TBD]** | Charged only on funds actually released to builders |
+
+- Part of the fee may be collected in stablecoins, so platform operations don't depend on ADA's price. **[TBD]**
+- The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need.
+- Funding sources: a modest, milestone-based Catalyst proposal, plus at least one non-treasury source, plus protocol fees from launch.
+
+---
+
+## 12. Governance and Upgrades
+
+**[TBD]**. Draft direction:
+
+- **Admin keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed.
+- **Timelock:** any parameter change takes effect only after a public delay, so users can exit first.
+- **What admins can change:** stake pool choices, deposit caps, rebalancing parameters, and pausing deposits and rebalancing.
+- **What admins can never do:** move user funds, or block withdrawals.
+- **Long term:** move index decisions toward published rules and community oversight.
+
+---
+
+## 13. Market Context
+
+| Metric | Value | Source |
+|---|---|---|
+| ADA price | ~$0.15 | [5] |
+| Cardano DeFi total value locked | ~$41.9M | [5] |
+| Cardano 24h DEX volume | <$1M | [5] |
+| ADA share of Cardano ecosystem market value | ~88% | [6] |
+| ADA staking reward rate | ~2–3% per year | [7] |
+| Catalyst 2026 pilot | 12 of 117 projects funded, 2M ADA pool | [1] |
+
+**What this means:** the ecosystem is small and under financial pressure. That is both the risk and the opportunity. Builders need new funding paths, and investors need simple, safe ways in. The platform starts small and grows only as liquidity allows.
+
+---
+
+## 14. Lessons From Earlier Attempts
+
+Several teams have pursued parts of this vision. We respect their work and design around what slowed them down.
+
+| Project | Approach | What we learned |
+|---|---|---|
+| **MAYZ Protocol** | Decentralized Cardano fund protocol; public testnet with ~2,000 users [9] | Depending on grants for the audit and mainnet launch can stall a working product. **We budget for the audit first and earn fees from day one.** |
+| **Blueshift Cardano Index** | Index portfolio on a sidechain-based DEX [10] | Building on infrastructure you don't control is risky. **We build directly on Cardano Layer 1.** |
+| **Trakx** | Regulated, custodial crypto index platform; Catalyst-funded Cardano basket [11] | It proved demand for Cardano index products, but in a custodial, institution-focused form. **We are non-custodial and open to everyone.** |
+| **Xerberus** | On-chain token risk ratings with planned index vaults [12] | Ratings are valuable; shipping the investment product is the hard part. **We ship one product at a time.** |
+| **Blockfrost and TapTools** | Shared Cardano infrastructure, now winding down [3][4] | Free, shared infrastructure without revenue is fragile. **We run our own data stack and charge for value delivered.** |
+
+**Summary of the failure pattern:** asking for too much money for too big a product, then getting stuck before launch.
+**Our answer:** ship one small, audited index on Cardano itself, earn a fee from day one, and make it impossible for users to lose access to their funds.
+
+---
+
+## 15. Roadmap
+
+| Milestone | Timing (draft) | Deliverables | Proof |
+|---|---|---|---|
+| **M1: Architecture and whitepaper** | Weeks 1–3 | This document, index rulebook, state flows (deposit, rebalance, redeem), fee and NAV maths, governance and escape-hatch design | Public GitHub repo plus walkthrough video |
+| **M2: Funding and setup** | Weeks 3–8 | Company formed in the chosen jurisdiction, legal review, funding secured (Catalyst plus a second source), auditor booked | Entity documents, funding confirmations, auditor engagement |
+| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on Preprod | Open-source repo, live testnet demo, testnet transaction hashes |
+| **M4: Audit and fixes** | Months 4–5 | Independent audit, all critical and high findings fixed, parameters locked | Published audit report |
+| **M5: Guarded mainnet launch** | Months 5–6 | Cardano Top 5 Index live with low deposit caps and working redemptions | Live contract addresses and real mainnet transactions |
+| **M6: Growth** | Month 6+ | Caps raised against published criteria, wallet and DEX integrations, partner outreach | Targets: **[TBD]** active wallets and **[TBD]** TVL |
+| **Phase 2** | After M6 | Build Your Own Basket | Separate milestone plan |
+| **Phase 3** | After Phase 2 | Marketplace and listing standards | Separate milestone plan |
+| **Phase 4** | After Phase 3 and legal sign-off | Go Public with milestone escrow and the ISPO option | Separate milestone plan |
+
+---
+
+## 16. Risks
+
+This is not financial advice. Using the platform involves real risk, including total loss.
+
+- **Market risk:** Cardano tokens are volatile and tend to move with ADA. An index of Cardano tokens can lose most of its value.
+- **Smart-contract risk:** audits reduce risk but cannot eliminate bugs.
+- **Liquidity risk:** thin markets can make rebalancing and large withdrawals costly.
+- **Oracle risk:** price feeds can fail or be manipulated. Mitigated by multiple sources and automatic pauses.
+- **Project risk:** projects in an index or funded through Go Public can fail or be abandoned.
+- **Staking yield risk:** staking rewards vary and are paid in ADA, so their value moves with ADA's price.
+- **Regulatory risk:** rules for crypto products differ by country and can change.
+- **Operational risk:** batchers or infrastructure can fail. Mitigated by the guaranteed exit (Section 9.3).
+
+---
+
+## 17. Open Questions
+
+Feedback is especially welcome on these:
+
+1. Index weighting method and the per-token cap
+2. The ADA share of the index vault
+3. Rebalancing frequency
+4. Exact eligibility thresholds (volume, liquidity, age)
+5. Stake pool selection policy
+6. Milestone verification model for Go Public
+7. Fee levels and the stablecoin share of fees
+8. Governance structure and multisig signers
+9. Choice of risk-rating provider for the Marketplace
+
+Open a GitHub Issue to comment.
+
+---
+
+## 18. Glossary
+
+| Term | Meaning |
+|---|---|
+| **ADA** | Cardano's native cryptocurrency |
+| **Aiken** | A smart-contract language for Cardano |
+| **Batcher** | An off-chain service that groups user requests into on-chain transactions |
+| **DEX** | Decentralized exchange, e.g. Minswap or SundaeSwap |
+| **DRep** | Delegated Representative who votes in Cardano governance |
+| **Epoch** | Cardano's 5-day accounting period |
+| **eUTXO** | Cardano's transaction model, where state lives in discrete outputs |
+| **In-kind** | Paid or withdrawn as the actual tokens, not converted into ADA |
+| **ISPO** | Initial Stake Pool Offering: funding a project with staking rewards |
+| **NAV** | Net Asset Value: the value of one index token |
+| **Non-custodial** | Users keep control of their funds; no company holds them |
+| **Oracle** | A source of outside data, such as prices, for smart contracts |
+| **Real money** | Real crypto on Cardano mainnet |
+| **Test money** | Worthless testnet tokens used for development |
+| **TVL** | Total Value Locked: the value held in a protocol |
+
+---
+
+## 19. References
+
+1. Crypto.news: "Cardano Project Catalyst selects 12 projects for 2 million ADA pilot fund" (2026)
+2. CoinDesk: "Cardano builder seeks smaller funding slice of $46.8 million for scaling and Bitcoin DeFi" (April 2026)
+3. Blockfrost: closure announcement; IO Momentum: Blockfrost community transition proposal (2026)
+4. The Block: "Cardano's Charles Hoskinson warns of 'wave of failures' after TapTools wind-down" (June 2026); Cointelegraph: TapTools wind-down and JPG Store closure (June 2026)
+5. DefiLlama: Cardano chain overview (as of November 2026), https://defillama.com/chain/cardano
+6. Sharpe Terminal: Cardano ecosystem chain tracker (2026)
+7. StakingRewards: Cardano overview; cryptoticker.io analysis of Cardano staking yield (October 2026)
+8. Cardano Foundation developer survey, via CoinStats ecosystem map (2026)
+9. Project Catalyst: MAYZ Fund 13 proposal; MAYZ whitepaper v2
+10. Blueshift: "The Cardano Index is Launched on the Blueshift DEX" (2022)
+11. Project Catalyst: Trakx Fund 12 proposal, "Add a Cardano Native Tokens basket on the leading platform for crypto-index trading"
+12. Xerberus documentation; CoinGecko: Xerberus (XER)
+
+> Figures are point-in-time snapshots and will be updated before each release of this document.
+
+---
+
+*ADASKET Whitepaper. Draft v0.1. Subject to change.*

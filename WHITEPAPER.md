@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.2, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4)
+> **Status:** Draft v0.3, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
 > **Website:** [adasket.net](https://adasket.net)
@@ -117,6 +117,7 @@ All four phases run on the same core technology: a non-custodial vault that hold
 8. **Sustainable from day one.** A small protocol fee funds operations. The platform must not depend on treasury votes to survive.
 9. **Full transparency.** Open-source code, a published audit and a live public holdings page.
 10. **One product at a time.** Each phase ships, proves itself and earns before the next begins.
+11. **Wallet-only access.** No usernames, no passwords and no personal data. A connected Cardano wallet is the only way into the platform: your wallet is your account.
 
 ---
 
@@ -355,6 +356,28 @@ If batchers stop working for a defined period, users can **withdraw directly fro
 
 ---
 
+### 9.4 Sign-in with your wallet
+
+ADASKET has no accounts in the usual sense. There is no sign-up form, username, password or email login.
+
+1. **Connect:** the user connects a Cardano wallet (for example Lace, Eternl, VESPR or Typhon) through the standard Cardano wallet connection (CIP-30).
+2. **Prove ownership:** the wallet asks the user to sign a short, one-time message. This proves they control the wallet.
+3. **Enter:** the signature opens a session tied to that wallet address. Next time, the user simply connects and signs again.
+
+The sign-in message:
+
+- **is not a transaction:** it costs no fees and is never sent to the blockchain;
+- **cannot move or spend funds;**
+- **includes a one-time code and an expiry time**, so a signature can't be reused by someone else.
+
+**What ADASKET stores:** only public on-chain information, such as wallet addresses and their positions in ADASKET's contracts. Optional preferences, such as a project watchlist, are linked to the wallet address.
+
+**What ADASKET never stores:** passwords, recovery phrases, private keys, names, emails or identity documents.
+
+**Updates and news** are shared publicly through the official X account and GitHub. If an optional email list is ever offered, it will be completely separate from access, never required, and never needed to use the platform.
+
+---
+
 ## 10. Security
 
 1. **Testing:** full unit tests and property-based tests in Aiken, covering extreme and adversarial scenarios.
@@ -364,6 +387,8 @@ If batchers stop working for a defined period, users can **withdraw directly fro
 5. **Bug bounty** from mainnet launch. **[TBD]**: size and platform.
 6. **Oracle safety:** multiple price sources, with an automatic pause if they go stale or diverge.
 7. **Pause scope:** emergency pauses can stop deposits and rebalancing but can **never** block withdrawals.
+8. **Nothing to steal:** with no password or personal-data database, a breach of ADASKET's servers exposes no logins and no personal information. Funds sit in smart contracts and users' own wallets, not on servers.
+9. **Never your recovery phrase:** ADASKET will never ask for a recovery phrase or private key: not on the website, in support, or on social media. Anyone who asks is a scammer.
 
 ---
 
@@ -486,6 +511,7 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **Aiken** | A smart-contract language for Cardano |
 | **Builder Score** | ADASKET's 0–100 ranking of early-stage projects by progress, traction, delivery, capital efficiency and transparency |
 | **Batcher** | An off-chain service that groups user requests into on-chain transactions |
+| **CIP-30** | The standard way Cardano wallets connect to websites and sign messages |
 | **DEX** | Decentralized exchange, e.g. Minswap or SundaeSwap |
 | **DRep** | Delegated Representative who votes in Cardano governance |
 | **Epoch** | Cardano's 5-day accounting period |
@@ -520,6 +546,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 ---
 
-*ADASKET Whitepaper. Draft v0.2. Subject to change.*
+*ADASKET Whitepaper. Draft v0.3. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

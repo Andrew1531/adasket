@@ -8,7 +8,7 @@
 
 ADASKET is a crypto-only, non-custodial investment platform built directly on Cardano. Users keep control of their funds at all times, and everything runs on Cardano Layer 1. There is no fiat anywhere in the platform.
 
-> **Status:** Early design stage. Whitepaper draft v0.2 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
+> **Status:** Early design stage. Whitepaper draft v0.3 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
 
 ---
 
@@ -28,6 +28,7 @@ ADASKET is a crypto-only, non-custodial investment platform built directly on Ca
 - **Crypto only:** no fiat.
 - **Rules, not discretion:** index membership follows a published rulebook.
 - **Audit before real money:** no mainnet deposits until an independent audit is complete.
+- **Wallet-only access:** no usernames, passwords or personal data. Your wallet is your account.
 - **Guaranteed exit:** withdrawals always work, even if the team or website goes offline.
 - **Sustainable:** a small protocol fee from day one, with no dependence on treasury votes.
 

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/adasket-logo.jpg" alt="ADASKET, The Cardano Market" width="640">
+</p>
+
 # ADASKET
 
 **The Cardano Market: invest in Cardano projects and get things built.**

@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.3, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10)
+> **Status:** Draft v0.4, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
 > **Website:** [adasket.net](https://adasket.net)
@@ -404,6 +404,28 @@ Sustainability is a design requirement, not an afterthought.
 - The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need.
 - Funding sources: a modest, milestone-based Catalyst proposal, plus at least one non-treasury source, plus protocol fees from launch.
 
+### 11.1 Other income (draft)
+
+These may be added once the core product works. Each is optional and listed here so the community can weigh in early.
+
+| Source | How it works | Guardrail |
+|---|---|---|
+| Project data API | Paid access to ADASKET's merged directory of Cardano projects and Builder Scores, for wallets, funds and researchers | Only data whose source licence allows reuse. The public website stays free to browse. |
+| Listing review fee | Go Public projects pay for the review of their team, milestones and escrow terms | Pays for the review only. It never changes a score or a ranking (Section 11.2). |
+| ADASKET stake pool | Part of the Index's ADA may be delegated to a pool run by ADASKET | Capped share **[TBD]**, shown on the Index screen. Most stake stays with independent, unsaturated pools (Section 5.5). |
+
+### 11.2 Fee rules: what ADASKET will never do
+
+Making money is what keeps the platform running. Free shared infrastructure without income is fragile (Section 13). Fees must never work against the people using the platform, so these rules apply to every fee, now and later:
+
+1. **The Builder Score is never for sale.** No payment can change a score, a stage or a ranking. If paid placement ever exists, it is labelled as clearly as an advertisement and kept apart from the Scoreboard.
+2. **Success fees are paid only on delivery.** ADASKET earns from Go Public only on funds released after milestones are met, never on money that is merely raised.
+3. **Every fee is on-chain and shown before signing.** The exact fee appears on screen and in the wallet before a user signs. There are no hidden spreads.
+4. **Leaving stays free or close to free.** No fee is designed to keep users from withdrawing. Withdrawing in kind is always available (Section 9.3).
+5. **Our own stake pool is capped and disclosed.** ADASKET never moves all of the Index's stake to its own pool. The share and the rewards it earns are public.
+6. **No platform token to pump.** ADASKET earns in ADA or stablecoins, not by selling a token of its own. This keeps "price is never part of the score" credible.
+7. **Fee changes are announced in advance.** Any change to a fee is published on GitHub and the official channels before it takes effect, and never applies to funds already in escrow.
+
 ---
 
 ## 12. Governance and Upgrades
@@ -544,6 +566,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 ---
 
-*ADASKET Whitepaper. Draft v0.3. Subject to change.*
+*ADASKET Whitepaper. Draft v0.4. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

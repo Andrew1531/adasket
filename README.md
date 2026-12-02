@@ -1,0 +1,49 @@
+# ADASKET
+
+**The Cardano Market: invest in Cardano projects and get things built.**
+
+ADASKET is a crypto-only, non-custodial investment platform built directly on Cardano. Users keep control of their funds at all times, and everything runs on Cardano Layer 1. There is no fiat anywhere in the platform.
+
+> **Status:** Early design stage. Whitepaper draft v0.1 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
+
+---
+
+## What ADASKET will do
+
+| Phase | Product | What you get |
+|---|---|---|
+| **1** | **Cardano Top 5 Index** | One token holding a basket of leading Cardano projects, with ADA staking rewards built in |
+| **2** | **Build Your Own Basket** | Choose your own tokens and weights, using tokens you already hold |
+| **3** | **The Marketplace** | Project profiles, public listing standards and multiple indexes |
+| **4** | **Go Public** | Fund new Cardano projects through milestone-protected escrow, so builders are paid only as they deliver |
+
+## Core principles
+
+- **Non-custodial:** smart contracts hold the assets, never the team.
+- **Cardano Layer 1 only:** no sidechains, no bridges.
+- **Crypto only:** no fiat.
+- **Rules, not discretion:** index membership follows a published rulebook.
+- **Audit before real money:** no mainnet deposits until an independent audit is complete.
+- **Guaranteed exit:** withdrawals always work, even if the team or website goes offline.
+- **Sustainable:** a small protocol fee from day one, with no dependence on treasury votes.
+
+## Read the whitepaper
+
+📄 **[WHITEPAPER.md](./WHITEPAPER.md)**: the full design, rulebook, architecture, roadmap and risks.
+
+## Give feedback
+
+The whitepaper has open questions on index weighting, fees, rebalancing, milestone verification and governance. Open an **Issue** in this repository to share your thoughts.
+
+## Roadmap at a glance
+
+1. Whitepaper and index rulebook ← **we are here**
+2. Funding and company setup
+3. Testnet MVP (Aiken smart contracts, test money only)
+4. Independent security audit
+5. Guarded mainnet launch of the Cardano Top 5 Index
+6. Growth, then Phases 2–4
+
+## Disclaimer
+
+ADASKET is in development. Nothing in this repository is financial advice or an offer of any investment. Crypto assets are volatile and can lose most or all of their value.

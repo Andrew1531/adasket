@@ -31,6 +31,14 @@ ADASKET is a crypto-only, non-custodial investment platform built directly on Ca
 
 📄 **[WHITEPAPER.md](./WHITEPAPER.md)**: the full design, rulebook, architecture, roadmap and risks.
 
+## Official channels
+
+- 🌐 Website: [adasket.net](https://adasket.net)
+- 𝕏 X: [@adasket_](https://x.com/adasket_)
+- GitHub: [Andrew1531/adasket](https://github.com/Andrew1531/adasket)
+
+Anything claiming to be ADASKET elsewhere is not official.
+
 ## Give feedback
 
 The whitepaper has open questions on index weighting, fees, rebalancing, milestone verification and governance. Open an **Issue** in this repository to share your thoughts.

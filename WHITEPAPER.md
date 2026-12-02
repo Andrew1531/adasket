@@ -6,6 +6,7 @@
 > **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
+> **Website:** [adasket.net](https://adasket.net)
 > **Official X account:** [@adasket_](https://x.com/adasket_)
 
 Items marked **[TBD]** are open decisions. Feedback is welcome through GitHub Issues.
@@ -517,4 +518,4 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 *ADASKET Whitepaper. Draft v0.2. Subject to change.*
 
-*Official channels: X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*
+*Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

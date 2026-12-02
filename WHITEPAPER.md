@@ -354,8 +354,6 @@ Phase 4 launches only once the legal structure in the platform's chosen jurisdic
 
 If batchers stop working for a defined period, users can **withdraw directly from the contract** in kind, without any batcher, server or website. This is enforced by the contract itself.
 
----
-
 ### 9.4 Sign-in with your wallet
 
 ADASKET has no accounts in the usual sense. There is no sign-up form, username, password or email login.

@@ -2,8 +2,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.1, for community feedback. Not final.
-> **Date:** December 2026
+> **Status:** Draft v0.2, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
 
@@ -214,6 +214,7 @@ A place to discover, research and invest in Cardano projects, like a stock marke
 - On-chain numbers: holders, liquidity, volume and activity
 - Audit status and links
 - Milestones and delivery history
+- **Builder Score** for early-stage projects (Section 8.4)
 - Risks
 
 **Listing standards** apply equally to every project, including any project connected to the ADASKET team:
@@ -265,7 +266,62 @@ A low-risk way to back a project, native to Cardano:
 - The investor receives project tokens in return.
 - The investor can stop at any time. Their principal is never at risk; they only give up staking rewards.
 
-### 8.4 Launch condition
+### 8.4 Builder Score (draft)
+
+> **Draft, open for feedback.** Weights, penalties and thresholds will be tuned with community input before launch.
+
+Most projects raising through Go Public won't be finished yet. They may have no revenue and few users. Ranking them by token price or market size would reward hype, not building. The **Builder Score** judges early-stage projects on three questions: **how far along is it, does the team deliver what it promises, and do real people use what exists so far?**
+
+**Formula (score from 0 to 100):**
+
+> **Builder Score = 35% Build Progress + 25% Traction + 20% Delivery Record + 10% Capital Efficiency + 10% Transparency − Penalties**
+
+| Factor | Weight | What it measures | How it's scored (draft) |
+|---|---|---|---|
+| **Build Progress** | 35% | How close the project is to its finish line | Verified milestones completed ÷ total milestones, weighted by each milestone's share of the budget |
+| **Traction** | 25% | Whether real people use what exists | Unique active wallets using the product (testnet or mainnet) over 30 days, plus 90-day growth. Ranked as a percentile against projects at the same stage |
+| **Delivery Record** | 20% | Whether the team delivers what it promises | Milestones delivered on time ÷ milestones due. A milestone delivered up to 30 days late earns half credit |
+| **Capital Efficiency** | 10% | Progress per unit of funding | Build Progress points per ADA raised so far, ranked as a percentile within the same stage. **[TBD]**: how to score self-funded projects (draft: the stage median) |
+| **Transparency** | 10% | How open the project is | Checklist, 20 points each: open-source code · public update in the last 30 days · named or proven team · public roadmap with milestones · audit completed (or not yet required at this stage) |
+
+**Penalties (subtracted after weighting; the score can't go below 0):**
+
+| Event | Penalty (draft) |
+|---|---|
+| Each missed milestone (last 12 months) | −10 |
+| 30 days or more without a public update | −10 |
+| Unresolved security incident | −25 |
+
+**Disqualification** (removed from the board): evidence of fraud, misrepresented milestones, or funds moved in breach of the published terms.
+
+**Ranked by stage.** Projects are compared only with others at the same stage, so a two-month-old project isn't judged against a finished one:
+
+| Stage | Definition |
+|---|---|
+| **Idea** | Plan and team published; no working product yet |
+| **Testnet** | Working product on a Cardano testnet |
+| **Early Mainnet** | Live on mainnet, under 12 months |
+
+Projects that have been live on mainnet for over 12 months graduate to the Marketplace's live-project rankings. **[TBD]**: a separate score for mature projects based on usage, revenue and liquidity.
+
+**Rules that protect the score:**
+
+- **Price is not part of the score.** Token price can be shown for information, but it never affects the ranking.
+- **No paying for rank.** Projects can't buy a higher score or placement.
+- **Same rules for everyone,** including any project connected to the ADASKET team, with that connection clearly disclosed.
+- **Anti-gaming:** wallet activity is filtered to exclude wallets funded by the project itself, bot-like patterns and dust transactions. **[TBD]**: exact filters.
+- **Public methodology:** the formula, data sources and each project's score breakdown are published, and scores update on a regular schedule. **[TBD]**: weekly or daily.
+- **Information, not advice.** A Builder Score is not a recommendation to invest.
+
+**Data sources:** ADASKET's own Cardano indexer (on-chain activity), public code repositories, milestone verification records (Section 8.2), Project Catalyst milestone records where available, and project-submitted information, which is verified before it counts.
+
+**How the score is used:**
+
+- **Marketplace:** shown on every early-stage project's profile (Section 7), with a breakdown of each factor.
+- **Go Public:** a minimum Builder Score is required to open a raise. **[TBD]**: threshold.
+- **Investors:** a quick, consistent way to compare projects before committing funds to milestone escrow.
+
+### 8.5 Launch condition
 
 Phase 4 launches only once the legal structure in the platform's chosen jurisdiction supports it.
 
@@ -409,6 +465,8 @@ Feedback is especially welcome on these:
 7. Fee levels and the stablecoin share of fees
 8. Governance structure and multisig signers
 9. Choice of risk-rating provider for the Marketplace
+10. Builder Score weights, penalties and anti-gaming filters
+11. A separate score for mature, live projects
 
 Open a GitHub Issue to comment.
 
@@ -420,6 +478,7 @@ Open a GitHub Issue to comment.
 |---|---|
 | **ADA** | Cardano's native cryptocurrency |
 | **Aiken** | A smart-contract language for Cardano |
+| **Builder Score** | ADASKET's 0–100 ranking of early-stage projects by progress, traction, delivery, capital efficiency and transparency |
 | **Batcher** | An off-chain service that groups user requests into on-chain transactions |
 | **DEX** | Decentralized exchange, e.g. Minswap or SundaeSwap |
 | **DRep** | Delegated Representative who votes in Cardano governance |
@@ -455,4 +514,4 @@ Open a GitHub Issue to comment.
 
 ---
 
-*ADASKET Whitepaper. Draft v0.1. Subject to change.*
+*ADASKET Whitepaper. Draft v0.2. Subject to change.*

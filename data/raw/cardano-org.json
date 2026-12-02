@@ -1,0 +1,1497 @@
+{
+ "source": "cardano-org",
+ "fetchedAt": "2026-12-02T22:08:44.403Z",
+ "records": [
+  {
+   "source": "cardano-org",
+   "name": "Open DJED",
+   "website": "https://djed.artifi.finance/",
+   "description": "Mint and burn DJED, Cardano's overcollateralized stablecoin, on an open-source platform. Transparent alternative to DJED.xyz built by Artifi Labs.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/artifi-labs/open-djed",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Wall",
+   "website": "https://cardanowall.com",
+   "description": "Demonstrates use cases for Cardano transaction metadata. Sign messages, anchor files as proof of existence, and verify them on-chain.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "NMKR",
+   "website": "https://www.nmkr.io/",
+   "description": "NFT minting, fiat and crypto sales, token launches, and secondary markets: a full launchpad stack delivered through a single API.",
+   "category": "minting",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "AdaStat",
+   "website": "https://adastat.net",
+   "description": "Cardano explorer with deep statistics and insights covering blocks, transactions, addresses, stake pools, and protocol parameters.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Explorer Index",
+   "website": "https://explorer.cardano.org",
+   "description": "Community-curated index of Cardano block explorers, pool tools, and analytics dashboards built and maintained by the community.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/cardano-foundation/cf-explorer-landing",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "CExplorer",
+   "website": "https://cexplorer.io/",
+   "description": "Independent Cardano explorer with all-in-one dashboards covering blocks, transactions, stake pools, governance, and asset statistics.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardanoscan",
+   "website": "https://cardanoscan.io/",
+   "description": "Cardano explorer for transactions, tokens, stake pools, and governance, with protocol parameter history, a live mempool view, and a DeFi trading terminal.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Pool PM",
+   "website": "https://pool.pm",
+   "description": "Cardano block explorer that visualizes transactions as interactive UTXO graphs, making asset flows and stake operations easy to follow.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "PoolTool",
+   "website": "https://pooltool.io",
+   "description": "Feature-rich, unbiased Cardano pool tool with delegation analytics, missed-block detection, and a companion native mobile app.",
+   "category": "pooltool",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "AdaLite",
+   "website": "https://adalite.io",
+   "description": "AdaLite was developed by vacuumlabs, they were also responsible for the Cardano Ledger app and won the crypto puzzle at the IOHK Summit 2019.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Atomic Wallet",
+   "website": "https://atomicwallet.io",
+   "description": "Multi-cryptocurrency wallet that supports Cardano. During the integration they contributed code to the Cardano Rust library.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Daedalus",
+   "website": "https://daedaluswallet.io",
+   "description": "Full-node Cardano wallet developed by IOG, one of the three organizations that launched Cardano. Validates the chain locally rather than trusting third parties.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/input-output-hk/daedalus",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Updates",
+   "website": "https://cardanoupdates.com",
+   "description": "Tracks Cardano development progress in real time, surfacing pull-request activity and release status without needing to dig through GitHub.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Pool Stats",
+   "website": "https://poolstats.io",
+   "description": "Cardano stake-pool monitoring with heat-map visualizations of performance, saturation, and rewards across the entire pool universe.",
+   "category": "pooltool",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "NOWPayments",
+   "website": "https://nowpayments.io",
+   "description": "Payment gateway that lets merchants and creators accept ada and other cryptocurrencies for sales, subscriptions, and donations.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Gimbalabs",
+   "website": "https://gimbalabs.com",
+   "description": "Collaborative community and space where dApps and open-source tools are developed in the Playground project-based learning experience on Cardano.",
+   "category": "education",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Eternl",
+   "website": "https://eternl.io",
+   "description": "Feature-rich Cardano light wallet for browser and mobile. Favored by experienced users for power features the community has requested most.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "cardano-tools.io",
+   "website": "https://cardano-tools.io",
+   "description": "Open-source CNFT minting toolkit. Configure metadata, royalties, and minting policies entirely client-side; you only pay network fees.",
+   "category": "minting",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/wutzebaer/cardano-tools",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Typhon",
+   "website": "https://typhonwallet.io",
+   "description": "Light wallet from the creators of cardanoscan.io. It comes with features like NFT gallery, transaction metadata, vote registration, among other features.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com/",
+   "description": "Order-book DEX with limit orders and matching running natively on Cardano, also operating on Smart Bitcoin Cash for cross-chain orders.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 720,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "SundaeSwap",
+   "website": "https://app.sundae.fi",
+   "description": "Native, scalable Cardano AMM DEX with automated liquidity provision, yield farming, and an order-book overlay built on Plutus.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 29395,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "DripDropz",
+   "website": "https://dripdropz.io",
+   "description": "We provide token dispensing services to the Cardano community. An intuitive platform that offers projects a comprehensive selection of distribution parameters.",
+   "category": "distribution",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {
+    "txCount30d": 475,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Minswap",
+   "website": "https://minswap.org",
+   "description": "Multi-pool decentralized exchange on Cardano with deep liquidity, yield farming, and one of the highest-volume venues for native token swaps.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {
+    "txCount30d": 160960,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "GameChanger Wallet",
+   "website": "https://gamechanger.finance",
+   "description": "The ultimate wallet experience for the Web, with native NFT and token features, powered by Cardano and third party applications.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "GeroWallet",
+   "website": "https://gerowallet.io",
+   "description": "Open-source, non-custodial wallet for Cardano and Midnight. Stake, delegate to a DRep, hold NFTs, swap through a built-in aggregator, and generate DUST in-wallet.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/Gero-Labs/gerowallet",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Built on Cardano",
+   "website": "https://builtoncardano.com",
+   "description": "Discovery directory for projects, dApps, and developer tools on Cardano. Browse by category, find similar projects, and navigate the ecosystem easily.",
+   "category": "ecosystem",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "CardanoCube",
+   "website": "https://www.cardanocube.com/",
+   "description": "Curated directory of 650+ projects building on Cardano, organized by category with filters for DeFi, NFTs, governance, infrastructure, and more.",
+   "category": "ecosystem",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "WingRiders",
+   "website": "https://www.wingriders.com",
+   "description": "Native AMM DEX on Cardano focused on fast settlement and predictable fees, with stableswap pools and an integrated yield-farming layer.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 19688,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Catalyst Explorer",
+   "website": "https://www.catalystexplorer.com",
+   "description": "Explore Project Catalyst proposals, funds, reviews and voting outcomes with search, fund charts and side-by-side proposal comparisons.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/lidonation/catalystexplorer",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "eUTxO",
+   "website": "https://eutxo.org",
+   "description": "Visual Cardano blockchain explorer that maps transactions, datums, and assets across the eUTXO model into interactive graphs.",
+   "category": "explorer",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Vibrant",
+   "website": "https://www.vibrantnet.io",
+   "description": "Community integration tool for stake-pool operators and NFT projects to verify delegators and holders, run polls, and manage whitelists via Discord.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/nilscodes/hazelnet",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Book.io",
+   "website": "https://book.io",
+   "description": "NFT marketplace where readers buy, read, and resell eBooks and audiobooks. Each title is an asset with verifiable provenance and resale rights.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 6,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "NuFi Wallet",
+   "website": "https://nu.fi",
+   "description": "Non-custodial multi-chain wallet supporting Cardano alongside other major networks, with an in-app DEX for swaps without leaving the wallet.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "CNFTLab Party",
+   "website": "https://www.cnftlab.party/",
+   "description": "CNFT minting platform with policy ID management, on-chain royalty configuration, and bulk minting workflows ready in minutes.",
+   "category": "minting",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Dune",
+   "website": "https://dune.com/browse/dashboards?q=cardano",
+   "description": "Dune is a powerful tool for blockchain research, providing instant on-chain data analysis and community-driven dashboards for the Cardano ecosystem.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Chainport",
+   "website": "https://www.chainport.io/",
+   "description": "Audited blockchain bridge connecting EVM chains to Cardano with a single-click experience, smart-contract attestations, and ported asset tracking.",
+   "category": "bridge",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Studio",
+   "website": "https://cardano-studio.app",
+   "description": "Mint NFTs on Cardano fully in your browser. Keys, metadata, and policy IDs stay on your device. No third party touches the minting flow.",
+   "category": "minting",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Finitum Bridge",
+   "website": "https://finitum.io/bridge",
+   "description": "Cross-chain bridge for moving supported tokens between Cardano and BSC. Wraps assets on the destination chain with custodian-backed reserves.",
+   "category": "bridge",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "BALANCE Analytics",
+   "website": "https://www.balanceanalytics.io/",
+   "description": "Graphical, configurable analytics dashboards specialising in Cardano PoS decentralization metrics, stake distribution, and network health signals.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "adahandle",
+   "website": "https://handle.me/",
+   "description": "Standardized NFT that maps a Cardano wallet address to a human-readable handle. Used by wallets and dApps as the network's de facto naming layer.",
+   "category": "identity",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Lace",
+   "website": "https://www.lace.io/",
+   "description": "Light wallet platform from IOG, audited by an independent reviewer. Lace lets you manage your digital assets and connect to Web3 dApps on Cardano.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/input-output-hk/lace",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Continuity Token",
+   "website": "https://continuity.to/",
+   "description": "Provides secure, long-term cold-storage backups of Cardano NFT media so collections survive even if the original IPFS or Arweave host disappears.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "VESPR",
+   "website": "https://vespr.xyz",
+   "description": "Non-custodial Cardano wallet for iOS, Android and Chromium browsers. Built for newcomers with simple onboarding, friendly defaults, and security that keeps private keys on-device.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "DexHunter",
+   "website": "https://www.dexhunter.io/",
+   "description": "Cardano DEX aggregator that routes trades across all major venues for competitive pricing, with real-time alerts and a unified interface.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 1160,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Liqwid",
+   "website": "https://app.liqwid.finance",
+   "description": "Non-custodial pooled lending protocol on Cardano with liquid staking, supporting multiple supplied assets and qToken collateral receipts.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/liqwid-labs",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {
+    "txCount30d": 3573,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Academy",
+   "website": "https://cardanofoundation.org/en/academy",
+   "description": "Online courses on blockchain fundamentals, consensus algorithms, transaction models, scaling, and Cardano governance, staking, and dApp development.",
+   "category": "education",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano Governance Tool",
+   "website": "https://gov.tools",
+   "description": "A collection of tools to delegate voting power, become a DRep, become a direct voter, browse or proposa a governance actions on Cardano blockchain.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Treasury Donation",
+   "website": "https://cardano.org/governance/treasury#donate",
+   "description": "Connect a CIP-30 wallet and donate ada directly to the Cardano treasury in a single, non-custodial transaction. Hosted on cardano.org.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Cardano GovScope",
+   "website": "https://cardanogovscope.com/",
+   "description": "Cardano governance dashboard with donut charts and tables that visualize vote distribution, DRep concentration, and governance action outcomes.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Medusa Wallet",
+   "website": "https://adawallet.io",
+   "description": "A lightweight Cardano wallet focused on privacy and user protection, enabling easy and secure access to funds even in untrusted or compromised environments.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Dano Finance",
+   "website": "https://dano.finance/",
+   "description": "All-in-one DeFi platform on Cardano combining lending, borrowing, and trading with cross-pool collateral and unified interest rate markets.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 34486,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Multisig Wallet",
+   "website": "https://multisig.meshjs.dev/features",
+   "description": "Secure team treasury management and governance participation on Cardano using native multi-signature scripts and an approval workflow UI.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Tempo",
+   "website": "https://tempo.vote",
+   "description": "Governance tool that streamlines Cardano's decision making. Helps DReps register, gain delegations, and engage delegators; supports DAOs and SPOs too.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Begin Wallet",
+   "website": "https://begin.is",
+   "description": "Non-custodial Cardano wallet for browser and mobile with payment links, deep-link support, Begin ID usernames (ENS-style), and Ledger and Keystone hardware support.",
+   "category": "wallet",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Onboard Ninja",
+   "website": "https://onboard.ninja",
+   "description": "Lets Cardano creators distribute airdrops at in-person events. Attendees scan a code, claim tokens to their wallet, and walk away onboarded.",
+   "category": "distribution",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Stuff.io",
+   "website": "https://stuff.io",
+   "description": "Digital-ownership platform on Cardano letting consumers own, share, gift, or resell their movies, music, ebooks, audiobooks, and podcasts as NFTs.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Veridian Wallet",
+   "website": "https://www.veridian.id/",
+   "description": "Manages identity across platforms using decentralized public key infrastructure and verifiable credentials. Built on KERI, optionally anchored to Cardano.",
+   "category": "identity",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/veridian-id/veridian-wallet",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Governance Space",
+   "website": "https://governancespace.com/",
+   "description": "Blockchain governance platform for DAOs, projects, and institutions, providing indexing and analytics for DReps, governance actions, and committee work.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Adastack.io",
+   "website": "https://www.adastack.io",
+   "description": "Comprehensive Cardano ecosystem explorer: Explore intro guides, wallets, DApps, NFTs, games, governance, Project Catalyst, DAOs, development, sidechains, L2s and more.",
+   "category": "ecosystem",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "ADAM Cardano App",
+   "website": "https://androdevs.de",
+   "description": "Mobile app (iOS and Android) for tracking your Cardano wallets, staking rewards, and funds in one cohesive interface, with price widgets and insights.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Governance Voting Tool",
+   "website": "https://voting.cardanofoundation.org/",
+   "description": "Simple voting tool for Cardano stakeholders to participate in on-chain governance with clear ballot UI, DRep info, and action explanations.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/cardano-foundation/cardano-governance-voting-tool",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Andamio",
+   "website": "https://www.andamio.io/",
+   "description": "Verified trust protocol for distributed work on Cardano. Organizations mint credentials and find contributors; individuals learn, join, and launch projects.",
+   "category": "identity",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "CSWAP",
+   "website": "https://www.cswap.fi/",
+   "description": "CSWAP Systems is a next-gen decentralized exchange (DEX) that bridges tokens, NFTs, and real-world assets in one seamless trading ecosystem.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 13123,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "FluidTokens",
+   "website": "https://fluidtokens.com/",
+   "description": "Cardano-Bitcoin DeFi protocol covering lending, borrowing, staking, sponsored transactions, rental positions, and boosted-stake products.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/fluidtokens",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 1349,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Iagon",
+   "website": "https://iagon.com",
+   "description": "Iagon is an AI-driven shared storage and compute economy. Bridging decentralization with compliance to revolutionize cloud services.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 458,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "VyFinance",
+   "website": "https://vyfi.io",
+   "description": "Cardano DeFi protocol with a decentralized exchange, redistributive BAR mechanism, governance, lottery, and token and NFT vaults bundled together.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 4587,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Splash",
+   "website": "https://www.splash.trade/",
+   "description": "Open-source decentralized protocol for efficient market-making and trading on Cardano, with batched settlement and gas-efficient routing.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/splashprotocol/splash-core",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 15574,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Palmyra",
+   "website": "https://palmeconomy.io/",
+   "description": "Real-world-asset tokenization on Cardano focused on underserved commodities, opening fractional investment access to producers and traders.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/zenGate-Global/winter-cardano",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Optim Finance",
+   "website": "https://www.optim.finance/",
+   "description": "Decentralized yield optimization on Cardano with a suite of vaults that auto-compound staking, lending, and DEX-LP positions to maximize yield.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Farmroll",
+   "website": "https://farmroll.io/",
+   "description": "Cardano community engagement platform with token-gated rewards, automated participation tracking, and AI-driven campaign tools for projects.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Empowa",
+   "website": "https://empowa.io/",
+   "description": "Join a RWA project looking to enable 1 million African families to become owners of a climate-smart home across Africa by 2030.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Strike Finance",
+   "website": "https://www.strikefinance.org/",
+   "description": "DeFi derivatives protocol on Cardano offering perpetual futures with on-chain margin, leverage, and oracle-priced settlement.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/strike-finance/perpetuals-smart-contracts",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 8,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Snek.fun",
+   "website": "https://snek.fun/",
+   "description": "Fair-launch memecoin launchpad on Cardano. Tokens launch in seconds for a flat fee with built-in liquidity protection and no team allocations.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 2353,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Xerberus",
+   "website": "https://www.xerberus.io/",
+   "description": "Xerberus' Risk Ratings deliver automated, objective, and real-time insights derived from on-chain data, providing investors and dApps with accurate risk assessments.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Masumi",
+   "website": "https://www.masumi.network",
+   "description": "Masumi is a decentralized protocol empowering AI agents to collaborate seamlessly and monetize their services efficiently.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/masumi-network",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 122,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Finest",
+   "website": "https://www.finest.investments/",
+   "description": "Invest in tokenized real-world assets on Cardano. Fully regulated and compliant under European securities frameworks for institutional access.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Butane",
+   "website": "https://butane.dev/",
+   "description": "Decentralized synthetics platform on Cardano enabling on-chain price exposure to off-chain assets via collateralized synthetic positions.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/butaneprotocol/butane-contracts",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Bodega Market",
+   "website": "https://v3.bodegamarket.io",
+   "description": "Prediction market on Cardano for speculating on real-world event outcomes. Settles outcomes on-chain using oracle data and Plutus smart contracts.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/bodega-market/bodega-market-smart-contracts",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Infinity Rising",
+   "website": "https://infinityrising.com",
+   "description": "Open-world sandbox MMO and multiverse simulator set between Cornucopias in the sky, the broken Earth below, and worlds beyond. Explore, craft, build, trade.",
+   "category": "game",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Reeve",
+   "website": "https://www.cardanofoundation.org/reeve#mission",
+   "description": "Project (also known as Ledger on the Blockchain or LOB) developing a Cardano-based decentralized ledger for digital recording of accounting data.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/cardano-foundation/cf-reeve-platform",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Ascent Rivals",
+   "website": "https://www.ascentrivals.com/",
+   "description": "Multiplayer racing-combat game with dual-engine twin-stick controls. Compete in tournaments, place rival contracts, and master risk-reward death racing.",
+   "category": "game",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Asteria",
+   "website": "https://asteria.txpipe.io",
+   "description": "Fully on-chain strategy game built for developers. Pilot a spaceship across a 2D grid where every entity is a Cardano eUTXO and Plutus contract.",
+   "category": "game",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/txpipe/asteria",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Ale & Axes",
+   "website": "https://aleaxes.com/",
+   "description": "Mobile and browser fantasy RPG built on Cardano. NFTs unlock in-game perks, advanced tokenomics reward long-term play, and web2 and web3 gamers play together.",
+   "category": "game",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Clarity Protocol",
+   "website": "https://www.clarity.community/",
+   "description": "Community governance and management toolkit usable by any Cardano project. Provides proposal flows, voting, treasury controls, and member registries.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Indigo",
+   "website": "https://indigoprotocol.io/",
+   "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/IndigoProtocol/indigo-upgrade-details-v2",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 2448,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Arp Radio",
+   "website": "https://arpradio.media",
+   "description": "Cardano music ecosystem player. Discover, mint, and play CIP-60 music NFT collections in a custom audio player tuned to consensus and slot timing.",
+   "category": "other",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "CGOV",
+   "website": "https://app.cgov.io/",
+   "description": "A governance monitoring dashboard to track and analyze on-chain governance actions, including active, ratified, and expired proposals on the Cardano blockchain.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/nomos-guild/cgov",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Sundae Treasury Dashboard",
+   "website": "https://treasury.sundae.fi/",
+   "description": "A smart contract-based treasury management platform by Sundae Labs for transparent milestone-based fund disbursements from Cardano governance actions.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/SundaeSwap-finance/treasury-contracts",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Supply Summary",
+   "website": "https://cardano.org/insights/supply/summary/",
+   "description": "Explore historical trends in Cardano's ada supply distribution, including reserves, rewards, treasury, and deposits across epochs.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "WanBridge",
+   "website": "https://bridge.wanchain.org/AssetBridge",
+   "description": "Decentralized cross-chain bridge infrastructure connecting Cardano with multiple EVM and non-EVM networks via threshold-signature relayers.",
+   "category": "bridge",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "UVerify",
+   "website": "https://uverify.io",
+   "description": "Every fingerprint is a fully interactive decentralized app: customziable, shareable, instantly verifiable, and permanent. No blockchain experience required.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/UVerify-io",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {
+    "txCount30d": 317,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "CommitProof",
+   "website": "https://commitproof.com",
+   "description": "Prove what you knew and when. Hash any file or text locally, then commit the proof to Cardano. Your original never leaves your device. The timestamp is public and verifiable.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Plutus Quiz V1000",
+   "website": "https://server-tools.grahamsnumberplus1.com/quiz_V1000/quiz-V1000.html",
+   "description": "Free-to-enter knowledge quiz built on Cardano Plutus smart contracts. Players submit encrypted answers on-chain; the highest scorer claims the prize.",
+   "category": "game",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "TapDano",
+   "website": "https://tapdano.com",
+   "description": "Verifiable proof infrastructure combining NFC hardware identity with on-chain records on Cardano. Enables cryptographic proof of attendance and compliance.",
+   "category": "identity",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Claimpaign",
+   "website": "https://claimpaign.com",
+   "description": "Cardano airdrop tool for real-world token distribution. Recipients claim from QR codes instead of receiving wallet pushes, putting them in control (CIP-99).",
+   "category": "distribution",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Wayup",
+   "website": "https://www.wayup.io",
+   "description": "Cardano NFT marketplace by Anvil. Continues the smart contracts of JpgStore as the platform sunsets, so existing listings and royalties keep working.",
+   "category": "marketplace",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {
+    "txCount30d": 6760,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "Surf Lending",
+   "website": "https://surflending.org",
+   "description": "Pooled lending protocol with isolated markets, each with its own risk profile, for earning interest and borrowing against Cardano native tokens.",
+   "category": "lending",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Hizz",
+   "website": "https://www.hizz.io",
+   "description": "Hizz is a live Cardano trading terminal for fast token discovery, AI-powered signals, smart wallet tracking, and seamless trade execution across the Cardano ecosystem.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Extended UTxO",
+   "website": "https://extendedutxo.com",
+   "description": "An interactive course on Cardano's Extended UTxO model. Work through playgrounds and simulators, then build and validate your own transactions in a sandbox.",
+   "category": "education",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Bending AI",
+   "website": "https://bending.ai",
+   "description": "Cardano DeFi analytics platform with AI-powered insights, real-time token and wallet tracking, and on-chain data visualization for traders and investors.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "DRepTalk",
+   "website": "https://dreptalk.com",
+   "description": "Governance tool for Cardano: delegate your voting power to a DRep, register as a DRep, and discuss every on-chain governance action beside live vote data.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/katomm/dreptalk.com",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": true,
+   "metrics": {
+    "txCount30d": 92,
+    "txWindow": {
+     "start": "2026-10-26T21:45:28",
+     "end": "2026-11-25T21:44:42"
+    }
+   }
+  },
+  {
+   "source": "cardano-org",
+   "name": "EchoForge",
+   "website": "https://echoforgellc.tech",
+   "description": "EchoForge is a B2B2C identity and proof layer on Cardano. EchoCert verifies credentials, EchoUploader proves file, EchoID adds wallet identity through EchoDash.",
+   "category": "notary",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/EchoForge-Dev/Aiken_Smart-Contract",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Adapools",
+   "website": "https://adapools.xyz",
+   "description": "Adapools is a Cardano stake pool explorer with live block updates, epoch progress, pool metrics, delegation activity, and retirement filings.",
+   "category": "pooltool",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/schmidko/adapools",
+   "openSource": true,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "Super Cardano",
+   "website": "https://supercardano.com",
+   "description": "Cardano token terminal and chain explorer on its own node and indexer, with a screener, charts, holders grouped by stake key, risk checks and a wallet lookup.",
+   "category": "analytics",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "DRep Forum",
+   "website": "https://drep.forum",
+   "description": "Discover DReps and voting histories, register or manage your DRep, delegate from your wallet, vote with rationales, and trace treasury withdrawals to funded projects and vendors.",
+   "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  }
+ ]
+}

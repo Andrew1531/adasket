@@ -1,0 +1,2546 @@
+{
+ "source": "essential-cardano",
+ "fetchedAt": "2026-12-02T22:08:46.487Z",
+ "records": [
+  {
+   "source": "essential-cardano",
+   "name": "Ergo",
+   "website": "https://ergoplatform.org/en/",
+   "description": null,
+   "category": "Oracles",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Charli3",
+   "website": "https://charli3.io/",
+   "description": null,
+   "category": "Oracles",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "nut.link",
+   "website": "https://nut.link/",
+   "description": null,
+   "category": "Oracles",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "WolframAlpha",
+   "website": "https://www.wolframalpha.com/",
+   "description": null,
+   "category": "Oracles",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "API3",
+   "website": "https://api3.org/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Credmark",
+   "website": "https://credmark.com/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Helixworks",
+   "website": "https://helix.works/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "InsideLine Inc.",
+   "website": "https://insideline.io/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Moneyflow Organization",
+   "website": "https://moneyflow.org/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Quidli",
+   "website": "https://quid.li/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Sempo",
+   "website": "https://withsempo.com/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Tesseract",
+   "website": "https://tesseract.one/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Token Allies",
+   "website": "https://tokenallies.com/",
+   "description": null,
+   "category": "Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IOHK Atala Prism",
+   "website": "https://www.atalaprism.io/",
+   "description": null,
+   "category": "Layer 2 Solutions",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IOHK Atala Trace",
+   "website": "https://iohk.io/enterprise/",
+   "description": null,
+   "category": "Layer 2 Solutions",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IOHK Atala Scan",
+   "website": "https://iohk.io/enterprise/",
+   "description": null,
+   "category": "Layer 2 Solutions",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "EMURGO Traceability",
+   "website": "https://emurgo.io/our-products#emurgo-traceability",
+   "description": null,
+   "category": "Layer 2 Solutions",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "BeefChain",
+   "website": "https://beefchain.com/",
+   "description": null,
+   "category": "Deployments",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Blue Korintji Coffee",
+   "website": "https://www.bluekorintji.com/",
+   "description": null,
+   "category": "Deployments",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "New Balance",
+   "website": "https://www.newbalance.com/",
+   "description": null,
+   "category": "Deployments",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Scantrust",
+   "website": "https://www.scantrust.com/",
+   "description": null,
+   "category": "Deployments",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Foreon Network",
+   "website": "https://foreon.network/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Aada Finance",
+   "website": "https://aada.finance/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ADAX",
+   "website": "https://adax.pro/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ada Finance",
+   "website": "https://adafinance.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ardana",
+   "website": "https://ardana.org/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Anetabtc",
+   "website": "https://www.anetabtc.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Astarter",
+   "website": "https://astarter.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Bondly",
+   "website": "https://bondly.finance/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CBTC Bridge",
+   "website": "https://cbtcbridge.com",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Celsius",
+   "website": "https://celsius.network/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Coinlink",
+   "website": "https://coinlink.finance/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Defire",
+   "website": "https://www.defire.fi/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Generation Two Securitization",
+   "website": "https://www.gentwo.com/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Genius Yield",
+   "website": "https://www.geniusyield.co/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Hard Blue",
+   "website": "https://hard.blue/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Kick.io",
+   "website": "https://kick.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "KubeCoin",
+   "website": "https://kubecoin.org/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "MELD",
+   "website": "https://meld.com/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Optim Finance",
+   "website": "https://optim.finance/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Shareslake",
+   "website": "https://www.shareslake.com/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Venus",
+   "website": "https://venus.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "VyFinance",
+   "website": "https://vyfi.io/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Wave",
+   "website": "https://wavegp.com/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardashift",
+   "website": "https://cardashift.com/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "B58 Finance",
+   "website": "https://b58.finance/",
+   "description": null,
+   "category": "DeFi and Capital Markets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IOHK Atala Prism",
+   "website": "https://www.atalaprism.io/",
+   "description": null,
+   "category": "Identity Eco Systems",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IAMX",
+   "website": "https://iamx.id/",
+   "description": null,
+   "category": "Identity Eco Systems",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Blockademia",
+   "website": "https://blockademia.com/",
+   "description": null,
+   "category": "Identity Eco Systems",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Pet Registry",
+   "website": "https://petregistry.io/",
+   "description": null,
+   "category": "Identity Eco Systems",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Adax",
+   "website": "https://adax.pro/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "AdaSwap",
+   "website": "https://adaswap.app/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Astro Swap",
+   "website": "https://www.astroswap.app/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Byron DEX",
+   "website": "https://byron.network/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardashift",
+   "website": "https://cardashift.com/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardax",
+   "website": "https://cardax.io/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardStarter",
+   "website": "https://www.cardstarter.io/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "DOEX",
+   "website": "https://www.doex.org/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Spectrum",
+   "website": "https://spectrum.fi/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "GADA",
+   "website": "https://gada.finance/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Maladex",
+   "website": "https://maladex.com/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Meowswap",
+   "website": "https://meowswap.fi/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Minswap",
+   "website": "https://minswap.org/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Mirqur",
+   "website": "https://mirqur.io/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "MuesliSwap",
+   "website": "https://ada.muesliswap.com/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Occam",
+   "website": "https://occam.fi/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Polyswap",
+   "website": "https://polyswap.io/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ray Network",
+   "website": "https://rraayy.com/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Sundaeswap",
+   "website": "https://www.sundaeswap.finance/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Thothus",
+   "website": "https://thothus.io",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "WingRiders",
+   "website": "https://www.wingriders.com/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Bashoswap",
+   "website": "https://bashoswap.finance/",
+   "description": null,
+   "category": "Decentralized Exchanges (DEXs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ada Blobs",
+   "website": "https://adablobs.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Atomic Swap",
+   "website": "https://atomic-swap.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardahub",
+   "website": "https://cardahub.io/home",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CNFTSwap",
+   "website": "https://cnftswap.me/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "DripDropz",
+   "website": "https://dripdropz.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Martify",
+   "website": "https://martify.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Trading Tent",
+   "website": "https://www.tradingtent.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Tosi Drop",
+   "website": "https://tosidrop.io/",
+   "description": null,
+   "category": "Decentralized Applications (DAPPs)",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Adadao",
+   "website": "https://adadao.org",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ADAlend",
+   "website": "https://adalend.finance/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "AdaPay",
+   "website": "https://adapay.finance/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Coti",
+   "website": "https://coti.io",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "LiqwidX",
+   "website": "https://www.liqwidx.org/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Metaps+",
+   "website": "https://metaps.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Paribus",
+   "website": "https://paribus.io/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Revuto",
+   "website": "https://revuto.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Shopify",
+   "website": "https://www.shopify.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Simplex",
+   "website": "https://www.simplex.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Sirin Labs",
+   "website": "https://sirinlabs.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "WooCommerce",
+   "website": "https://woocommerce.com/",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NMKR Pay",
+   "website": "https://www.nmkr.io/pay",
+   "description": null,
+   "category": "Payments and Lending",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "C-fund",
+   "website": "https://cfund.vc/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardanoPad",
+   "website": "https://cardanopad.net/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardence",
+   "website": "https://cardence.io/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardashift",
+   "website": "https://cardashift.com/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Defipronto",
+   "website": "https://defipronto.com/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Dlab",
+   "website": "https://dlab.vc/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Project Catalyst",
+   "website": null,
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Teiki",
+   "website": "https://teiki.network/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Y2X",
+   "website": "https://y2x.io/",
+   "description": null,
+   "category": "Incubators and Funding",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ALLIN",
+   "website": "https://betallin.io",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Bears Club",
+   "website": "https://bearsclub.io",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "BITKE - FPS GAME",
+   "website": "https://playbitke.com",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "BingoToken",
+   "website": "https://bingochain.io",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "BlockchainGames",
+   "website": "https://www.blockchaingames.company/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardania",
+   "website": "https://cardania.com/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Warriors",
+   "website": "https://www.cardanowarriors.io/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardacity",
+   "website": "https://carda.city",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardanoTales",
+   "website": "https://cardanotales.com",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardenia City",
+   "website": "https://cardenia.city/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Carnivilla",
+   "website": "https://carnivilla.com/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cicada Tactics",
+   "website": "https://cicadatactics.com",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CryptoBisons",
+   "website": null,
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "DinoDapp",
+   "website": "https://dinodapp.com",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Drunken Dragon",
+   "website": "https://www.drunkendragon.games/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "DUO",
+   "website": "https://www.getduo.gg",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "FiveFamilies",
+   "website": "https://fivefamilies.net",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ONIVERSE",
+   "website": "https://oniversegame.com/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "HorrorCubes",
+   "website": "https://horrocubes.io/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "MADAX",
+   "website": "https://www.info.141x.io/",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ridotto",
+   "website": "https://ridotto.io",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "The Open Source Cardano Lottery",
+   "website": null,
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "World of Pirates",
+   "website": "https://worldofpirates.io",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NMKR Games",
+   "website": "https://www.nmkr.io/games",
+   "description": null,
+   "category": "Games and Entertainment",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "BlockchainArt.Works | 6M-BLOCKS",
+   "website": "https://blockchainart.works/6m-blocks/",
+   "description": null,
+   "category": "Miscellaneous",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Gift Card Generator",
+   "website": "https://randomfrenchpool.com/en/cards",
+   "description": null,
+   "category": "Miscellaneous",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Moneyflow Personal Money Management",
+   "website": "https://moneyflow.org/",
+   "description": null,
+   "category": "Miscellaneous",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Native tokens explainer",
+   "website": "https://docs.cardano.org/native-tokens/learn",
+   "description": null,
+   "category": "Native Tokens",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Native tokens explainer video",
+   "website": null,
+   "description": null,
+   "category": "Native Tokens",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Minting NFTs explainer",
+   "website": "https://developers.cardano.org/docs/native-tokens/minting-nfts",
+   "description": null,
+   "category": "Native Tokens",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Mehen - USDM",
+   "website": "https://mehen.io",
+   "description": null,
+   "category": "Stablecoins",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Adalite",
+   "website": "https://adalite.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Adaly Wallet",
+   "website": "https://t.co/YbshCCU13n?amp=1",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Atomic wallet",
+   "website": "https://atomicwallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Begin Wallet",
+   "website": "https://begin.is/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Byron Wallet",
+   "website": "https://byron.network/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardWallet",
+   "website": "https://cardwallet.fi/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Coin Wallet",
+   "website": "https://coin.space/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Crypto Storage AG",
+   "website": "https://www.cryptofinance.ch/en/storage/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Daedalus",
+   "website": "https://daedaluswallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ellipal",
+   "website": "https://www.ellipal.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Eternl",
+   "website": "https://eternl.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Exodus",
+   "website": "https://www.exodus.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Flint Wallet",
+   "website": "https://flint-wallet.com",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Game Changer Wallet",
+   "website": "https://gamechanger.finance/welcome",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "GeroWallet",
+   "website": "https://gerowallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Guarda Wallet",
+   "website": "https://guarda.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Infinito wallet",
+   "website": "https://www.infinitowallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ledger",
+   "website": "https://www.ledger.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Medusa Adawallet",
+   "website": "https://adawallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NamiWallet",
+   "website": "https://namiwallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NuFi",
+   "website": "https://nu.fi/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Revolut",
+   "website": "https://www.revolut.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Revuto",
+   "website": "https://revuto.com/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Simple Hold",
+   "website": "https://simplehold.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Tangem",
+   "website": "https://tangem.com/apps/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Trezor",
+   "website": "https://trezor.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Typhon Wallet",
+   "website": "https://typhonwallet.io/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Yoroi",
+   "website": "https://yoroi-wallet.com/#/",
+   "description": null,
+   "category": "Wallets",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardanoWall",
+   "website": "https://cardanowall.com/",
+   "description": null,
+   "category": "Metadata",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ada calculator",
+   "website": "https://adacalculator.com/",
+   "description": null,
+   "category": "Ada Calculators",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ADA Calculators - MajorPool.net",
+   "website": "https://majorpool.net/calculators",
+   "description": null,
+   "category": "Ada Calculators",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano ADA Gainz calculator",
+   "website": "https://cardanogainz.com",
+   "description": null,
+   "category": "Ada Calculators",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "The ADAlator",
+   "website": "https://adalator.com/",
+   "description": null,
+   "category": "Ada Calculators",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Blockfrost.io",
+   "website": "https://blockfrost.io",
+   "description": null,
+   "category": "Infrastructure Providers",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Dandelion",
+   "website": "https://gimbalabs.com/gimbalgrid/9",
+   "description": null,
+   "category": "Infrastructure Providers",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NMKR Studio",
+   "website": "https://www.nmkr.io/studio",
+   "description": null,
+   "category": "Infrastructure Providers",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NOWNodes - free API key",
+   "website": "http://bit.do/nownodes-cardano",
+   "description": null,
+   "category": "Infrastructure Providers",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Chain49",
+   "website": "https://chain49.com/",
+   "description": null,
+   "category": "Infrastructure Providers",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Quantstamp",
+   "website": "https://quantstamp.com/",
+   "description": null,
+   "category": "Audits",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "FP Complete",
+   "website": "https://www.fpcomplete.com/",
+   "description": null,
+   "category": "Audits",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "R9B",
+   "website": "https://www.cybersecurityintelligence.com/root9b-r9b-6089.html",
+   "description": null,
+   "category": "Audits",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Milkomeda",
+   "website": "http://milkomeda.com",
+   "description": null,
+   "category": "Sidechain Solutions",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Profiler",
+   "website": "https://profiler.biz/",
+   "description": null,
+   "category": "Abuse Detection & Prevention",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Phishing Bot",
+   "website": null,
+   "description": null,
+   "category": "Abuse Detection & Prevention",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Liqwid",
+   "website": "https://www.liqwid.finance/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Starter Kits + APIs",
+   "website": "https://gimbalabs.com/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "PoolTool Platform Upgrade",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBalo"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Lovelace Academy Marlowe Plutus",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBanB"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Haskell/Plutus/Marlowe Education",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBak5"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ouroboros over RINA",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBbCm"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Create message signing standard",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBa0q"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Pet Registry dApp + ₳Pay API",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBbDe"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano for Mobile dApp Developers",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBbD9"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IoT Utility Dapp - Sign Tx Arduino",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBbJq"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Japan Cardano Governance Association-Meetings & Communities & Podcasts",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://ideascale.com/t/UM5UZBa7J"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Liqwid",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333395-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Ada Tx to Trigger IoT + IO HW Spins",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334417-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Comprehensive NFT Framework Collab",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334521-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Digital Asset Inheritance",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333096-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Decentralized Accounting <- IFRS",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333447-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Food traceability solution - Africa",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334507-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Dapp for business contracts",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333905-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "The Basket DApp - 売買カート",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333127-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Python module",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333770-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Visual Studio Smart Contract Plugin",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333827-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Liqwid Developer Portal",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333382-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "CardanoSharp - .NET Library",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://github.com/CardanoSharp"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano IntelliJ IDEA Plugin",
+   "website": "https://intelliada.bloxbean.com/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano serialization library in Go",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334110-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Metadata oracle node",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334228-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ABCD",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333467-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ADA MakerSpace - DEV lessons",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334235-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Metadata oracles explorer",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/334106-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Write Dapps as continuous workflows",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333838-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Grow Africa, Grow Cardano",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333079-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Scale-UP Cardano's DeFi Ecosystem",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/333399-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Address Gap in SPO Education/Comms",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/323251-48088"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "TADATek Insights - A community for Vietnamese",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/c/idea/403484"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardax - DEX on Cardano",
+   "website": "https://cardax.io/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst School",
+   "website": "https://thecatalyst.school/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Swarm",
+   "website": "https://catalystswarm.com/",
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Testnet Cardanoscan Explorer",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBivb"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Rust SDK update for Alonzo",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBitW"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "C# SDK for Blockfrost API",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyB"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Elixir SDK",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiOH"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano JS API",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiPS"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Wallet Flutter SDK",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBivs"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Metadata oracle endpoint in Yoroi",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBipP"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Websocket link for Blockfrost API",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBix4"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT Key",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBilz"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano IPFS chronicles",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyY"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Glow Formal verification",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBix7"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Free Commerce payment gateway",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiQQ"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Localize Yoroi for Slovak market",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBipV"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "End-to-End No-code Cardano Apps",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBix3"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Localize Yoroi for Czech market",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBipW"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Arnot - iOS SDK",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiN7"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT Guaranteed Storage",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiPr"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Quality-Assurance-DAO",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBigN"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT-DAO EZ-Pay API wallet connector",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBinj"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Artificial Intelligence/ML API",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBidT"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Step-by-Step Guide",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiNh"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT-DAO EZ-On Interop NFTs",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBinp"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT-DAO EZ-Name",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBioG"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Tokenizing GitHub Pull request",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiQf"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Connector",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBitY"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "The Quest for ADA",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBif8"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "nft-maker.io -> Full NFT platform",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBify"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "DaPassword - a password manager",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiQX"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "iGIVit - The Future of Giving",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBigv"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT-DAO EZ-Honor contribution token",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyK"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Community Tools",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiTx"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Site",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiPK"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Open Ideas and Data For Cooperation",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiin"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Tutorial for Community Advisors",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiSh"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "IdeaScale Improvements",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyv"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Developer Evangelist Japan",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBitb"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Site",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiOa"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "FREE MONEY Direct Marketing",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBinW"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "WADA Media Funnel for Proposers",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBitq"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Hands-On Marketing in Addis Ababa",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBikh"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ALDEA Wiki - Cardano Encyclopedia",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiso"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Inner-View with KEWW Video Series",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiOt"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "WADA Uni Students Catalyst Registry",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBivg"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "PCDiscord - Bot to Assign Roles",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyQ"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ALDEA Catalyst Spanish Support Site",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBisa"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Barriers to Entry = Proposals",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBixr"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Site",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiO7"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "PCDiscord Miro board for Onboarding",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyn"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Catalyst Site",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiOw"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "PCDiscord - Bot to create channels",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiyR"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Charles Hoskinson in Russian",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiRY"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Control your data - privacy ledger",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiO1"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Graph DB Sidechain with Fluree",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiuM"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Oracle Performance Metrics",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBipR"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Blockchain Authentication Mechanism",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBilk"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "C64 NFTs Minter",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBivI"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Africa Opensource Pharma & Medicine",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBixl"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "No-Code For Creative Africa",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBidU"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Introducing Empowa",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiwa"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardano Student Clubs in Ethiopia",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiik"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ADA news in African languages",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBip2"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Networking events",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBijG"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Paper wallet terminal for in a shop",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiRa"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cashout and Buy ADA in Ethiopia",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBibU"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Liqwid Protocol Security Audit",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBimI"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Liqwid x Credmark R&D on Loan Risks",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBimz"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "MinSwap - Multi-pool DEX",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiwn"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Dandelion",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBius"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Smart Contract Audit Token SCAT DAO",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBibc"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "NFT Business models",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiy1"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Atala PRISM DID Mass-Scale Adoption",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiNv"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Disaster",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiUS"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Scale-UP Cardano's Community Hubs",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBiuP"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Improve and Grow Auditability",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBinJ"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "ErgoDex Plutus Port",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "http://app.ideascale.com/t/UM5UZBisN"
+  },
+  {
+   "source": "essential-cardano",
+   "name": "Cardol.io",
+   "website": null,
+   "description": null,
+   "category": "Project Catalyst Startups",
+   "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md",
+   "appliedForFunding": true,
+   "fundingLink": "https://cardano.ideascale.com/a/dtd/Cardol-io-Portfolio-Tracker/370255-48088"
+  }
+ ]
+}

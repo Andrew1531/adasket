@@ -1,0 +1,1326 @@
+{
+ "source": "defillama",
+ "fetchedAt": "2026-12-02T22:08:46.753Z",
+ "records": [
+  {
+   "source": "defillama",
+   "name": "Binance CEX",
+   "website": "https://www.binance.com",
+   "description": "Binance is a cryptocurrency exchange which is the largest exchange in the world in terms of daily trading volume of cryptocurrencies",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/binance-cex",
+   "github": null,
+   "twitter": "https://x.com/binance",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 66438356
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bybit",
+   "website": "https://www.bybit.com",
+   "description": "Crypto trading experience elevated. Buy, sell, trade BTC, altcoins & NFTs. Get access to the spot and futures market or stake your coins securely.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bybit",
+   "github": null,
+   "twitter": "https://x.com/Bybit_Official",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 3816664
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitfinex",
+   "website": "https://www.bitfinex.com",
+   "description": "Bitfinex facilitates a graphical trading experience with advanced charting functionality that allows traders to visualise orders, positions and price alerts",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitfinex",
+   "github": null,
+   "twitter": "https://x.com/bitfinex",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Coinbase Bridge",
+   "website": "https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets",
+   "description": "Wrapped tokens backed 1:1 by assets held by Coinbase.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/coinbase-bridge",
+   "github": null,
+   "twitter": "https://x.com/coinbase",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 8215295
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitget",
+   "website": "https://www.bitget.com",
+   "description": "Bitget is the leading crypto exchange platform for crypto derivatives trading.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitget",
+   "github": null,
+   "twitter": "https://x.com/bitget",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 5313877
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Gate",
+   "website": "https://www.gate.com",
+   "description": "Established in 2013, Gate is a cryptocurrency exchange serving over 63 million+ global users. The platform supports spot trading, futures trading, margin trading, and wealth management products for more than 5,500+ digital assets and 12,800+ stock assets, using zero-knowledge technology to ensure transparency and verifiability of user assets. Various Gate entities have obtained or completed regulatory registrations, licences, authorizations, or approvals across various jurisdictions",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/gate",
+   "github": null,
+   "twitter": "https://x.com/Gate",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 10952329
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitstamp",
+   "website": "https://www.bitstamp.net",
+   "description": "Bitstamp makes trading easy, fast & reliable. With live customer support, staking and bank-grade security & insurance. Trusted Crypto Exchange Since 2011.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitstamp",
+   "github": null,
+   "twitter": "https://x.com/Bitstamp",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 11927326
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "HTX",
+   "website": "https://www.htx.com/",
+   "description": "Huobi Global is a world-leading cryptocurrency trading exchange.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/htx",
+   "github": null,
+   "twitter": "https://x.com/HuobiGlobal",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 5289423
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "MEXC",
+   "website": "https://www.mexc.com",
+   "description": "Find your next Moonshot.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/mexc",
+   "github": null,
+   "twitter": "https://x.com/MEXC_Official",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 4
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "KuCoin",
+   "website": "https://www.kucoin.com",
+   "description": "cex",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/kucoin",
+   "github": null,
+   "twitter": "https://x.com/kucoincom",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 14233661
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Poloniex",
+   "website": "https://www.poloniex.com/",
+   "description": "Poloniex is a centralized cryptocurrency exchange platform where users can deposit, trade, and withdraw a wide range of digital assets with order books, spot trading, derivatives markets, and custodial wallet services provided by the platform operator.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/poloniex",
+   "github": null,
+   "twitter": "https://x.com/Poloniex",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 405334
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitkub",
+   "website": "https://www.bitkub.com/",
+   "description": "No.1 licensed bitcoin exchange in Thailand that offers services to individuals who intend to buy, sell cryptocurrency",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitkub",
+   "github": null,
+   "twitter": "https://x.com/BitkubOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 14434958
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SwissBorg",
+   "website": "https://swissborg.com",
+   "description": "Making crypto wealth management accessible to everyone.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/swissborg",
+   "github": null,
+   "twitter": "https://x.com/swissborg",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 3978169
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "OSL Exchange",
+   "website": "https://www.osl.com/en",
+   "description": "OSL Digital Securities is Hong Kong’s first and most established SFC-licensed and insured digital asset exchange. Operating since 2018, the platform provides institutional-grade digital asset services to corporations, financial institutions, professional and retail investors.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/osl-exchange",
+   "github": null,
+   "twitter": "https://x.com/OSL_HK",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 625
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Indodax",
+   "website": "https://indodax.com/",
+   "description": "Indodax is a centralized cryptocurrency exchange established in 2014 and is registered in Indonesia",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/indodax",
+   "github": null,
+   "twitter": "https://x.com/indodax",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 5072105
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitunix",
+   "website": "https://www.bitunix.com",
+   "description": "Global Crypto Derivatives Exchange. Better Liquidity, Better Trading",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitunix",
+   "github": null,
+   "twitter": "https://x.com/BitunixOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 339279
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "NEAR Intents",
+   "website": "https://near.com/",
+   "description": "NEAR Intents are a new type of transaction that allow information, requests, assets, and actions to be exchanged between AI agents, services, and end users",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/near-intents",
+   "github": null,
+   "twitter": "https://x.com/NEARProtocol",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 98042
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "CoinDCX",
+   "website": "https://coindcx.com",
+   "description": "1.3 Crore + Indians choose CoinDCX, India's most valued Crypto Investment App",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/coindcx",
+   "github": null,
+   "twitter": "https://x.com/CoinDCX",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 754157
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitrue",
+   "website": "https://www.bitrue.com",
+   "description": "Bitrue was established by a group of blockchain enthusiasts with a goal of providing complete financial services for the currencies of the future.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitrue",
+   "github": null,
+   "twitter": "https://x.com/BitrueOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 74727
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SoSoValue Indexes",
+   "website": "https://ssi.sosovalue.com/share/MAG7.ssi/0TC050BY?tid=ssi-invite-share-0TC050BY",
+   "description": "The SoSoValue Indexes(SSI) Protocol is a cutting-edge spot index solution designed to make crypto investments simple and secured",
+   "category": "Indexes",
+   "url": "https://defillama.com/protocol/sosovalue-indexes",
+   "github": null,
+   "twitter": "https://x.com/SoSoValueCrypto",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "BloFin",
+   "website": "https://blofin.com",
+   "description": "Trade with Next-gen Experience, Profit from Functioning Strategies, and Keep Your Crypto Safe.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/blofin",
+   "github": null,
+   "twitter": "https://x.com/BloFin_Official",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 168143
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Gate US",
+   "website": "https://www.gate.com/en-us",
+   "description": "Incorporated in the United States in 2020, Gate US leverages the proven expertise and global infrastructure of Gate to deliver a trusted and forward-looking digital asset platform. Built on a foundation of security, compliance, and innovation, Gate US provides access to a wide range of cryptocurrency trading opportunities while upholding the highest regulatory standards. By combining Gate's international leadership in blockchain technology with a localized U.S. approach, Gate US is committed to empowering individuals and institutions to participate confidently in the evolving digital economy.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/gate-us",
+   "github": null,
+   "twitter": "https://x.com/Gate",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 140353
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SoDEX Bridge",
+   "website": "https://ssi.sosovalue.com",
+   "description": "SoDEX is a high-performance order book decentralized exchange (DEX) built on ValueChain.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/sodex-bridge",
+   "github": null,
+   "twitter": "https://x.com/sodex_official",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 43
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "KAIO",
+   "website": "https://www.kaio.xyz/",
+   "description": "KAIO (previous Libre Capital) enables regulated RWAs to thrive in permissionless finance while ensuring seamless compliance, interoperability, and liquidity access.",
+   "category": "RWA",
+   "url": "https://defillama.com/protocol/kaio",
+   "github": null,
+   "twitter": "https://x.com/KAIO_xyz",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Templar Lending",
+   "website": "https://www.templarfi.org/",
+   "description": "Templar is the first Cypher Lending protocol that enables borrowing stablecoins against Bitcoin, or any asset on any chain, without trusting centralized intermediaries. No wrapping, no bridging, no KYC necessary",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/templar-lending",
+   "github": null,
+   "twitter": "https://x.com/TemplarProtocol",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Minswap DEX",
+   "website": "https://minswap.org",
+   "description": "Minswap aims to be the best liquidity provider on the market by integrating the best asset pool models from across the DEX ecosystem into one protocol.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/minswap-dex",
+   "github": null,
+   "twitter": "https://x.com/MinswapDEX",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 11695756
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bitlo",
+   "website": "https://www.bitlo.com/",
+   "description": "Bitlo is a Turkish centralized crypto exchange enabling buying/selling of 90+ assets, fiat‑crypto trading (TRY & USDT), and user‑friendly tools like baskets and social trading.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitlo",
+   "github": null,
+   "twitter": "https://x.com/bitlocom",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 48176
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 6686081
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "NBX",
+   "website": "https://nbx.com",
+   "description": "NBX is a trusted Norwegian exchange, where you can buy and sell cryptocurrency easily and securely. Buy Bitcoin, Ethereum, Cardano and other tokens with card.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/nbx",
+   "github": null,
+   "twitter": "https://x.com/nbxcom",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 41739
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Dano Finance",
+   "website": "https://dano.finance/",
+   "description": "Dano Finance is a decentralized CARDANO exchange for listing and trading Bond Token issued by Optim without central intermediaries.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/dano-finance",
+   "github": null,
+   "twitter": "https://x.com/DanoFinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 4532211
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Wan Bridge",
+   "website": "https://bridge.wanchain.org",
+   "description": "Wanchain, the Wide Area Network chain, is the worlds premier decentralised blockchain interoperability solution.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/wan-bridge",
+   "github": null,
+   "twitter": "https://x.com/wanchain_org",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 621775
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Strike Finance Perpetuals",
+   "website": "https://www.strikefinance.org/",
+   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
+   "category": "Derivatives",
+   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
+   "github": null,
+   "twitter": "https://x.com/strikeperps",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1524719
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V4",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v4",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 3132409
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 3062243
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2798478
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Surf Lending",
+   "website": "https://surflending.org/",
+   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/surf-lending",
+   "github": "https://github.com/flow-lending",
+   "twitter": "https://x.com/surfcardano",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2573106
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Indigo",
+   "website": "https://app.indigoprotocol.io/",
+   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
+   "category": "CDP",
+   "url": "https://defillama.com/protocol/indigo",
+   "github": "https://github.com/IndigoProtocol",
+   "twitter": "https://x.com/Indigo_protocol",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2354204
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Coinsquare",
+   "website": "https://coinsquare.com",
+   "description": "The New Coinsquare is here. Securely buy, HODL, and trade Bitcoin, Ethereum, and more on Coinsquare, Canada's home for digital currency.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/coinsquare",
+   "github": null,
+   "twitter": "https://x.com/Coinsquare",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2141116
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "FluidTokens",
+   "website": "https://app.fluidtokens.com",
+   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/fluidtokens",
+   "github": "https://github.com/FluidTokens",
+   "twitter": "https://x.com/FluidTokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2009003
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Splash Protocol",
+   "website": "https://www.splash.trade",
+   "description": "Splash is a decentralized open-source protocol for efficient market-making and trading on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/splash-protocol",
+   "github": null,
+   "twitter": "https://x.com/splashprotocol",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 1444041
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "NonKYC",
+   "website": "https://nonkyc.io",
+   "description": "NonKYC Exchange. Trade with privacy at NonKYC. Exchanging Crypto. Protecting Identity",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/nonkyc",
+   "github": null,
+   "twitter": "https://x.com/nonkyc_exchange",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 149
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Rosen Bridge",
+   "website": "https://rosen.tech",
+   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/rosen-bridge",
+   "github": null,
+   "twitter": "https://x.com/RosenBridge_erg",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 196032
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "WingRiders",
+   "website": "https://www.wingriders.com",
+   "description": "The DEX on Cardano. Native and fast AMM decentralized exchange platform.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/wingriders",
+   "github": "https://github.com/WingRiders",
+   "twitter": "https://x.com/wingriderscom",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 711915
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "CEX.IO",
+   "website": "http://cex.io/",
+   "description": "CEX.IO, established in 2013 and registered in the UK, is a trusted global cryptocurrency exchange known for its regulatory compliance, deep liquidity, and security-first approach. The platform offers a comprehensive range of services, including spot and margin trading, instant purchases, staking, and crypto card payments",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/cex.io",
+   "github": null,
+   "twitter": "https://x.com/cex_io",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "VyFinance Dex",
+   "website": "https://vyfi.io",
+   "description": "Decentralized Exchange(DEx) Engage with liquidity pools and swap between multiple Cardano assets",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/vyfinance-dex",
+   "github": null,
+   "twitter": "https://x.com/VyFiOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 408701
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "CSWAP DEX",
+   "website": "https://cswap.fi",
+   "description": "A progressive DEX for the Cardano Ecosystem, merging next generation DEX capabilities with NFTfi",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/cswap-dex",
+   "github": null,
+   "twitter": "https://x.com/CswapDEX",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 395192
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V2",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v2",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 353649
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ChainPort",
+   "website": "https://app.chainport.io",
+   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/chainport",
+   "github": null,
+   "twitter": "https://x.com/chain_port",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 84974
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Clarity",
+   "website": "https://www.clarity.community/",
+   "description": "Clarity is a DAO tooling platform on Cardano.",
+   "category": "DAO Service Provider",
+   "url": "https://defillama.com/protocol/clarity",
+   "github": "https://github.com/ClearContracts",
+   "twitter": "https://x.com/clarity_dao",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 266373
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Atrium",
+   "website": "https://atrium.io/",
+   "description": "Atrium is a distributed staking protocol on Cardano that enables users to delegate stake across multiple pools via smart contract powered staking baskets. The Diffusion basket, Cardano's first staking basket, allows simultaneous delegation to 50 community-selected stake pool operators while earning ADA rewards and ATMA tokens.",
+   "category": "Farm",
+   "url": "https://defillama.com/protocol/atrium",
+   "github": "https://github.com/atma-community",
+   "twitter": "https://x.com/atrium_lab",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 240619
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Latoken",
+   "website": "https://latoken.com",
+   "description": "LATOKEN is a centralized cryptocurrency exchange established in 2017 and is registered in Cayman Islands. ",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/latoken",
+   "github": null,
+   "twitter": "https://x.com/latokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 8
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "JPG Store",
+   "website": null,
+   "description": "The leading Cardano NFT marketplace. Find and discover upcoming NFT drops, and buy and sell your favorite NFTs and collectibles with just a few clicks. No escrow, no delays, just connect your wallet and buy with our smart contracts",
+   "category": "NFT Marketplace",
+   "url": "https://defillama.com/protocol/jpg-store",
+   "github": null,
+   "twitter": "https://x.com/jpgstoreNFT",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 113012
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Lenfi",
+   "website": null,
+   "description": "Open-source and decentralized Lending and Borrowing protocol.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/lenfi",
+   "github": "https://github.com/aadafinance",
+   "twitter": "https://x.com/LenfiOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 99658
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "anetaBTC",
+   "website": null,
+   "description": "AnetaBTC is a fully on-chain, decentralized protocol that allows Bitcoin to be directly wrapped on the Ergo and Cardano blockchains. AnetaBTC enables Bitcoin holders to unlock the value of their assets in a secure and efficient environment to provide yield, without selling any Bitcoin and without any third-party custodian involvement.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/anetabtc",
+   "github": "https://github.com/anetabtc",
+   "twitter": "https://x.com/anetaBTC",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com",
+   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/muesliswap",
+   "github": "https://github.com/MuesliSwapTeam",
+   "twitter": "https://x.com/MuesliSwapTeam",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 80627
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Fastex",
+   "website": null,
+   "description": "A Crypto Exchange.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/fastex",
+   "github": null,
+   "twitter": null,
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Yamfore",
+   "website": "https://www.yamfore.com",
+   "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/yamfore",
+   "github": null,
+   "twitter": "https://x.com/yamfore",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 39338
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Optim Finance",
+   "website": "https://optim.finance",
+   "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
+   "category": "Staking Rental",
+   "url": "https://defillama.com/protocol/optim-finance",
+   "github": null,
+   "twitter": "https://x.com/OptimFi",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 38541
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Astarter Launch ISPO",
+   "website": null,
+   "description": "Astarter is a key DeFi infrastructure hub on Cardano that features four core applications: Launchpad(Launchpool), DEX, Money Market & Tech Service Platform, with the backing of EMURGO, a founding entity of the Cardano protocol. Astarter aims to elevate its contribution and bring broader possibilities to the Cardano ecosystem by providing fair, safe, and accessible open finance services to meet existing and future demand in accelerating DeFi apps to empower the next generation of projects built on Cardano.",
+   "category": "Staking Pool",
+   "url": "https://defillama.com/protocol/astarter-launch-ispo",
+   "github": null,
+   "twitter": "https://x.com/AstarterDefiHub",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 31439
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "PBG",
+   "website": "https://www.pbg.io/",
+   "description": "A DeFi platform on Cardano offering Decentralized Vault Portfolios (DVPs) for digital asset management, where the native PBG token represents fully backed shares of the reserve assets locked in the vault.",
+   "category": "Onchain Capital Allocator",
+   "url": "https://defillama.com/protocol/pbg",
+   "github": "https://github.com/PBGToken",
+   "twitter": "https://x.com/PBGtoken",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 24508
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Astarter AMM",
+   "website": null,
+   "description": "Astarter is a key DeFi infrastructure hub on Cardano that features four core applications: Launchpad(Launchpool), DEX, Money Market & Tech Service Platform, with the backing of EMURGO, a founding entity of the Cardano protocol. Astarter aims to elevate its contribution and bring broader possibilities to the Cardano ecosystem by providing fair, safe, and accessible open finance services to meet existing and future demand in accelerating DeFi apps to empower the next generation of projects built on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/astarter-amm",
+   "github": null,
+   "twitter": "https://x.com/AstarterDefiHub",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 22292
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Saturn Swap",
+   "website": null,
+   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/saturn-swap",
+   "github": "https://github.com/Orion-Crypto",
+   "twitter": "https://x.com/SaturnSwapIO",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 12738
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "CherryLend",
+   "website": null,
+   "description": "Multiple Cardano SPO's host an Oracle code",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/cherrylend",
+   "github": null,
+   "twitter": "https://x.com/Cherry_Lend",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 5828
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Genius Yield",
+   "website": null,
+   "description": "Bringing the power of yield optimization to your fingertips. Less hassle, minimize risk, maximize profits.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/genius-yield",
+   "github": "https://github.com/geniusyield",
+   "twitter": "https://x.com/GeniusyieldO",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 4963
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Metera Protocol",
+   "website": null,
+   "description": "Auto-rebalanced token indexes on the Cardano blockchain.",
+   "category": "Indexes",
+   "url": "https://defillama.com/protocol/metera-protocol",
+   "github": null,
+   "twitter": "https://x.com/MeteraProtocol",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 3631
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Encoins",
+   "website": null,
+   "description": "ENCOINS is a decentralized private accounts and payments protocol on the Cardano blockchain.",
+   "category": "Privacy",
+   "url": "https://defillama.com/protocol/encoins",
+   "github": "https://github.com/encryptedcoins",
+   "twitter": "https://x.com/ENCOINS1",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2472
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "reed",
+   "website": "https://reed.finance",
+   "description": "reed is a permissionless, immutable stablecoin protocol on Cardano — lock ADA, mint USDR. 1% one-off fee, zero interest, zero governance.",
+   "category": "CDP",
+   "url": "https://defillama.com/protocol/reed",
+   "github": "https://github.com/reedprotocol",
+   "twitter": "https://x.com/reedprotocol",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 1420
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Lending Pond",
+   "website": null,
+   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/lending-pond",
+   "github": null,
+   "twitter": "https://x.com/lendingpond_ada",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 954
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bodega Market",
+   "website": "https://www.bodegamarket.io",
+   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
+   "category": "Prediction Market",
+   "url": "https://defillama.com/protocol/bodega-market",
+   "github": "https://github.com/bodega-market",
+   "twitter": "https://x.com/BodegaCardano",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 892
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Cerra",
+   "website": null,
+   "description": "Decentralized Profit-Sharing Finance Hub on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/cerra",
+   "github": null,
+   "twitter": "https://x.com/Cerra_io",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 224
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "MAYZ Protocol",
+   "website": "https://www.mayz.io",
+   "description": "MAYZ is a decentralized, permissionless, and non-custodial protocol that allows the creation of Cardano native token funds managed by its community members using the $MAYZ utility token.",
+   "category": "Indexes",
+   "url": "https://defillama.com/protocol/mayz-protocol",
+   "github": null,
+   "twitter": "https://x.com/MAYZProtocol",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 7
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "21.co",
+   "website": null,
+   "description": "Onchain Access to Cross-Chain Liquidity",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/21.co",
+   "github": null,
+   "twitter": "https://x.com/21co__",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ADAX Pro",
+   "website": null,
+   "description": "ADAX is an automated liquidity protocol that facilitates trades within the Cardano ecosystem in a completely decentralized and non-custodial way.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/adax-pro",
+   "github": null,
+   "twitter": "https://x.com/adax_pro",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Meld",
+   "website": null,
+   "description": "MELD is the first DeFi, non-custodial, banking protocol. You can securely lend & borrow both crypto and fiat currencies with ease and stake your MELD tokens for APY.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/meld",
+   "github": "https://github.com/MELD-labs",
+   "twitter": "https://x.com/onMELD",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "MeowSwapFi",
+   "website": null,
+   "description": "MeowSwap combines proprietary L2 scaling technology in conjunction with our DEX to finally offer the only working trading solution fully running on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/meowswapfi",
+   "github": null,
+   "twitter": "https://x.com/Meow_Swap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Revuto",
+   "website": "https://revuto.com",
+   "description": "Block, Snooze, or Approve any subscription payment with Revuto Virtual Debit Cards to protect your money",
+   "category": "Services",
+   "url": "https://defillama.com/protocol/revuto",
+   "github": null,
+   "twitter": "https://x.com/get_revuto",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "World Mobile Token",
+   "website": "https://my.worldmobile.io",
+   "description": "World Mobile Token (WMT) is a cryptocurrency used to power the World Mobile Network, a decentralized mobile network that provides affordable and reliable internet access to remote areas.",
+   "category": "Services",
+   "url": "https://defillama.com/protocol/world-mobile-token",
+   "github": null,
+   "twitter": "https://x.com/wmchain",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Levvy for NFTs",
+   "website": null,
+   "description": "Levvy is an innovative Peer-to-Peer NFT lending protocol that allows NFT owners to access instant liquidity from lenders at efficient market rates.",
+   "category": "NFT Lending",
+   "url": "https://defillama.com/protocol/levvy-for-nfts",
+   "github": null,
+   "twitter": "https://x.com/levvyfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Tangent Protocol",
+   "website": null,
+   "description": "Tangent is the radical Art & Finance project built on the Cardano (ADA) blockchain.",
+   "category": "Yield",
+   "url": "https://defillama.com/protocol/tangent-protocol",
+   "github": "https://github.com/TangentADA",
+   "twitter": "https://x.com/TangentADA",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Levvy for Tokens",
+   "website": null,
+   "description": "Levvy for Tokens is a P2P Orderbook Fungible Lending Protocol on Cardano. Offers fixed APYs and durations with variable LTVs set by users",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/levvy-for-tokens",
+   "github": null,
+   "twitter": "https://x.com/levvyfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "TeddySwap",
+   "website": null,
+   "description": "TeddySwap, the coziest stablecoin DEX on Cardano, aims to revolutionize the Cardano DeFi ecosystem with a secure and efficient stablecoin trading platform. A scalable decentralized exchange and automated liquidity provision protocol for Cardano Stablecoins and Derivatives.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/teddyswap",
+   "github": "https://github.com/teddy-swap",
+   "twitter": "https://x.com/TeddySwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SingularityNet AGIX Staking",
+   "website": "https://staking.singularitynet.io/howitworks",
+   "description": "By staking AGIX tokens, you support the operations of our blockchain network and in doing so you will be rewarded with more AGIX tokens for your contributions",
+   "category": "Staking Pool",
+   "url": "https://defillama.com/protocol/singularitynet-agix-staking",
+   "github": "https://github.com/singnet",
+   "twitter": "https://x.com/SingularityNET",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Iagon",
+   "website": "https://iagon.com",
+   "description": "Iagon is an AI-driven shared storage and compute economy, bridging decentralization with compliance",
+   "category": "Services",
+   "url": "https://defillama.com/protocol/iagon",
+   "github": "https://github.com/Iagonorg",
+   "twitter": "https://x.com/IagonOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Danzo App",
+   "website": "https://danzo.gg/#/arena",
+   "description": "Danzo App is a gamified DeFi platform which includes the Danzo Arena where users can deposit tokens, borrow against holdings, and share in trading and withdrawal fees and the Danzo Casino, a one-of-a-kind degen’s paradise built on Cardano.",
+   "category": "Gaming",
+   "url": "https://defillama.com/protocol/danzo-app",
+   "github": null,
+   "twitter": "https://x.com/DanzoADA",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Orcfax",
+   "website": "https://orcfax.io/",
+   "description": "Orcfax provides decentralized oracle feeds on the Cardano blockchain with triangulated data collection and fully auditable logs",
+   "category": "Oracle",
+   "url": "https://defillama.com/protocol/orcfax",
+   "github": "https://github.com/orcfax",
+   "twitter": "https://x.com/orcfax",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Palm Economy",
+   "website": "https://palmeconomy.io",
+   "description": "Enabling one of the first tokenized commodities platforms, aiming to empower inclusion in emerging markets.",
+   "category": "Farm",
+   "url": "https://defillama.com/protocol/palm-economy",
+   "github": null,
+   "twitter": "https://x.com/palmeconomy",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "DeltaDeFi",
+   "website": "https://www.deltadefi.io",
+   "description": "Hydra-based order book DEX on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/deltadefi",
+   "github": "https://github.com/deltadefi-protocol",
+   "twitter": "https://x.com/DeltaDeFi",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Ada Harvest",
+   "website": "https://ada-harvest.com",
+   "description": "ADA Harvest is a Cardano yield aggregator that deposits ADA into a vault and automatically reallocates across external DeFi protocols to optimize returns.",
+   "category": "Yield Aggregator",
+   "url": "https://defillama.com/protocol/ada-harvest",
+   "github": null,
+   "twitter": "https://x.com/ada_harvest",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,6243 @@
+{
+ "source": "adastack",
+ "fetchedAt": "2026-12-02T22:08:45.568Z",
+ "records": [
+  {
+   "source": "adastack",
+   "name": "Cexplorer Stake Pools",
+   "website": "https://cexplorer.io/pool",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "AdaStat",
+   "website": "https://adastat.net/pools",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CardanoExplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Alethea Pools",
+   "website": "https://alethea.io/pools",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/alethea-io"
+  },
+  {
+   "source": "adastack",
+   "name": "PoolTool",
+   "website": "https://pooltool.io/pools",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PoolTool-io"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Pools",
+   "website": "https://cardanoscan.io/pools",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "Stakada",
+   "website": "https://stakada.io",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Upstream",
+   "website": "https://upstream.org.uk/cardano-stake-pool-explorer",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano-Scan Stake Pools",
+   "website": "https://cardano-scan.com/pools",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Poolinfo.me",
+   "website": "https://poolinfo.me/",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SPO Yellow Pages",
+   "website": "https://spoyellowpages.com/",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lucifer911"
+  },
+  {
+   "source": "adastack",
+   "name": "Armada Alliance",
+   "website": "https://armada-alliance.com",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/armada-alliance/"
+  },
+  {
+   "source": "adastack",
+   "name": "Mission Driven Pools",
+   "website": "https://missiondrivenpools.org",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CardanoMDP"
+  },
+  {
+   "source": "adastack",
+   "name": "xSPO Alliance",
+   "website": "https://www.xspo-alliance.org",
+   "description": null,
+   "category": "stake pool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/xSPO-Alliance"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Rewards",
+   "website": "https://cexplorer.io/rewards",
+   "description": null,
+   "category": "reward tracker",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer/"
+  },
+  {
+   "source": "adastack",
+   "name": "WhenAda",
+   "website": "https://www.whenada.com",
+   "description": null,
+   "category": "reward tracker",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Countdown",
+   "website": "https://cardanocountdown.com/Rewards",
+   "description": null,
+   "category": "reward tracker",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan",
+   "website": "https://cardanoscan.io",
+   "description": null,
+   "category": "reward tracker",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Staking Calculator",
+   "website": "https://cardano.org/calculator",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardaviz",
+   "website": "https://cardaviz.app",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Ada Calculator",
+   "website": "https://adacalculator.com/cardano-staking-calculator",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanoumbrella"
+  },
+  {
+   "source": "adastack",
+   "name": "Antipalos Calculator",
+   "website": "https://antipalos.github.io/cardano-calculator/#calculator",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": "https://github.com/antipalos"
+  },
+  {
+   "source": "adastack",
+   "name": "Armada Alliance",
+   "website": "https://armada-alliance.com",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": "https://github.com/armada-alliance/"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano with Paul Calculators",
+   "website": "https://www.cardanowithpaul.com/calculators",
+   "description": null,
+   "category": "reward calculator",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Calendar",
+   "website": "https://cexplorer.io/calendar",
+   "description": null,
+   "category": "reward calendar",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer/"
+  },
+  {
+   "source": "adastack",
+   "name": "Azure ADA Calendar",
+   "website": "https://azureada.com/epoch-calendar",
+   "description": null,
+   "category": "reward calendar",
+   "url": "https://adastack.io",
+   "github": "https://github.com/AzureADA"
+  },
+  {
+   "source": "adastack",
+   "name": "Hype Staking",
+   "website": "https://hype-staking.com/home",
+   "description": null,
+   "category": "reward calendar",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Maestro Marketplace",
+   "website": "https://www.gomaestro.org/marketplace",
+   "description": null,
+   "category": "ispo explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/maestro-org"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoCube ISPOs",
+   "website": "https://www.cardanocube.com/categories/ispo",
+   "description": null,
+   "category": "ispo explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Prometheus",
+   "website": "https://prometheus.io/",
+   "description": null,
+   "category": "stake pool monitoring tool top",
+   "url": "https://adastack.io",
+   "github": "https://github.com/prometheus"
+  },
+  {
+   "source": "adastack",
+   "name": "Grafana",
+   "website": "https://grafana.com/",
+   "description": null,
+   "category": "stake pool monitoring tool top",
+   "url": "https://adastack.io",
+   "github": "https://github.com/grafana"
+  },
+  {
+   "source": "adastack",
+   "name": "RT View",
+   "website": "https://github.com/IntersectMBO/cardano-node/blob/master/cardano-tracer/docs/cardano-rtview.md",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/IntersectMBO"
+  },
+  {
+   "source": "adastack",
+   "name": "Core Monitor",
+   "website": "https://github.com/happystaking/core-monitor",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/happystaking"
+  },
+  {
+   "source": "adastack",
+   "name": "Watchtower Tools",
+   "website": "https://watchtower.tools/",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bkvpool"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoAPI Mempool Check",
+   "website": "https://mempool.cardanoapi.io/",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dQuadrant"
+  },
+  {
+   "source": "adastack",
+   "name": "Nview",
+   "website": "https://github.com/blinklabs-io/nview",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blinklabs-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Koios gLiveView",
+   "website": "https://developers.cardano.org/docs/operate-a-stake-pool/monitoring-gliveview/",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Light Tools",
+   "website": "https://github.com/orpheus-antpool/cardano-light-tools",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/orpheus-antpool"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Node Audit",
+   "website": "https://github.com/Kirael12/cardano-node-audit",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Kirael12"
+  },
+  {
+   "source": "adastack",
+   "name": "Pool.vet",
+   "website": "https://pool.vet/",
+   "description": null,
+   "category": "stake pool monitoring tool additional",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Intersect Newsletter",
+   "website": "https://intersectmbo.org/news",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Newsletter",
+   "website": "https://www.cardanonewsletter.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Essential Cardano Newsletter by IOG",
+   "website": "https://www.essentialcardano.io/",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Tap in with TapTools",
+   "website": "https://medium.com/@TapInWithTapTools",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Community Digest",
+   "website": "https://cardano.org/newsletter",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Catalyst Newsletter",
+   "website": "https://projectcatalyst.io/news",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Spotlight",
+   "website": "https://cardanospot.beehiiv.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Interviewing Cardano",
+   "website": "https://medium.com/@patryk_karter",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "ThinkGrowCrypto Media",
+   "website": "https://tgcmedia.beehiiv.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "LibεʁLiøη newsletter",
+   "website": "https://liberlion.medium.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Frontier Letter",
+   "website": "https://www.frontierletter.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Daily Digest",
+   "website": "https://cardano.beehiiv.com",
+   "description": null,
+   "category": "newsletter",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adastat.net",
+   "website": "https://adastat.net/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CardanoExplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Alethea.io",
+   "website": "https://alethea.io/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/alethea-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer.io",
+   "website": "https://cexplorer.io/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan",
+   "website": "https://cardanoscan.io/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ/"
+  },
+  {
+   "source": "adastack",
+   "name": "Pool.pm",
+   "website": "https://pool.pm/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SmaugPool/"
+  },
+  {
+   "source": "adastack",
+   "name": "Eutxo.org",
+   "website": "https://eutxo.org/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Blocks Live Explorer",
+   "website": "https://blocks.workwithcardano.com/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/wowica"
+  },
+  {
+   "source": "adastack",
+   "name": "Adastats.info",
+   "website": "https://adastats.info",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Raw Cardano",
+   "website": "https://rawcardano.app/",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/QuixoteSystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Blockchair",
+   "website": "https://blockchair.com/cardano",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blockchair"
+  },
+  {
+   "source": "adastack",
+   "name": "3xpl",
+   "website": "https://3xpl.com/cardano",
+   "description": null,
+   "category": "block explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/3xplcom"
+  },
+  {
+   "source": "adastack",
+   "name": "Pool.pm",
+   "website": "https://pool.pm/",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SmaugPool/"
+  },
+  {
+   "source": "adastack",
+   "name": "Eutxo.org",
+   "website": "https://eutxo.org/",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CGlobe.io",
+   "website": "https://cglobe.io/",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanotech"
+  },
+  {
+   "source": "adastack",
+   "name": "Script Explorer",
+   "website": "https://www.script-explorer.com/",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/QSchlegel/"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Relay Map",
+   "website": "https://cexplorer.io/relays",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Fiatleak ADA Purchases",
+   "website": "https://fiatleak.com/ada",
+   "description": null,
+   "category": "block visualizer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Eutxo.org Mempool",
+   "website": "https://eutxo.org/mempool/live",
+   "description": null,
+   "category": "mempool explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoAPI",
+   "website": "https://mempool.cardanoapi.io/mempool",
+   "description": null,
+   "category": "mempool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanoapi"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardanoscan Mempool",
+   "website": "https://cardanoscan.io/mempoolTransactions",
+   "description": null,
+   "category": "mempool explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoCube",
+   "website": "https://www.cardanocube.com/cardano-ecosystem-interactive-map",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Showcase",
+   "website": "https://developers.cardano.org/showcase",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "DApps on Cardano",
+   "website": "https://dappsoncardano.com/",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Built on Cardano",
+   "website": "https://builtoncardano.com",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "dSociety Real World Projects",
+   "website": "https://dsociety.io/least-harmful",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": "https://github.com/selfdriven-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoLink.net",
+   "website": "https://www.cardanolink.net/Cardanolink/Eng.html",
+   "description": null,
+   "category": "ecosystem directory",
+   "url": "https://adastack.io",
+   "github": "https://github.com/NotMick3"
+  },
+  {
+   "source": "adastack",
+   "name": "Vespr",
+   "website": "https://www.vespr.xyz/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vespr-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Begin",
+   "website": "https://begin.is/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/BeginWallet/begin-core"
+  },
+  {
+   "source": "adastack",
+   "name": "Mantium",
+   "website": "https://www.mantium.app/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tokeo",
+   "website": "https://tokeopay.io/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/TokeoPay"
+  },
+  {
+   "source": "adastack",
+   "name": "Yoroi",
+   "website": "https://yoroi-wallet.com",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Emurgo/yoroi"
+  },
+  {
+   "source": "adastack",
+   "name": "Eternl",
+   "website": "https://eternl.io/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Tastenkunst"
+  },
+  {
+   "source": "adastack",
+   "name": "Trust",
+   "website": "https://trustwallet.com/",
+   "description": null,
+   "category": "mobile wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/trustwallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Lace",
+   "website": "https://www.lace.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk/lace"
+  },
+  {
+   "source": "adastack",
+   "name": "NuFi",
+   "website": "https://nu.fi",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nufi-official/nufi/"
+  },
+  {
+   "source": "adastack",
+   "name": "Yoroi",
+   "website": "https://yoroi-wallet.com",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Emurgo/yoroi"
+  },
+  {
+   "source": "adastack",
+   "name": "Typhon",
+   "website": "https://typhonwallet.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "Eternl",
+   "website": "https://eternl.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Tastenkunst"
+  },
+  {
+   "source": "adastack",
+   "name": "Nami",
+   "website": "https://namiwallet.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk/nami"
+  },
+  {
+   "source": "adastack",
+   "name": "Gero",
+   "website": "https://gerowallet.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Vespr",
+   "website": "https://www.vespr.xyz/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vespr-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Metamask (NuFi Cardano Snap)",
+   "website": "https://metamask.io/",
+   "description": null,
+   "category": "browser wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MetaMask/metamask-extension"
+  },
+  {
+   "source": "adastack",
+   "name": "Daedalus",
+   "website": "https://daedaluswallet.io/",
+   "description": null,
+   "category": "desktop wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk/daedalus"
+  },
+  {
+   "source": "adastack",
+   "name": "Guarda",
+   "website": "https://guarda.com/",
+   "description": null,
+   "category": "desktop wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/guardaco"
+  },
+  {
+   "source": "adastack",
+   "name": "Exodus",
+   "website": "https://www.exodus.com/",
+   "description": null,
+   "category": "desktop wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ExodusMovement"
+  },
+  {
+   "source": "adastack",
+   "name": "Coin Wallet",
+   "website": "https://coin.space/",
+   "description": null,
+   "category": "desktop wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CoinSpace/CoinSpace"
+  },
+  {
+   "source": "adastack",
+   "name": "Atomic",
+   "website": "https://atomicwallet.io/",
+   "description": null,
+   "category": "desktop wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Atomicwallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Ledger",
+   "website": "https://www.ledger.com/",
+   "description": null,
+   "category": "hardware wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ledgerhq"
+  },
+  {
+   "source": "adastack",
+   "name": "Trezor",
+   "website": "https://trezor.io/",
+   "description": null,
+   "category": "hardware wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/trezor/trezor-firmware"
+  },
+  {
+   "source": "adastack",
+   "name": "Tangem",
+   "website": "https://tangem.com/",
+   "description": null,
+   "category": "hardware wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/tangem"
+  },
+  {
+   "source": "adastack",
+   "name": "Keystone",
+   "website": "https://keyst.one/",
+   "description": null,
+   "category": "hardware wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/KeystoneHQ/keystone3-firmware"
+  },
+  {
+   "source": "adastack",
+   "name": "NuFi",
+   "website": "https://nu.fi",
+   "description": null,
+   "category": "web wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nufi-official/nufi/"
+  },
+  {
+   "source": "adastack",
+   "name": "Eternl",
+   "website": "https://eternl.io/",
+   "description": null,
+   "category": "web wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Tastenkunst"
+  },
+  {
+   "source": "adastack",
+   "name": "Adalite",
+   "website": "https://adalite.io/",
+   "description": null,
+   "category": "web wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vacuumlabs/adalite"
+  },
+  {
+   "source": "adastack",
+   "name": "GameChanger",
+   "website": "https://gamechanger.finance/",
+   "description": null,
+   "category": "web wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/GameChangerFinance/gamechanger.wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Lace",
+   "website": "https://www.lace.io/",
+   "description": null,
+   "category": "paper wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk/lace"
+  },
+  {
+   "source": "adastack",
+   "name": "NMKR Paper",
+   "website": "https://www.nmkr.io/paper-wallet",
+   "description": null,
+   "category": "paper wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nftmakerio"
+  },
+  {
+   "source": "adastack",
+   "name": "MintMatrix Paper Wallets",
+   "website": "https://mintmatrix.io/paper-wallets",
+   "description": null,
+   "category": "paper wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MintMatrix"
+  },
+  {
+   "source": "adastack",
+   "name": "CF Identity",
+   "website": "https://identity.cardanofoundation.org/",
+   "description": null,
+   "category": "identity wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/cf-identity-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "BlockTrust",
+   "website": "https://blocktrust.dev/identitywallet",
+   "description": null,
+   "category": "identity wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bsandmann/blocktrust-identity-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Veridian",
+   "website": "https://www.veridian.id/",
+   "description": null,
+   "category": "identity wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Socious",
+   "website": "https://socious.io/",
+   "description": null,
+   "category": "identity wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/socious-io/socious-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "IAMX",
+   "website": "https://iamx.id/",
+   "description": null,
+   "category": "identity wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iamxid"
+  },
+  {
+   "source": "adastack",
+   "name": "BroClan",
+   "website": "https://broclan.io/",
+   "description": null,
+   "category": "multisig wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/leo42/BroClanWallet"
+  },
+  {
+   "source": "adastack",
+   "name": "ADAO Round Table",
+   "website": "https://round-table.vercel.app",
+   "description": null,
+   "category": "multisig wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ADAOcommunity/round-table"
+  },
+  {
+   "source": "adastack",
+   "name": "Iagon LedgerFlow",
+   "website": "https://docs.iagon.com/overview/products/ledgerflow",
+   "description": null,
+   "category": "multisig wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iagonorg"
+  },
+  {
+   "source": "adastack",
+   "name": "Mesh Multisig",
+   "website": "https://multisig.meshjs.dev/",
+   "description": null,
+   "category": "multisig wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MeshJS"
+  },
+  {
+   "source": "adastack",
+   "name": "Sundae Sorbet",
+   "website": "https://github.com/SundaeSwap-finance/Sorbet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance/Sorbet"
+  },
+  {
+   "source": "adastack",
+   "name": "WingRiders Wallet",
+   "website": "https://github.com/WingRiders/wallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/WingRiders/"
+  },
+  {
+   "source": "adastack",
+   "name": "MLabs Dev",
+   "website": "https://github.com/mlabs-haskell/cardano-dev-wallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mlabs-haskell/cardano-dev-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "P2P Wallet",
+   "website": "https://github.com/fallen-icarus/p2p-wallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fallen-icarus/p2p-wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Mynth CLI",
+   "website": "https://github.com/MynthAI/wallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MynthAI/wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Stealth",
+   "website": "https://github.com/while0x1/stealthWallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/while0x1/stealthWallet"
+  },
+  {
+   "source": "adastack",
+   "name": "Blinklabs Bursa",
+   "website": "https://github.com/blinklabs-io/bursa",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blinklabs-io/bursa"
+  },
+  {
+   "source": "adastack",
+   "name": "Seedelf",
+   "website": "https://github.com/logical-mechanism/Seedelf-Wallet",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/logical-mechanism/Seedelf-Wallet"
+  },
+  {
+   "source": "adastack",
+   "name": "TxPipe CShell",
+   "website": "https://github.com/txpipe/cshell",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/txpipe/cshell"
+  },
+  {
+   "source": "adastack",
+   "name": "Intersect Cardaminal CLI",
+   "website": "https://github.com/IntersectMBO/cardaminal",
+   "description": null,
+   "category": "dev wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/IntersectMBO/cardaminal"
+  },
+  {
+   "source": "adastack",
+   "name": "Godot Wallet",
+   "website": "https://mlabs-haskell.github.io/godot-cardano/",
+   "description": null,
+   "category": "specialized wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mlabs-haskell/godot-cardano"
+  },
+  {
+   "source": "adastack",
+   "name": "Salesforce Wallet",
+   "website": "https://github.com/MuKnSys/ada-wallet-for-salesforce",
+   "description": null,
+   "category": "specialized wallet",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MuKnSys/ada-wallet-for-salesforce"
+  },
+  {
+   "source": "adastack",
+   "name": "Artificial Superintelligence Alliance",
+   "website": "https://superintelligence.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Sync AI",
+   "website": "https://www.syncai.network/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Masumi Network",
+   "website": "https://www.masumi.network/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/masumi-network"
+  },
+  {
+   "source": "adastack",
+   "name": "Farmroll",
+   "website": "https://farmroll.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SingularityNET",
+   "website": "https://singularitynet.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/singnet"
+  },
+  {
+   "source": "adastack",
+   "name": "Chakra Agents",
+   "website": "https://chakra-ai.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Quorina",
+   "website": "https://quorina.com/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/inimrod"
+  },
+  {
+   "source": "adastack",
+   "name": "Hey Octo",
+   "website": "https://heyocto.ai/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/selfdriven-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Quatern.ai",
+   "website": "https://quatern.ai/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/quatern-ai"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoGPT",
+   "website": "https://cardanogpt.ai/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanogpt"
+  },
+  {
+   "source": "adastack",
+   "name": "Nunet",
+   "website": "https://www.nunet.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://gitlab.com/nunet"
+  },
+  {
+   "source": "adastack",
+   "name": "Catsky AI",
+   "website": "https://catsky.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Dedium",
+   "website": "https://dedium.io/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Market Raker",
+   "website": "https://raker.market/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/marketraker"
+  },
+  {
+   "source": "adastack",
+   "name": "RejuveAI",
+   "website": "https://www.rejuve.ai/",
+   "description": null,
+   "category": "ai dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Rejuve"
+  },
+  {
+   "source": "adastack",
+   "name": "Xerberus",
+   "website": "https://xerberus.io/",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/XerberusTeam"
+  },
+  {
+   "source": "adastack",
+   "name": "Tempo DApp Ranking",
+   "website": "https://tempo.vote/dapp-ranking",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Audit Ocean",
+   "website": "https://auditocean.com/projects",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SCATDAO"
+  },
+  {
+   "source": "adastack",
+   "name": "DYOR Tool",
+   "website": "https://dyortool.io/",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SCATDAO"
+  },
+  {
+   "source": "adastack",
+   "name": "SCAT DAO",
+   "website": "https://www.scatdao.com/",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SCATDAO"
+  },
+  {
+   "source": "adastack",
+   "name": "Crowdtrendz",
+   "website": "https://crowdtrendz.io/",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CRCI Review",
+   "website": "https://www.crci.review/",
+   "description": null,
+   "category": "risk rating dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Iagon",
+   "website": "https://iagon.com/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iagonorg"
+  },
+  {
+   "source": "adastack",
+   "name": "Nuvola Digital",
+   "website": "https://www.nuvoladigital.io/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Nuvola-Digital"
+  },
+  {
+   "source": "adastack",
+   "name": "Nunet",
+   "website": "https://www.nunet.io/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": "https://gitlab.com/nunet"
+  },
+  {
+   "source": "adastack",
+   "name": "Dedium",
+   "website": "https://dedium.io/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Vault 3",
+   "website": "https://vault3.io/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "ReCheck Vault",
+   "website": "https://recheck.io/",
+   "description": null,
+   "category": "storage dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ReCheck-io/"
+  },
+  {
+   "source": "adastack",
+   "name": "Liqwid Finance",
+   "website": "https://liqwid.finance/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/liqwid-labs"
+  },
+  {
+   "source": "adastack",
+   "name": "Lenfi",
+   "website": "https://lenfi.io/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lenfiLabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Fluid Tokens",
+   "website": "https://fluidtokens.com/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fluidtokens"
+  },
+  {
+   "source": "adastack",
+   "name": "Optim Finance",
+   "website": "https://www.optim.finance/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/OptimFinance"
+  },
+  {
+   "source": "adastack",
+   "name": "Yamfore",
+   "website": "https://yamfore.com/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/BigBlymp"
+  },
+  {
+   "source": "adastack",
+   "name": "Danogo",
+   "website": "https://danogo.io/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Danogo2023/"
+  },
+  {
+   "source": "adastack",
+   "name": "Cerra.io",
+   "website": "https://cerra.io/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cerraio"
+  },
+  {
+   "source": "adastack",
+   "name": "Nova Finance",
+   "website": "https://www.novafinance.io/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Nova-Finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Pondora",
+   "website": "https://pondora.org/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Levvy.fi",
+   "website": "https://levvy.fi/",
+   "description": null,
+   "category": "lending dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Metera",
+   "website": "https://www.metera.io/",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MeteraLabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Mayz",
+   "website": "https://mayz.io/",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MAYZGitHub/"
+  },
+  {
+   "source": "adastack",
+   "name": "Linkage Finance",
+   "website": "https://linkage.finance/",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Xerberus Index Vaults",
+   "website": "https://app.xerberus.io/index/vaults",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/XerberusTeam"
+  },
+  {
+   "source": "adastack",
+   "name": "Apex Index",
+   "website": "https://apexindex.io/",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "PBG Token",
+   "website": "https://www.pbg.io/",
+   "description": null,
+   "category": "index dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Indigo Protocol",
+   "website": "https://indigoprotocol.io/",
+   "description": null,
+   "category": "synthetics dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/IndigoProtocol"
+  },
+  {
+   "source": "adastack",
+   "name": "Butane",
+   "website": "https://butane.dev/",
+   "description": null,
+   "category": "synthetics dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/butaneprotocol"
+  },
+  {
+   "source": "adastack",
+   "name": "Optionflow",
+   "website": "https://optionflow.finance/",
+   "description": null,
+   "category": "derivatives dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Strike Finance",
+   "website": "https://strikefinance.org/",
+   "description": null,
+   "category": "derivatives dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/strike-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Goofy Gophers Mining Club",
+   "website": "https://www.ggmc.io/",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "House of Titans",
+   "website": "https://houseoftitans.io/",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Bank",
+   "website": "https://www.bankerlabs.io/",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardania Ultra Nexus Miners",
+   "website": "https://cardania.com/",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardania"
+  },
+  {
+   "source": "adastack",
+   "name": "Snekkies",
+   "website": "https://snekkies.com/",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Frogs on Cardano",
+   "website": "https://linktr.ee/frogsoncardano",
+   "description": null,
+   "category": "mining dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Minswap",
+   "website": "https://minswap.org/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/minswap"
+  },
+  {
+   "source": "adastack",
+   "name": "SundaeSwap",
+   "website": "https://sundae.fi/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MuesliSwapTeam"
+  },
+  {
+   "source": "adastack",
+   "name": "Splash protocol",
+   "website": "https://www.splash.trade/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/splashprotocol"
+  },
+  {
+   "source": "adastack",
+   "name": "Wingriders",
+   "website": "https://www.wingriders.com/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/WingRiders"
+  },
+  {
+   "source": "adastack",
+   "name": "Genius Yield",
+   "website": "https://www.geniusyield.co/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/geniusyield"
+  },
+  {
+   "source": "adastack",
+   "name": "VyFi",
+   "website": "https://vyfi.io/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vyfi"
+  },
+  {
+   "source": "adastack",
+   "name": "CSwap",
+   "website": "https://www.cswap.info/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cswapsystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Delta DeFi",
+   "website": "https://deltadefi.io",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/deltadefi-protocol"
+  },
+  {
+   "source": "adastack",
+   "name": "Saturn Swap",
+   "website": "https://saturnswap.io/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Orion-Crypto"
+  },
+  {
+   "source": "adastack",
+   "name": "Nikeswap",
+   "website": "https://nikeswap.io/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adaex",
+   "website": "https://adaex.app/",
+   "description": null,
+   "category": "dex dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DexHunter",
+   "website": "https://www.dexhunter.io/",
+   "description": null,
+   "category": "dex aggregator dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DexHunterIO"
+  },
+  {
+   "source": "adastack",
+   "name": "CardexScan",
+   "website": "https://cardexscan.com",
+   "description": null,
+   "category": "dex aggregator dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Steelswap",
+   "website": "https://steelswap.io/",
+   "description": null,
+   "category": "dex aggregator dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fallen-icarus"
+  },
+  {
+   "source": "adastack",
+   "name": "Fetch",
+   "website": "https://fetch.hosky.io/",
+   "description": null,
+   "category": "dex aggregator dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ADA-Markets"
+  },
+  {
+   "source": "adastack",
+   "name": "CometDefi",
+   "website": "https://www.comet.trade/",
+   "description": null,
+   "category": "dex aggregator dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "AdaHandle",
+   "website": "https://handle.me/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/koralabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Adamail",
+   "website": "https://www.adamail.me/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nftmakerio"
+  },
+  {
+   "source": "adastack",
+   "name": "Digitalis Domains",
+   "website": "https://www.digitalis.domains/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/digitalis-domains"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano DNS",
+   "website": "https://github.com/blinklabs-io/cardano-dns",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blinklabs-io/"
+  },
+  {
+   "source": "adastack",
+   "name": "Bgin.id",
+   "website": "https://begin.is/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/B58-Finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Kliq from Iagon",
+   "website": "https://kliq.iagon.com/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iagonorg"
+  },
+  {
+   "source": "adastack",
+   "name": "Adadomains",
+   "website": "https://www.adadomains.io/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/adadomains"
+  },
+  {
+   "source": "adastack",
+   "name": "SyncID from SyncAI",
+   "website": "https://docs.syncai.network/features/syncid",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": ".ZKDID",
+   "website": "https://www.zkd.id/",
+   "description": null,
+   "category": "handle dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Andamio Platform",
+   "website": "https://www.andamio.io/",
+   "description": null,
+   "category": "education dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/gimbalabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Wisdom Courses",
+   "website": "https://wisdom.courses/",
+   "description": null,
+   "category": "education dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/The-Working-Dead"
+  },
+  {
+   "source": "adastack",
+   "name": "Olympus Insights",
+   "website": "https://olympusinsights.io/",
+   "description": null,
+   "category": "education dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DirectEd Development",
+   "website": "https://www.directed.dev/",
+   "description": null,
+   "category": "education dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tikit",
+   "website": "http://tikit.live/",
+   "description": null,
+   "category": "ticketing dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Awen-online"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoPress",
+   "website": "https://cardanopress.io/",
+   "description": null,
+   "category": "ticketing dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanopress"
+  },
+  {
+   "source": "adastack",
+   "name": "GateKeeper",
+   "website": "https://github.com/CardanoGateKeeper/Core",
+   "description": null,
+   "category": "ticketing dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CardanoGateKeeper"
+  },
+  {
+   "source": "adastack",
+   "name": "NFT Gater",
+   "website": "https://nftgater.com/",
+   "description": null,
+   "category": "ticketing dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Vault3",
+   "website": "https://vault3.io/",
+   "description": null,
+   "category": "ticketing dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Hyperledger Identus",
+   "website": "https://github.com/hyperledger-identus",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/hyperledger-identus"
+  },
+  {
+   "source": "adastack",
+   "name": "IAMX",
+   "website": "https://iamx.id/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iamxid"
+  },
+  {
+   "source": "adastack",
+   "name": "Veridian",
+   "website": "https://www.veridian.id/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "SelfDriven Identity",
+   "website": "https://selfdriven.id/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/selfdriven-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Iagon Statur",
+   "website": "https://docs.iagon.com/overview/products/statur",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iagonorg"
+  },
+  {
+   "source": "adastack",
+   "name": "Trust Level",
+   "website": "https://www.trustlevel.io/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/TrustLevel"
+  },
+  {
+   "source": "adastack",
+   "name": "Blocktrust",
+   "website": "https://blocktrust.dev/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bsandmann"
+  },
+  {
+   "source": "adastack",
+   "name": "RootsID",
+   "website": "https://rootsid.com/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/roots-id"
+  },
+  {
+   "source": "adastack",
+   "name": "ZKDID",
+   "website": "https://www.zkd.id/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "ShinID",
+   "website": "https://shinid.com/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/socious-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Fairway Global",
+   "website": "https://fairway.global",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Proof of Space",
+   "website": "https://www.proofspace.id/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/zakaio"
+  },
+  {
+   "source": "adastack",
+   "name": "Adasouls",
+   "website": "https://www.adasouls.io/",
+   "description": null,
+   "category": "identity dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/AdaSouls"
+  },
+  {
+   "source": "adastack",
+   "name": "Empowa",
+   "website": "https://empowa.io/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/empowa-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Veritree",
+   "website": "https://www.veritree.com/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano4Good",
+   "website": "https://cardano4good.net/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Plastiks",
+   "website": "https://www.plastiks.io/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Plastiks-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Aquara",
+   "website": "https://www.aquara.io/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "UNHCR",
+   "website": "https://unrefugees.ch/en/blockchain-refugees",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Crypto for Life",
+   "website": "https://cryptoforlife.org/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Commonlands",
+   "website": "https://www.commonlands.org/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Open Litter Map",
+   "website": "https://openlittermap.com/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/OpenLitterMap"
+  },
+  {
+   "source": "adastack",
+   "name": "Eon Power",
+   "website": "https://eonpower.energy/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DirectEd Development",
+   "website": "https://www.directed.dev/",
+   "description": null,
+   "category": "impact dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Book.io",
+   "website": "https://book.io/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/book-io"
+  },
+  {
+   "source": "adastack",
+   "name": "NEWM",
+   "website": "https://newm.io/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/projectNEWM"
+  },
+  {
+   "source": "adastack",
+   "name": "Nucast",
+   "website": "https://www.nucast.io/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Nucastio"
+  },
+  {
+   "source": "adastack",
+   "name": "Stuff.io",
+   "website": "https://stuff.io/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/book-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Demu Jukebox",
+   "website": "https://www.demu.pro/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Sync.Land",
+   "website": "https://www.sync.land/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Awen-online"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Sounds",
+   "website": "https://app.cardanosounds.com/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanosounds"
+  },
+  {
+   "source": "adastack",
+   "name": "Sick City",
+   "website": "https://sickcityxyz.wordpress.com/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SongMarketCap",
+   "website": "https://www.songmarketcap.com/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SoundRig",
+   "website": "https://soundrig.io/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Psyence Lab",
+   "website": "https://www.psyencelab.media/",
+   "description": null,
+   "category": "media dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Rejuve",
+   "website": "https://www.rejuve.ai/",
+   "description": null,
+   "category": "medical dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Rejuve"
+  },
+  {
+   "source": "adastack",
+   "name": "Larissa Health",
+   "website": "https://larissa.health/",
+   "description": null,
+   "category": "medical dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Larissa-Health"
+  },
+  {
+   "source": "adastack",
+   "name": "BeHub",
+   "website": "https://behub.com.au/",
+   "description": null,
+   "category": "medical dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Biotalife",
+   "website": "https://biotalifeskin.com/",
+   "description": null,
+   "category": "medical dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adamail",
+   "website": "https://www.adamail.me/",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nftmakerio"
+  },
+  {
+   "source": "adastack",
+   "name": "Reach your People",
+   "website": "https://www.ryp.io/",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nilscodes/"
+  },
+  {
+   "source": "adastack",
+   "name": "Sync AI",
+   "website": "https://www.syncai.network/",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Callers",
+   "website": "https://www.callers.trade/",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Joiz",
+   "website": "https://joiz.io/",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Selfdriven Social",
+   "website": "https://github.com/selfdriven-foundation/selfdriven-social",
+   "description": null,
+   "category": "messaging dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/selfdriven-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "NMKR Pay",
+   "website": "https://docs.nmkr.io/nmkr-studio/set-up-sales/nmkr-pay",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nftmakerio"
+  },
+  {
+   "source": "adastack",
+   "name": "LedgerFlow from Iagon",
+   "website": "https://docs.iagon.com/overview/products/ledgerflow",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/iagonorg"
+  },
+  {
+   "source": "adastack",
+   "name": "Ada Pay",
+   "website": "https://adapay.finance/",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/coti-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Veralidity",
+   "website": "https://veralidity.com/",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/veralidity"
+  },
+  {
+   "source": "adastack",
+   "name": "Mugraph",
+   "website": "https://mugraph.dev/",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mugraph-payments"
+  },
+  {
+   "source": "adastack",
+   "name": "Reeve",
+   "website": "https://www.cardanofoundation.org/reeve",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Ekival",
+   "website": "https://ekival.com/",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ekival-labs"
+  },
+  {
+   "source": "adastack",
+   "name": "Ada Payment Link",
+   "website": "https://github.com/adalicious/payment-link",
+   "description": null,
+   "category": "payment dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/adalicious/payment-link"
+  },
+  {
+   "source": "adastack",
+   "name": "Turn Network",
+   "website": "https://www.turnprivacy.org/",
+   "description": null,
+   "category": "privacy dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Mix",
+   "website": "https://cardanomix.com",
+   "description": null,
+   "category": "privacy dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Encoins",
+   "website": "https://www.encoins.io/",
+   "description": null,
+   "category": "privacy dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/encryptedcoins"
+  },
+  {
+   "source": "adastack",
+   "name": "Mugraph",
+   "website": "https://mugraph.dev/",
+   "description": null,
+   "category": "privacy dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mugraph-payments"
+  },
+  {
+   "source": "adastack",
+   "name": "Palmyra",
+   "website": "https://palmyra.app/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/zenGate-Global"
+  },
+  {
+   "source": "adastack",
+   "name": "Finest Investments",
+   "website": "https://www.finest.investments/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tvvin",
+   "website": "https://tvvin.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Zengate",
+   "website": "https://www.zengate.global/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/zenGate-Global"
+  },
+  {
+   "source": "adastack",
+   "name": "CSwap",
+   "website": "https://www.cswap.fi/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cswapsystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Kinka Gold",
+   "website": "https://kinka-gold.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "PBG Token",
+   "website": "https://www.pbg.io/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Empowa",
+   "website": "https://empowa.io/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/empowa-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Reit Circles",
+   "website": "https://reitcircles.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/reitcircles"
+  },
+  {
+   "source": "adastack",
+   "name": "Fraction Estate",
+   "website": "https://fraction.estate/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/FractionEstate"
+  },
+  {
+   "source": "adastack",
+   "name": "Re-Twin",
+   "website": "https://re-twin.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Rull Estate",
+   "website": "https://rull.estate/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Chain Crib",
+   "website": "https://chaincrib.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/chaincrib"
+  },
+  {
+   "source": "adastack",
+   "name": "Real Toro",
+   "website": "https://realtoro.org/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MintMatrix"
+  },
+  {
+   "source": "adastack",
+   "name": "Haus",
+   "website": "https://www.haus.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Landano.io",
+   "website": "https://www.landano.io/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/landano"
+  },
+  {
+   "source": "adastack",
+   "name": "Ango",
+   "website": "https://ango.jp/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cogito Protocol",
+   "website": "https://www.cogitoprotocol.com/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cogito-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Atomico3",
+   "website": "https://www.atomico3.io/",
+   "description": null,
+   "category": "real world asset dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DripDropz",
+   "website": "https://dripdropz.io/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DripDropz"
+  },
+  {
+   "source": "adastack",
+   "name": "Tosidrop",
+   "website": "https://tosidrop.io/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/TosiDrop"
+  },
+  {
+   "source": "adastack",
+   "name": "AdaDrops",
+   "website": "https://adadrop.app/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/BenElferink"
+  },
+  {
+   "source": "adastack",
+   "name": "Onboard Ninja",
+   "website": "https://www.onboard.ninja/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Poolperks",
+   "website": "https://poolperks.io/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Sundae Rewards",
+   "website": "https://sundae.fi/products/rewards",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "AdaSeal Vending Machine",
+   "website": "https://vm.adaseal.eu/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adamatic",
+   "website": "https://adamatic.xyz/",
+   "description": null,
+   "category": "reward distribution dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/easy1staking-com"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Wall",
+   "website": "https://cardanowall.com/",
+   "description": null,
+   "category": "signing dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Docufi3d",
+   "website": "https://docufi3d.com/",
+   "description": null,
+   "category": "signing dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CSign",
+   "website": "https://csign.io/",
+   "description": null,
+   "category": "signing dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Smart places",
+   "website": "https://www.smart-places.io/",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Littlefish Foundation",
+   "website": "https://littlefish.foundation",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/littlefish-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoSpot Community",
+   "website": "https://cardanospot.io/community-feed/all",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/emurgo"
+  },
+  {
+   "source": "adastack",
+   "name": "Vyra.io",
+   "website": "https://vyra.io/",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vyraio"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano24",
+   "website": "https://cardano24.social",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Mindplex",
+   "website": "https://social.mindplex.ai/",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/singnet"
+  },
+  {
+   "source": "adastack",
+   "name": "HeyGM",
+   "website": "https://www.heygm.com/",
+   "description": null,
+   "category": "social dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/stacktiger"
+  },
+  {
+   "source": "adastack",
+   "name": "Palmyra",
+   "website": "https://palmyra.app",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/zenGate-Global"
+  },
+  {
+   "source": "adastack",
+   "name": "Tracecork",
+   "website": "https://tracecork.com",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blazarlabs-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Plastiks",
+   "website": "https://www.plastiks.io/",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Plastiks-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Veritree",
+   "website": "https://www.veritree.com/",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/tentree-org"
+  },
+  {
+   "source": "adastack",
+   "name": "Open Food Chain",
+   "website": "https://www.openfoodchain.com/",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Open-Food-Chain"
+  },
+  {
+   "source": "adastack",
+   "name": "Crop Connect",
+   "website": "https://www.cropconnect.xyz/",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Agrow-Labs"
+  },
+  {
+   "source": "adastack",
+   "name": "AgrotCardano",
+   "website": "https://agrotcardano.com/",
+   "description": null,
+   "category": "supply chain dapp",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "JPG Store",
+   "website": "https://www.jpg.store/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/jpg-store"
+  },
+  {
+   "source": "adastack",
+   "name": "Kreate Art",
+   "website": "https://kreate.community/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/kreate-art"
+  },
+  {
+   "source": "adastack",
+   "name": "Jam on Bread",
+   "website": "https://jamonbread.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/JamOnBread"
+  },
+  {
+   "source": "adastack",
+   "name": "CSwap DEX",
+   "website": "https://app.cswap.fi/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cswapsystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Saturn NFT",
+   "website": "https://saturnnft.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Orion-Crypto"
+  },
+  {
+   "source": "adastack",
+   "name": "WayUp",
+   "website": "https://www.wayup.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Forge"
+  },
+  {
+   "source": "adastack",
+   "name": "Crashr",
+   "website": "https://www.crashr.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Crashr-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Blockgen Art",
+   "website": "https://www.blockgen.art/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Grabbit Market",
+   "website": "https://grabbit.market/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ikigai-github"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardahub",
+   "website": "https://cardahub.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Arkhouse Gallery",
+   "website": "https://www.arkhouse.io/",
+   "description": null,
+   "category": "nft marketplace",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Trading Tent",
+   "website": "https://www.tradingtent.io/",
+   "description": null,
+   "category": "nft p2p trading",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Atomic Swap",
+   "website": "https://atomic-swap.io/",
+   "description": null,
+   "category": "nft p2p trading",
+   "url": "https://adastack.io",
+   "github": "https://github.com/honungsburk"
+  },
+  {
+   "source": "adastack",
+   "name": "Chains of War",
+   "website": "https://www.chainsofwar.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Kwicverse",
+   "website": "https://kwicverse.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Sky Dream",
+   "website": "https://skydream.skymon.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Drunken Dragon Games",
+   "website": "https://ddu.gg/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Drunken-Dragon-Games"
+  },
+  {
+   "source": "adastack",
+   "name": "Fluxpoint PFP Pit Brawl",
+   "website": "https://fluxpointstudios.com/games/pitbrawl",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Flux-Point-Studios"
+  },
+  {
+   "source": "adastack",
+   "name": "Chronoshot",
+   "website": "https://rflxt.com/game-sites/chronoshot",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "RFLXT Voyager Ascension",
+   "website": "https://rflxt.com/game-sites/voyager",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Mocossi",
+   "website": "https://mocossi.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/officialmocossi"
+  },
+  {
+   "source": "adastack",
+   "name": "Pxlwars",
+   "website": "https://pxlz.org/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DEADPXLZ"
+  },
+  {
+   "source": "adastack",
+   "name": "Ascent Rivals",
+   "website": "https://www.ascentrivals.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Eternals: Rise of the Overworld",
+   "website": "https://eternalsgame.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Virtua",
+   "website": "https://virtua.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Claymates",
+   "website": "https://www.clayspace.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "FutureFest",
+   "website": "https://www.futurefest.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/FutureFest"
+  },
+  {
+   "source": "adastack",
+   "name": "Sophiaverse",
+   "website": "https://www.sophiaverse.ai/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/singnet"
+  },
+  {
+   "source": "adastack",
+   "name": "Enter the Mandala",
+   "website": "https://enterthemandala.app/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mandalaverse"
+  },
+  {
+   "source": "adastack",
+   "name": "Boss Planet",
+   "website": "https://bossplanet.games/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "The Cardanoverse",
+   "website": "http://thecardanoverse.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Miverse",
+   "website": "https://miverse.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MiverseGame"
+  },
+  {
+   "source": "adastack",
+   "name": "Goombles",
+   "website": "https://www.goombles.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tavern Squad",
+   "website": "https://tavernsquad.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Warriors",
+   "website": "https://cardanowarriors.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Carda Station",
+   "website": "https://www.cardastation.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Mad Dog Car Club",
+   "website": "https://maddogcarclub.io",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Battle Alliance",
+   "website": "https://battlealliance.io",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Realm of Titans",
+   "website": "https://www.rotitans.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Stellar Hood",
+   "website": "https://stellarhood.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tetrano",
+   "website": "https://www.tetrano.net/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Machiavellic",
+   "website": "https://machiavellic.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Crocs Club",
+   "website": "https://cportal.io/croc-store/all-categories",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Slap Ventures",
+   "website": "https://slapventures.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Hell Hyena Motorcycle Club",
+   "website": "https://hhmc.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Rookiez",
+   "website": "https://rookiez.org",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Equine",
+   "website": "https://www.equine.gg/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CryptoRaggies",
+   "website": "https://cryptoraggies.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Star Atlas",
+   "website": "https://staratlas.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cyberverse",
+   "website": "https://playcyberverse.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Goldmine Arcade",
+   "website": "https://www.digitalgoldecosystem.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SpeedThrone",
+   "website": "https://speedthrone.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Khaos Factions",
+   "website": "https://factions.worldswithin.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Lands",
+   "website": "https://cardanolands.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tarochi",
+   "website": "https://tarochi.paimastudios.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PaimaStudios"
+  },
+  {
+   "source": "adastack",
+   "name": "Lovelace Saga",
+   "website": "https://lovelacesaga.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "ADA Quest",
+   "website": "https://www.ada-quest.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Snek Game",
+   "website": "https://gaming-snek.com/snek-game",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Virtua Jetpack League",
+   "website": "https://play.virtua.com/jetpack",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Chibidango Heroes",
+   "website": "https://chibidangoheroes.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Racers",
+   "website": "https://www.cardanoracers.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Bankopoly",
+   "website": "https://bankopoly.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Quest",
+   "website": "https://www.questgold.online/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardania",
+   "website": "https://cardania.com/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardania"
+  },
+  {
+   "source": "adastack",
+   "name": "Adania",
+   "website": "https://adania.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Wolves of Rome",
+   "website": "https://wolvesofrome.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Psychoz",
+   "website": "https://psychoz.cards/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Astraeus Cards",
+   "website": "https://astraeus.cards/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Wargrum",
+   "website": "https://www.wargrum.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tier One Combat",
+   "website": "https://tieronecombat.io/",
+   "description": null,
+   "category": "general game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Bodega Market",
+   "website": "https://www.bodegamarket.xyz/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bodega-market"
+  },
+  {
+   "source": "adastack",
+   "name": "Foreon",
+   "website": "https://foreon.network/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Foreon-Network"
+  },
+  {
+   "source": "adastack",
+   "name": "Ridotto",
+   "website": "https://ridotto.io/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ridotto-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Streaks Game Predictions by CNFT",
+   "website": "https://streaks.io/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Bettting ADA",
+   "website": "https://betttingada.com/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Danzo casino",
+   "website": "https://www.danzo.gg/#/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Gaming-Snek Raffle",
+   "website": "https://gaming-snek.com/raffle",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "cPoker",
+   "website": "https://cpoker.io/",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-After-Dark"
+  },
+  {
+   "source": "adastack",
+   "name": "VyFi Lottery",
+   "website": "https://app.vyfi.io/lottery",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vyfi"
+  },
+  {
+   "source": "adastack",
+   "name": "Mutant NFTs Raffle",
+   "website": "https://labs.mutant-nft.com/raffles",
+   "description": null,
+   "category": "prediction or gambling game",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MutantNFTs"
+  },
+  {
+   "source": "adastack",
+   "name": "BuiltOnCardano Games",
+   "website": "https://builtoncardano.com/ecosystem/games-and-gaming",
+   "description": null,
+   "category": "game explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Playtoearn.com Cardano",
+   "website": "https://playtoearn.com/blockchaingames/Cardano/All-Genre/All-Status/All-Device/All-NFT/All-PlayToEarn/All-FreeToPlay",
+   "description": null,
+   "category": "game explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Game Showcase",
+   "website": "https://developers.cardano.org/showcase/?tags=game",
+   "description": null,
+   "category": "game explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoSpot Gaming Projects",
+   "website": "https://cardanospot.io/project-library/Gaming",
+   "description": null,
+   "category": "game explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/emurgo"
+  },
+  {
+   "source": "adastack",
+   "name": "DAppRadar Games",
+   "website": "https://dappradar.com/rankings/protocol/cardano/category/games",
+   "description": null,
+   "category": "game explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dappradar"
+  },
+  {
+   "source": "adastack",
+   "name": "Flux Point Studio",
+   "website": "https://fluxpointstudios.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Flux-Point-Studios"
+  },
+  {
+   "source": "adastack",
+   "name": "Banana Clip Studios",
+   "website": "https://www.bananaclip.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Paima Studios",
+   "website": "https://www.paimastudios.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PaimaStudios"
+  },
+  {
+   "source": "adastack",
+   "name": "2B3D",
+   "website": "https://2b3d.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "RFLXT",
+   "website": "https://rflxt.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Dega",
+   "website": "https://www.dega.org/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DEGAorg"
+  },
+  {
+   "source": "adastack",
+   "name": "WAGMI Games",
+   "website": "https://www.wagmigame.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": "https://github.com/wagmigame"
+  },
+  {
+   "source": "adastack",
+   "name": "Pixel Cab Games",
+   "website": "https://pixelcabgames.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "WildSnake Software",
+   "website": "https://www.wildsnake.com/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Risk Gaming",
+   "website": "https://riskgaming.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tavern Squad Studios",
+   "website": "https://tavernsquad.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "SuraLabs Gaming",
+   "website": "https://suralabs.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Battle Alliance",
+   "website": "https://battlealliance.io/",
+   "description": null,
+   "category": "game studio",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Clarity",
+   "website": "https://www.clarity.vote/",
+   "description": null,
+   "category": "dao explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Summon Platform",
+   "website": "https://summonplatform.io/",
+   "description": null,
+   "category": "dao explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ADAO-Summon"
+  },
+  {
+   "source": "adastack",
+   "name": "Reach your People",
+   "website": "https://www.ryp.io/",
+   "description": null,
+   "category": "dao explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nilscodes/"
+  },
+  {
+   "source": "adastack",
+   "name": "BuiltOnCardano DAO Explorer",
+   "website": "https://builtoncardano.com/ecosystem/dao",
+   "description": null,
+   "category": "dao explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Clarity",
+   "website": "https://www.clarity.vote/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Tempo",
+   "website": "https://tempo.vote",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Summon Platform",
+   "website": "https://summonplatform.io/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ADAO-Summon"
+  },
+  {
+   "source": "adastack",
+   "name": "Paideia",
+   "website": "https://www.paideia.im/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/paideiadao/"
+  },
+  {
+   "source": "adastack",
+   "name": "ADAO",
+   "website": "https://adao.arweave.dev/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ADAOcommunity"
+  },
+  {
+   "source": "adastack",
+   "name": "Agora",
+   "website": "https://github.com/Liqwid-Labs/agora",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Liqwid-Labs/"
+  },
+  {
+   "source": "adastack",
+   "name": "SundaeSwap Governance",
+   "website": "https://services.sundaeswap.finance/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "CF Cardano Ballot",
+   "website": "https://github.com/cardano-foundation/cf-cardano-ballot",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoPress Governance",
+   "website": "https://cardanopress.io/products/governance/",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardanopress"
+  },
+  {
+   "source": "adastack",
+   "name": "Wing Riders DAO Framework",
+   "website": "https://github.com/WingRiders/on-chain-dao-governance",
+   "description": null,
+   "category": "dao management software",
+   "url": "https://adastack.io",
+   "github": "https://github.com/WingRiders/"
+  },
+  {
+   "source": "adastack",
+   "name": "TxPipe",
+   "website": "https://txpipe.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/txpipe"
+  },
+  {
+   "source": "adastack",
+   "name": "Anastasia Labs",
+   "website": "https://anastasialabs.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Anastasia-Labs"
+  },
+  {
+   "source": "adastack",
+   "name": "Strica",
+   "website": "https://strica.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "Blink Labs",
+   "website": "https://blinklabs.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blinklabs-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Input Output",
+   "website": "https://iohk.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "Well Typed",
+   "website": "https://www.well-typed.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/well-typed"
+  },
+  {
+   "source": "adastack",
+   "name": "Harmonic Labs",
+   "website": "https://www.harmoniclabs.tech/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/harmoniclabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Vacuumlabs",
+   "website": "https://vacuumlabs.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vacuumlabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Sundae Labs",
+   "website": "https://sundae.fi/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Dquadrant",
+   "website": "https://dquadrant.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dQuadrant"
+  },
+  {
+   "source": "adastack",
+   "name": "DC Spark",
+   "website": "https://www.dcspark.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dcSpark"
+  },
+  {
+   "source": "adastack",
+   "name": "Mlabs",
+   "website": "https://mlabs.city/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mlabs-haskell"
+  },
+  {
+   "source": "adastack",
+   "name": "Five Binaries",
+   "website": "https://fivebinaries.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fivebinaries"
+  },
+  {
+   "source": "adastack",
+   "name": "Tweag",
+   "website": "https://www.tweag.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/tweag"
+  },
+  {
+   "source": "adastack",
+   "name": "Galois",
+   "website": "https://galois.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/GaloisInc"
+  },
+  {
+   "source": "adastack",
+   "name": "Protofire",
+   "website": "https://protofire.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/protofire"
+  },
+  {
+   "source": "adastack",
+   "name": "Metalamp",
+   "website": "https://metalamp.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fullstack-development"
+  },
+  {
+   "source": "adastack",
+   "name": "Obsidian Systems",
+   "website": "https://obsidian.systems/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/obsidiansystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Dynamic Strategies",
+   "website": "https://dynamicstrategies.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dynamicstrategies"
+  },
+  {
+   "source": "adastack",
+   "name": "Zw3rk Tech",
+   "website": "https://zw3rk.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/zw3rk"
+  },
+  {
+   "source": "adastack",
+   "name": "Mutual Knowledge",
+   "website": "https://mukn.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MuKnSys"
+  },
+  {
+   "source": "adastack",
+   "name": "Studio Webux",
+   "website": "https://webuxlab.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/studiowebux"
+  },
+  {
+   "source": "adastack",
+   "name": "Sidan",
+   "website": "https://sidan.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/sidan-lab"
+  },
+  {
+   "source": "adastack",
+   "name": "Logical Mechanism",
+   "website": "https://logicalmechanism.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/logical-mechanism"
+  },
+  {
+   "source": "adastack",
+   "name": "ADA Anvil",
+   "website": "https://ada-anvil.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Forge"
+  },
+  {
+   "source": "adastack",
+   "name": "Biglup Labs",
+   "website": "https://biglup.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Biglup"
+  },
+  {
+   "source": "adastack",
+   "name": "Ikigai Tech",
+   "website": "https://ikigaitech.org/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ikigai-github"
+  },
+  {
+   "source": "adastack",
+   "name": "Plank",
+   "website": "https://www.joinplank.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/joinplank"
+  },
+  {
+   "source": "adastack",
+   "name": "Saib",
+   "website": "https://saib.dev/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SAIB-Inc"
+  },
+  {
+   "source": "adastack",
+   "name": "Brick Towers",
+   "website": "https://bricktowers.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bricktowers"
+  },
+  {
+   "source": "adastack",
+   "name": "XES Software",
+   "website": "https://xes.software/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Vtechcom",
+   "website": "https://vtechcom.org/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Evolute Software",
+   "website": "https://evolute.software/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/evolute-software"
+  },
+  {
+   "source": "adastack",
+   "name": "Nucast Labs",
+   "website": "https://www.nucastlabs.xyz/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Nucastio"
+  },
+  {
+   "source": "adastack",
+   "name": "Bloxico",
+   "website": "https://bloxico.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Bloxico"
+  },
+  {
+   "source": "adastack",
+   "name": "Thespian",
+   "website": "https://thespian.eu/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Thespian-Agency"
+  },
+  {
+   "source": "adastack",
+   "name": "Big Blymp",
+   "website": "http://www.bigblymp.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/BigBlymp"
+  },
+  {
+   "source": "adastack",
+   "name": "Awen Online",
+   "website": "https://awen.online/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Awen-online"
+  },
+  {
+   "source": "adastack",
+   "name": "M2Tec",
+   "website": "https://www.m2tec.nl",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/M2tec"
+  },
+  {
+   "source": "adastack",
+   "name": "Hachi Security",
+   "website": "https://hachi.one/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/HachiSecurity"
+  },
+  {
+   "source": "adastack",
+   "name": "Kora Labs",
+   "website": "https://koralabs.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/koralabs/"
+  },
+  {
+   "source": "adastack",
+   "name": "Agrow Labs",
+   "website": "https://www.agrowlabs.co/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Agrow-Labs"
+  },
+  {
+   "source": "adastack",
+   "name": "MigaMake",
+   "website": "https://migamake.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/migamake"
+  },
+  {
+   "source": "adastack",
+   "name": "Flux Point Studios",
+   "website": "https://fluxpointstudios.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Flux-Point-Studios"
+  },
+  {
+   "source": "adastack",
+   "name": "Platonic Systems",
+   "website": "https://platonic.systems/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://gitlab.com/platonic"
+  },
+  {
+   "source": "adastack",
+   "name": "Paima Studios",
+   "website": "https://www.paimastudios.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PaimaStudios"
+  },
+  {
+   "source": "adastack",
+   "name": "Lantr.io",
+   "website": "https://lantr.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lantr-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Modulo-P",
+   "website": "https://modulo-p.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/modulo-p"
+  },
+  {
+   "source": "adastack",
+   "name": "Filabs",
+   "website": "https://www.filabs.dev/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/filabs-dev"
+  },
+  {
+   "source": "adastack",
+   "name": "Edda Labs",
+   "website": "https://www.eddalabs.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ErickRomeroDev"
+  },
+  {
+   "source": "adastack",
+   "name": "Trivolve Tech",
+   "website": "https://trivolvetech.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Yaad Labs",
+   "website": "https://yaadlabs.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/yaadlabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Entropi Labs",
+   "website": "https://www.entropilabs.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Globant",
+   "website": "https://www.globant.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adaxon",
+   "website": "https://adaxon.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Gen Lambda",
+   "website": "https://www.genlambda.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "We Deliver",
+   "website": "https://we-deliver.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Crystal Software",
+   "website": "http://www.crystal.infinityfreeapp.com",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Pendulumdev",
+   "website": "https://pendulumdev.co.uk/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Antier Solutions",
+   "website": "https://www.antiersolutions.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Kompact",
+   "website": "https://kompact.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Inversion",
+   "website": "https://inversion.dev/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Clear Contracts",
+   "website": "https://www.clearcontracts.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ClearContracts"
+  },
+  {
+   "source": "adastack",
+   "name": "Sireto",
+   "website": "https://sireto.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/sireto"
+  },
+  {
+   "source": "adastack",
+   "name": "MigaMake",
+   "website": "https://migamake.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/migamake"
+  },
+  {
+   "source": "adastack",
+   "name": "Akyo Labs",
+   "website": "https://akyolabs.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Akyo-Labs"
+  },
+  {
+   "source": "adastack",
+   "name": "Ethernal Tech",
+   "website": "https://ethernal.tech/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Ethernal-Tech"
+  },
+  {
+   "source": "adastack",
+   "name": "Vaka Consulting",
+   "website": "https://www.vakaconsulting.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Vaka-Consulting"
+  },
+  {
+   "source": "adastack",
+   "name": "Bloxbean",
+   "website": "https://www.bloxbean.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bloxbean"
+  },
+  {
+   "source": "adastack",
+   "name": "Jigsaw Kloud",
+   "website": "https://jigsawkloud.design/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Yepple",
+   "website": "https://blockchain.yepple.io/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/YeppleInc"
+  },
+  {
+   "source": "adastack",
+   "name": "PaskLab Technologies",
+   "website": "http://pasklab.com",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PaskLab"
+  },
+  {
+   "source": "adastack",
+   "name": "Baires Dev",
+   "website": "https://www.bairesdev.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bairesdev"
+  },
+  {
+   "source": "adastack",
+   "name": "IntelliSoftAlpin",
+   "website": "https://intellisoftalpin.com/",
+   "description": null,
+   "category": "dev company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/intellisoftalpin"
+  },
+  {
+   "source": "adastack",
+   "name": "Andamio",
+   "website": "https://www.andamio.io/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Andamio-Platform"
+  },
+  {
+   "source": "adastack",
+   "name": "Wisdom Courses",
+   "website": "https://wisdom.courses",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/The-Working-Dead"
+  },
+  {
+   "source": "adastack",
+   "name": "Olympus Insights",
+   "website": "https://olympusinsights.io",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Gimbalabs",
+   "website": "https://gimbalabs.com/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/gimbalabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano2vn",
+   "website": "https://www.cardano2vn.io/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano2vn"
+  },
+  {
+   "source": "adastack",
+   "name": "Birble AI",
+   "website": "https://www.birble.win/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Academia Cardano (Spanish)",
+   "website": "https://academiacardano.com/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Asteria",
+   "website": "https://asteria.txpipe.io/",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/txpipe"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoCube",
+   "website": "https://www.cardanocube.com/cardano-ecosystem-interactive-map",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Built on Cardano",
+   "website": "https://builtoncardano.com",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Showcase",
+   "website": "https://developers.cardano.org/showcase",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Taptools",
+   "website": "https://www.taptools.io",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Alethea DApps",
+   "website": "https://alethea.io/dapps",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/alethea-io"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Cardano",
+   "website": "https://defillama.com/chain/Cardano",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "DApp Radar",
+   "website": "https://dappradar.com/rankings/protocol/cardano",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dappradar"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Scripts",
+   "website": "https://cexplorer.io/dapps",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Danogo DApps by TVL",
+   "website": "https://danogo.io/tvl-report",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Danogo2023"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Open Source Index",
+   "website": "https://github.com/micahkendall/cardano-opensource-index",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/micahkendall"
+  },
+  {
+   "source": "adastack",
+   "name": "DappRadar Cardano DApps",
+   "website": "https://dappradar.com/rankings/protocol/cardano",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dappradar"
+  },
+  {
+   "source": "adastack",
+   "name": "DC One Crypto",
+   "website": "https://dconecrypto.finance/",
+   "description": null,
+   "category": "dapp explorer",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DCOneCrypto"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Foundation Academy",
+   "website": "https://education.cardanofoundation.org",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Emurgo Academy",
+   "website": "https://education.emurgo.io",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/emurgo"
+  },
+  {
+   "source": "adastack",
+   "name": "Mesh JS Guides",
+   "website": "https://meshjs.dev/guides",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/meshjs"
+  },
+  {
+   "source": "adastack",
+   "name": "Danolearn",
+   "website": "https://danolearn.com/course",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Plutus Pioneers",
+   "website": "https://github.com/input-output-hk/plutus-pioneer-program",
+   "description": null,
+   "category": "dev learning platform",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Docs",
+   "website": "https://docs.cardano.org",
+   "description": null,
+   "category": "dev documentation",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Developer Portal",
+   "website": "https://developers.cardano.org",
+   "description": null,
+   "category": "dev documentation",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Lovelace Academy",
+   "website": "https://lovelace.academy/",
+   "description": null,
+   "category": "dev documentation",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lovelaceacademy"
+  },
+  {
+   "source": "adastack",
+   "name": "Ultimate Cardano Smart Contracts: Develop Real-World Web 3.0 Projects",
+   "website": "https://www.amazon.com/Ultimate-Cardano-Smart-Contracts-Development/dp/8197396531",
+   "description": null,
+   "category": "dev book",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lley154"
+  },
+  {
+   "source": "adastack",
+   "name": "eUTxO Fundamentals",
+   "website": "https://github.com/elRaulito/eUTxO-Fundamentals-Building-Cardano-Smart-Contracts",
+   "description": null,
+   "category": "dev book",
+   "url": "https://adastack.io",
+   "github": "https://github.com/elRaulito"
+  },
+  {
+   "source": "adastack",
+   "name": "eUTxO Handbook",
+   "website": "https://ucarecdn.com/3da33f2f-73ac-4c9b-844b-f215dcce0628/EUTXOhandbook_for_EC.pdf",
+   "description": null,
+   "category": "dev book",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Stack Exchange",
+   "website": "https://cardano.stackexchange.com/",
+   "description": null,
+   "category": "developer forum",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Reddit",
+   "website": "https://www.reddit.com/r/Cardano/",
+   "description": null,
+   "category": "developer forum",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Developers Reddit",
+   "website": "https://www.reddit.com/r/CardanoDevelopers/",
+   "description": null,
+   "category": "developer forum",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Forum",
+   "website": "https://forum.cardano.org/",
+   "description": null,
+   "category": "developer forum",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "UpToDev Community",
+   "website": "https://updevcommunity.com/",
+   "description": null,
+   "category": "developer forum",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Announcements",
+   "website": "https://t.me/CardanoAnnouncements",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "IOG Dev Announcements",
+   "website": "https://t.me/IOdevannouncements",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Developers Official",
+   "website": "https://t.me/CardanoDevelopersOfficial",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Marlowe Official",
+   "website": "https://t.me/IOHK_Marlowe",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": "https://github.com/marlowe-lang"
+  },
+  {
+   "source": "adastack",
+   "name": "Developer Ecosystem",
+   "website": "https://t.me/DeveloperEcosystem",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Desarrollo Cardano",
+   "website": "https://t.me/DesarrolloCardano",
+   "description": null,
+   "category": "developer telegram",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Input Output Technical",
+   "website": "https://discord.com/invite/inputoutput",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/input-output-hk/"
+  },
+  {
+   "source": "adastack",
+   "name": "TxPipe",
+   "website": "https://discord.com/invite/eVc6HJrYmP",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/txpipe/"
+  },
+  {
+   "source": "adastack",
+   "name": "MeshJS",
+   "website": "https://discord.com/invite/WvnCNqmAxy",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/MeshJS/"
+  },
+  {
+   "source": "adastack",
+   "name": "Blink Labs",
+   "website": "https://discord.com/invite/5fPRZnX4qW",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/blinklabs-io/"
+  },
+  {
+   "source": "adastack",
+   "name": "SpaceBudz",
+   "website": "https://discord.com/invite/vtmm6RG2Bv",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/spacebudz/"
+  },
+  {
+   "source": "adastack",
+   "name": "Harmonic Labs",
+   "website": "https://discord.com/invite/CGKNcG7ade",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/harmoniclabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Gimbalabs",
+   "website": "https://discord.com/invite/Va7DXqSSn8",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/gimbalabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Pragma",
+   "website": "https://discord.com/invite/Zbbumu9NMz",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/pragma-org"
+  },
+  {
+   "source": "adastack",
+   "name": "PyCardano",
+   "website": "https://discord.com/invite/qT9Mn9xjgz",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Python-Cardano/"
+  },
+  {
+   "source": "adastack",
+   "name": "OpShin",
+   "website": "https://discord.com/invite/umR3A2g4uw",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/OpShin"
+  },
+  {
+   "source": "adastack",
+   "name": "Emurgo Community",
+   "website": "https://discord.com/invite/AWEp2SG437",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Emurgo"
+  },
+  {
+   "source": "adastack",
+   "name": "Emurgo Academy Community",
+   "website": "https://discord.com/invite/beTSe5Sky4",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Emurgo"
+  },
+  {
+   "source": "adastack",
+   "name": "BuildingOnCardano.Dev",
+   "website": "https://discord.com/invite/ze5xh884ta",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/selfdriven-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Plutonomicon",
+   "website": "https://discord.gg/JhbexnV9Pc",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Plutonomicon"
+  },
+  {
+   "source": "adastack",
+   "name": "Roasted Bean Alliance",
+   "website": "https://discord.com/invite/JtQ54MSw6p",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/bloxbean"
+  },
+  {
+   "source": "adastack",
+   "name": "Anastasia Labs",
+   "website": "https://discord.com/invite/s89P9gpEff",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "github.com/anastasia-labs/"
+  },
+  {
+   "source": "adastack",
+   "name": "Sidan Labs",
+   "website": "https://discord.com/invite/b3H2Jhq5Wq",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/sidan-lab"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Open Source",
+   "website": "https://discord.gg/VvraErKX7p",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/wimsio"
+  },
+  {
+   "source": "adastack",
+   "name": "Lovelace Academy",
+   "website": "https://discord.com/invite/cqQBvBpXzR",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/lovelaceacademy"
+  },
+  {
+   "source": "adastack",
+   "name": "dcSpark",
+   "website": "https://discord.com/invite/6zY6sybPEk",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dcSpark"
+  },
+  {
+   "source": "adastack",
+   "name": "Maestro",
+   "website": "https://discord.com/invite/ES2rDhBJt3",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/maestro-org"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoSharp",
+   "website": "https://discord.com/invite/WRAySDD2Kk",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CardanoSharp"
+  },
+  {
+   "source": "adastack",
+   "name": "Helios",
+   "website": "https://discord.com/invite/XTwPrvB25q",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/HeliosLang"
+  },
+  {
+   "source": "adastack",
+   "name": "Kuber",
+   "website": "https://discord.com/invite/xtbqzBTXFf",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "github.com/dquadrant/"
+  },
+  {
+   "source": "adastack",
+   "name": "Scalus",
+   "website": "https://discord.com/invite/ygwtuBybsy",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/nau"
+  },
+  {
+   "source": "adastack",
+   "name": "Orcfax",
+   "website": "https://discord.com/invite/UbAeRuNzDu",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/orcfax"
+  },
+  {
+   "source": "adastack",
+   "name": "Charli3",
+   "website": "https://discord.com/invite/kQmTxJBFp3",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Charli3-Official"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano BSD Alliance",
+   "website": "https://discord.com/invite/t9Nshe7MJb",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-bsd-alliance"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Improvement Proposals",
+   "website": "https://discord.com/invite/J8sGdCuKhs",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Community",
+   "website": "https://discord.gg/v5AEnHJ6Nx",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Saturn Swap",
+   "website": "https://discord.com/invite/QJ6nnFaByV",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Orion-Crypto"
+  },
+  {
+   "source": "adastack",
+   "name": "Wild Tangz",
+   "website": "https://discord.com/invite/wildtangz",
+   "description": null,
+   "category": "developer discord",
+   "url": "https://adastack.io",
+   "github": "https://github.com/thaddeusdiamond"
+  },
+  {
+   "source": "adastack",
+   "name": "TxPipe",
+   "website": "https://txpipe.io/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/txpipe"
+  },
+  {
+   "source": "adastack",
+   "name": "Anastasia Labs",
+   "website": "https://anastasialabs.com/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Anastasia-Labs"
+  },
+  {
+   "source": "adastack",
+   "name": "Vacuumlabs",
+   "website": "https://vacuumlabs.com/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/vacuumlabs"
+  },
+  {
+   "source": "adastack",
+   "name": "Sundae Labs",
+   "website": "https://sundae.fi/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/SundaeSwap-finance"
+  },
+  {
+   "source": "adastack",
+   "name": "Mlabs",
+   "website": "https://mlabs.city/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/mlabs-haskell"
+  },
+  {
+   "source": "adastack",
+   "name": "Tweag",
+   "website": "https://www.tweag.io/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/tweag"
+  },
+  {
+   "source": "adastack",
+   "name": "Obsidian Systems",
+   "website": "https://obsidian.systems/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/obsidiansystems"
+  },
+  {
+   "source": "adastack",
+   "name": "Ikigai Tech",
+   "website": "https://ikigaitech.org/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/ikigai-github"
+  },
+  {
+   "source": "adastack",
+   "name": "Runtime Verification",
+   "website": "https://runtimeverification.com/",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/runtimeverification/"
+  },
+  {
+   "source": "adastack",
+   "name": "CertiK",
+   "website": "http://certik.com",
+   "description": null,
+   "category": "audit company",
+   "url": "https://adastack.io",
+   "github": "https://github.com/CertiKProject"
+  },
+  {
+   "source": "adastack",
+   "name": "Token Terminal",
+   "website": "https://tokenterminal.com/explorer/projects/cardano/metrics/all",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/token-terminal"
+  },
+  {
+   "source": "adastack",
+   "name": "Bending.ai",
+   "website": "https://bending.ai/",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Balance Analytics",
+   "website": "https://www.balanceanalytics.io/",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Balance-Analytics"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Cardano",
+   "website": "https://defillama.com/chain/Cardano",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano Blockchain Insights",
+   "website": "https://lookerstudio.google.com/s/huXqeQmi9qA",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Edinburgh Decentralization Index",
+   "website": "http://blockchainlab.inf.ed.ac.uk/edi-dashboard",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Blockchain-Technology-Lab"
+  },
+  {
+   "source": "adastack",
+   "name": "Pooltool Network Health",
+   "website": "https://pooltool.io/networkhealth",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PoolTool-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Insights",
+   "website": "https://cexplorer.io/insights",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Analytics",
+   "website": "https://cardanoscan.io/analytics",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "DApps on Cardano Network Stats",
+   "website": "https://dappsoncardano.com/analytics/globalstats",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Adastats Dashboard",
+   "website": "https://adastats.info/dashboard",
+   "description": null,
+   "category": "metric tracker site",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Daily Transactions",
+   "website": "https://cardanoscan.io/analytics/dailyTxCountAndFees",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Absolute Transactions",
+   "website": "https://cardanoscan.io/analytics/absoluteTxCount",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "CardexScan Transactions",
+   "website": "https://cardexscan.com/global-trades",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Daily Transactions",
+   "website": "https://lookerstudio.google.com/s/r-x_IbY41mY",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Transactions 1",
+   "website": "https://lookerstudio.google.com/s/i1ovIilH5gY",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Transactions 2",
+   "website": "https://lookerstudio.google.com/s/pw0_jGTWlcs",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Transactions 3",
+   "website": "https://lookerstudio.google.com/s/l-enmJx8O8c",
+   "description": null,
+   "category": "transaction metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Block Saturation Metrics",
+   "website": "https://lookerstudio.google.com/s/sVOfkq0gl1o",
+   "description": null,
+   "category": "blockspace metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Block Size",
+   "website": "https://cardanoscan.io/analytics/blockSize",
+   "description": null,
+   "category": "blockspace metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Block Usage",
+   "website": "https://cexplorer.io/usage",
+   "description": null,
+   "category": "blockspace metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano-Scan Assets",
+   "website": "https://cardano-scan.com/assets",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "TapTools Token Volume",
+   "website": "https://www.taptools.io/?rankBy=volume&order=desc&assetType=Tokens",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DexScreener Token Volume",
+   "website": "https://dexscreener.com/cardano?rankBy=trendingScoreH24&order=desc",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dexscreener"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano-Scan Assets",
+   "website": "https://cardano-scan.com/assets",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Token Volume",
+   "website": "https://cexplorer.io/token/top",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Volume Metrics",
+   "website": "https://defillama.com/chain/Cardano?currency=USD&volume=true&tvl=false",
+   "description": null,
+   "category": "volume metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "TapTools Volume Rankings",
+   "website": "https://www.taptools.io/market-overview",
+   "description": null,
+   "category": "dapp volume metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "DAppRadar Volume Rankings",
+   "website": "https://dappradar.com/rankings/protocol/cardano?sort=totalVolumeInFiat&order=desc",
+   "description": null,
+   "category": "dapp volume metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dappradar"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer TVL Chart",
+   "website": "https://cexplorer.io/defi/tvl",
+   "description": null,
+   "category": "tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama TVL Chart",
+   "website": "https://defillama.com/chain/Cardano?currency=USD&tvl=tvl",
+   "description": null,
+   "category": "tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "Danogo DApp TVL Rankings",
+   "website": "https://danogo.io/tvl-report",
+   "description": null,
+   "category": "dapp tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Danogo2023"
+  },
+  {
+   "source": "adastack",
+   "name": "DApp Radar",
+   "website": "https://dappradar.com/rankings/protocol/cardano?sort=totalBalanceInFiat&order=desc",
+   "description": null,
+   "category": "dapp tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/dappradar"
+  },
+  {
+   "source": "adastack",
+   "name": "Tempo DApp Ranking",
+   "website": "https://tempo.vote/dapp-ranking",
+   "description": null,
+   "category": "dapp tvl metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Alethea DApps",
+   "website": "https://alethea.io/dapps/",
+   "description": null,
+   "category": "dapp tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/alethea-io"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Cardano DApp TVL Rankings",
+   "website": "https://lookerstudio.google.com/s/kpmEIAO1Qiw",
+   "description": null,
+   "category": "dapp tvl metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CoinMarketCap Rankings",
+   "website": "https://coinmarketcap.com/",
+   "description": null,
+   "category": "marketcap metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CoinGecko Rankings",
+   "website": "https://www.coingecko.com/",
+   "description": null,
+   "category": "marketcap metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/coingecko"
+  },
+  {
+   "source": "adastack",
+   "name": "MarketCapOf Comparison",
+   "website": "https://marketcapof.com/crypto/cardano/",
+   "description": null,
+   "category": "marketcap metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "TapTools Token Rankings",
+   "website": "https://www.taptools.io/?rankBy=mcap&order=desc&minLiq=10000&minHolders=100&mcapCustomFilters=true",
+   "description": null,
+   "category": "dapp marketcap metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CoinGecko Token Rankings",
+   "website": "https://www.coingecko.com/en/categories/cardano-ecosystem",
+   "description": null,
+   "category": "dapp marketcap metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/coingecko"
+  },
+  {
+   "source": "adastack",
+   "name": "Danogo Active Wallets",
+   "website": "https://danogo.io/active-wallet-report",
+   "description": null,
+   "category": "address metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Danogo2023"
+  },
+  {
+   "source": "adastack",
+   "name": "Adastats Address Overview",
+   "website": "https://adastats.info/addresses",
+   "description": null,
+   "category": "address metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Wallet Activity",
+   "website": "https://cexplorer.io/wallets",
+   "description": null,
+   "category": "address metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Address Activity",
+   "website": "https://defillama.com/chain/Cardano?addresses=true&tvl=false",
+   "description": null,
+   "category": "address metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "Frigid Top NFT Sales",
+   "website": "https://frigid.ai/",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "CNFT Tools Volume",
+   "website": "https://cnft.tools/",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Riskwise NFT Metrics",
+   "website": "https://riskwisepro.io/nftmarketplace",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": "https://riskwisepro.io/nftmarketplace "
+  },
+  {
+   "source": "adastack",
+   "name": "Poki Market Pulse",
+   "website": "https://www.getpoki.com/live-market",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer NFT Collections",
+   "website": "https://cexplorer.io/collection",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Adalive NFT Stats",
+   "website": "https://www.adalive.io/stats",
+   "description": null,
+   "category": "nft market metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer TPS Chart",
+   "website": "https://cexplorer.io/tps",
+   "description": null,
+   "category": "tps metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Eutxo.org Live TPS Viewer",
+   "website": "https://eutxo.org/",
+   "description": null,
+   "category": "tps metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Chainspect TPS Analysis",
+   "website": "https://chainspect.app/chain/cardano",
+   "description": null,
+   "category": "tps metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/fromaline/"
+  },
+  {
+   "source": "adastack",
+   "name": "Electric Capital Developer Report",
+   "website": "https://www.developerreport.com/ecosystems/cardano",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/electric-capital/"
+  },
+  {
+   "source": "adastack",
+   "name": "Essential Cardano Development Updates",
+   "website": "https://www.essentialcardano.io/development-update",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation/"
+  },
+  {
+   "source": "adastack",
+   "name": "Danogo New Contracts",
+   "website": "https://superset-public.tekodata.com/superset/dashboard/74523bff-9d0b-4965-9f84-a03cdc2d423c/?permalink_key=WV2RGPY09mz&standalone=true#TAB-A8xhZBwbS",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Danogo2023"
+  },
+  {
+   "source": "adastack",
+   "name": "Cryptometheus Development Stats",
+   "website": "https://cryptometheus.com/project/Cardano",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Open Source Committee Monthly Report",
+   "website": "https://opensourcecommittee.docs.intersectmbo.org/about/open-source-office-oso/current-monthly-maturity-report",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/IntersectMBO/"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Developer Activity",
+   "website": "https://defillama.com/chain/Cardano?currency=USD&volume=false&tvl=false&price=false&addresses=false&stables=false&developers=false&devsCommits=true",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "Santiment Developer Activity",
+   "website": "https://app.santiment.net/s/_e1ROYfa",
+   "description": null,
+   "category": "development metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/santiment"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI New Smart Contracts",
+   "website": "https://lookerstudio.google.com/s/v2mPjKyMK00",
+   "description": null,
+   "category": "smart contract metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Fee Analysis",
+   "website": "https://cardanoscan.io/analytics/epochFees",
+   "description": null,
+   "category": "fee metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Network Fees",
+   "website": "https://lookerstudio.google.com/s/gx8f-az2E9o",
+   "description": null,
+   "category": "fee metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "DefiLlama Chain Fees",
+   "website": "https://defillama.com/chain/Cardano?currency=USD&volume=false&tvl=false&fees=true",
+   "description": null,
+   "category": "fee metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/DefiLlama"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Pool Profitability",
+   "website": "https://cexplorer.io/profitability",
+   "description": null,
+   "category": "fee metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Pool Fees and ROI",
+   "website": "https://lookerstudio.google.com/s/lFEdCKh30Kk",
+   "description": null,
+   "category": "fee metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CardexScan Live Trading",
+   "website": "https://cardexscan.com/global-trades",
+   "description": null,
+   "category": "live metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Adalive NFT Market",
+   "website": "https://www.adalive.io/",
+   "description": null,
+   "category": "live metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Eutxo Block Explorer",
+   "website": "https://eutxo.org/",
+   "description": null,
+   "category": "live metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Fiatleak ADA Purchases",
+   "website": "https://fiatleak.com/ada",
+   "description": null,
+   "category": "live metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Energy Usage",
+   "website": "https://cexplorer.io/energy",
+   "description": null,
+   "category": "energy metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Energy Analysis",
+   "website": "https://lookerstudio.google.com/s/nFWDaZS8yWU",
+   "description": null,
+   "category": "energy metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Messari Social Analysis",
+   "website": "https://messari.io/project/cardano/charts/social",
+   "description": null,
+   "category": "social metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/messari"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Cardano Social Activity",
+   "website": "https://lookerstudio.google.com/s/kSD1cN_TrrA",
+   "description": null,
+   "category": "social metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Santiment Sentiment Analysis",
+   "website": "https://app.santiment.net/labs/trends/explore/cardano",
+   "description": null,
+   "category": "social metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/santiment"
+  },
+  {
+   "source": "adastack",
+   "name": "Edinburgh Decentralization Index",
+   "website": "http://blockchainlab.inf.ed.ac.uk/edi-dashboard",
+   "description": null,
+   "category": "decentralization index",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Blockchain-Technology-Lab"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Node Distribution",
+   "website": "https://cexplorer.io/relays",
+   "description": null,
+   "category": "node distribution metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Geographic Distribution",
+   "website": "https://lookerstudio.google.com/s/m24jHTNX1DM",
+   "description": null,
+   "category": "node distribution metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "MonadPool Relay Map",
+   "website": "https://monadpool.com/cardano.html",
+   "description": null,
+   "category": "node distribution metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Relay Geolocation Map",
+   "website": "https://relaygeolocatio.netlify.app/",
+   "description": null,
+   "category": "node distribution metrics",
+   "url": "https://adastack.io",
+   "github": null
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer ISP Distribution",
+   "website": "https://cexplorer.io/relays",
+   "description": null,
+   "category": "isp diversity metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI ISP Distribution",
+   "website": "https://lookerstudio.google.com/s/m24jHTNX1DM",
+   "description": null,
+   "category": "isp diversity metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Pooltool Network Health",
+   "website": "https://pooltool.io/networkhealth",
+   "description": null,
+   "category": "isp diversity metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PoolTool-io"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Node Versions",
+   "website": "https://cexplorer.io/versions",
+   "description": null,
+   "category": "node version metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Pooltool Node Distribution",
+   "website": "https://pooltool.io/networkhealth",
+   "description": null,
+   "category": "node version metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PoolTool-io"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Version Distribution",
+   "website": "https://lookerstudio.google.com/s/ptQ2TyzLyog",
+   "description": null,
+   "category": "node version metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Total Storage in MB",
+   "website": "https://cexplorer.io/storage",
+   "description": null,
+   "category": "node storage metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Ledger Size in Bytes",
+   "website": "https://lookerstudio.google.com/s/rkbL4boJKeY",
+   "description": null,
+   "category": "node storage metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer MAV Analysis",
+   "website": "https://cexplorer.io/groups",
+   "description": null,
+   "category": "mav metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer.io Nakamoto Coefficient",
+   "website": "https://cexplorer.io/nakamoto",
+   "description": null,
+   "category": "mav metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "Balance Analytics MAV Donut",
+   "website": "https://www.balanceanalytics.io/chartboards/donut_shop",
+   "description": null,
+   "category": "mav metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Balance-Analytics"
+  },
+  {
+   "source": "adastack",
+   "name": "Balance Analytics MAV Chart",
+   "website": "https://www.balanceanalytics.io/chartboards/decentralization",
+   "description": null,
+   "category": "mav metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Balance-Analytics"
+  },
+  {
+   "source": "adastack",
+   "name": "Balance Analytics UTXO Distribution",
+   "website": "https://www.balanceanalytics.io/chartboards/utxo_allocation",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Balance-Analytics"
+  },
+  {
+   "source": "adastack",
+   "name": "CardanoScan Rewards",
+   "website": "https://cardanoscan.io/analytics/epochRewardDistribution",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/StricaHQ"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Daily Staking",
+   "website": "https://lookerstudio.google.com/s/ngjdnF7UcC0",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Staking",
+   "website": "https://lookerstudio.google.com/s/jPLgGGDCuww",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Pool Stats 1",
+   "website": "https://lookerstudio.google.com/s/tfLPyoVjJG0",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Epoch Pool Stats 2",
+   "website": "https://lookerstudio.google.com/s/lFEdCKh30Kk",
+   "description": null,
+   "category": "staking metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Cexplorer Block Production",
+   "website": "https://cexplorer.io/producers",
+   "description": null,
+   "category": "block production metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cexplorer"
+  },
+  {
+   "source": "adastack",
+   "name": "CBI Block Analysis",
+   "website": "https://lookerstudio.google.com/s/nwBRCIaRdRQ",
+   "description": null,
+   "category": "block production metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/Cardano-Fans"
+  },
+  {
+   "source": "adastack",
+   "name": "Cardano.org Block Propagation",
+   "website": "https://beta.explorer.cardano.org/en/network-monitoring",
+   "description": null,
+   "category": "block propagation metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/cardano-foundation"
+  },
+  {
+   "source": "adastack",
+   "name": "Pooltool Block Propagation",
+   "website": "https://pooltool.io/networkhealth",
+   "description": null,
+   "category": "block propagation metrics",
+   "url": "https://adastack.io",
+   "github": "https://github.com/PoolTool-io"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "generatedAt": "2026-12-02T22:09:04.470Z",
+ "sources": [
+  {
+   "id": "catalyst",
+   "label": "Project Catalyst (via Catalyst Explorer)",
+   "homepage": "https://www.catalystexplorer.com",
+   "method": "Public REST API",
+   "state": "ok",
+   "records": 9319,
+   "fetchedAt": "2026-12-02T22:08:43.237Z",
+   "error": null
+  },
+  {
+   "id": "cardano-org",
+   "label": "cardano.org Apps directory",
+   "homepage": "https://cardano.org/apps",
+   "method": "Open-source data files on GitHub (cardano-foundation/cardano-org)",
+   "state": "ok",
+   "records": 105,
+   "fetchedAt": "2026-12-02T22:08:44.403Z",
+   "error": null
+  },
+  {
+   "id": "adastack",
+   "label": "ADAStack",
+   "homepage": "https://adastack.io",
+   "method": "Open-source data file on GitHub (adastackio/adastack.io)",
+   "state": "ok",
+   "records": 693,
+   "fetchedAt": "2026-12-02T22:08:45.568Z",
+   "error": null
+  },
+  {
+   "id": "essential-cardano",
+   "label": "Essential Cardano",
+   "homepage": "https://github.com/IntersectMBO/essential-cardano",
+   "method": "Open-source Markdown file on GitHub",
+   "state": "ok",
+   "records": 290,
+   "fetchedAt": "2026-12-02T22:08:46.487Z",
+   "error": null
+  },
+  {
+   "id": "defillama",
+   "label": "DefiLlama",
+   "homepage": "https://defillama.com/chain/Cardano",
+   "method": "Free public API (api.llama.fi)",
+   "state": "ok",
+   "records": 88,
+   "fetchedAt": "2026-12-02T22:08:46.753Z",
+   "error": null
+  },
+  {
+   "id": "cardanocube",
+   "label": "CardanoCube",
+   "homepage": "https://www.cardanocube.com",
+   "method": "Polite page reading (robots.txt, sitemap, 2s+ between pages)",
+   "state": "failed",
+   "records": 0,
+   "fetchedAt": null,
+   "error": "returned 0 records"
+  },
+  {
+   "id": "builtoncardano",
+   "label": "Built on Cardano",
+   "homepage": "https://www.builtoncardano.com",
+   "method": "Polite page reading (robots.txt, sitemap, 2s+ between pages)",
+   "state": "failed",
+   "records": 0,
+   "fetchedAt": null,
+   "error": "builtoncardano: robots.txt unreachable, not crawling"
+  },
+  {
+   "id": "dappradar",
+   "label": "DappRadar",
+   "homepage": "https://dappradar.com/rankings/protocol/cardano",
+   "state": "off (needs DAPPRADAR_API_KEY)",
+   "records": 0
+  },
+  {
+   "id": "taptools",
+   "label": "TapTools",
+   "homepage": "https://www.taptools.io",
+   "state": "off (needs TAPTOOLS_API_KEY)",
+   "records": 0
+  }
+ ]
+}

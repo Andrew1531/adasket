@@ -1,0 +1,339 @@
+{
+ "metadata": {
+  "generated": "2026-11-25",
+  "chainEpoch": 670,
+  "description": "Transaction stats for reporting period",
+  "reportingWindow": {
+   "start": "2026-10-26T21:45:28",
+   "end": "2026-11-25T21:44:42"
+  },
+  "epochs": "~6 epochs (30 days)",
+  "totalTxCount": 932977
+ },
+ "appStats": [
+  {
+   "label": "hosky",
+   "displayName": "Hosky",
+   "txCount": 162546,
+   "rank": 1
+  },
+  {
+   "label": "minswap",
+   "displayName": "Minswap",
+   "txCount": 160960,
+   "rank": 2
+  },
+  {
+   "label": "dano-finance",
+   "displayName": "Dano Finance",
+   "txCount": 34486,
+   "rank": 3
+  },
+  {
+   "label": "sundaeswap",
+   "displayName": "SundaeSwap",
+   "txCount": 29395,
+   "rank": 4
+  },
+  {
+   "label": "fms-by-trivolve",
+   "displayName": "FMS by Trivolve",
+   "txCount": 20323,
+   "rank": 5
+  },
+  {
+   "label": "wingriders",
+   "displayName": "WingRiders",
+   "txCount": 19688,
+   "rank": 6
+  },
+  {
+   "label": "midnight",
+   "displayName": "Midnight",
+   "txCount": 18661,
+   "rank": 7
+  },
+  {
+   "label": "splash",
+   "displayName": "Splash Protocol",
+   "txCount": 15574,
+   "rank": 8
+  },
+  {
+   "label": "5am.earth",
+   "displayName": "5am.earth",
+   "txCount": 15466,
+   "rank": 9
+  },
+  {
+   "label": "indianchain-by-trivolve",
+   "displayName": "Indianchain by Trivolve",
+   "txCount": 14290,
+   "rank": 10
+  },
+  {
+   "label": "cswap",
+   "displayName": "CSWAP",
+   "txCount": 13123,
+   "rank": 11
+  },
+  {
+   "label": "wayup",
+   "displayName": "Wayup",
+   "txCount": 6760,
+   "rank": 12
+  },
+  {
+   "label": "vyfinance",
+   "displayName": "VyFinance",
+   "txCount": 4587,
+   "rank": 13
+  },
+  {
+   "label": "shadowbook",
+   "displayName": "Shadowbook",
+   "txCount": 3699,
+   "rank": 14
+  },
+  {
+   "label": "liqwid-finance",
+   "displayName": "Liqwid Finance",
+   "txCount": 3573,
+   "rank": 15
+  },
+  {
+   "label": "indigo-protocol",
+   "displayName": "Indigo Protocol",
+   "txCount": 2448,
+   "rank": 16
+  },
+  {
+   "label": "snek.fun",
+   "displayName": "snek.fun",
+   "txCount": 2353,
+   "rank": 17
+  },
+  {
+   "label": "fluid-tokens",
+   "displayName": "Fluid Tokens",
+   "txCount": 1349,
+   "rank": 18
+  },
+  {
+   "label": "dexhunter",
+   "displayName": "Dexhunter",
+   "txCount": 1160,
+   "rank": 19
+  },
+  {
+   "label": "muesliswap",
+   "displayName": "MuesliSwap",
+   "txCount": 720,
+   "rank": 20
+  },
+  {
+   "label": "spectrum-finance",
+   "displayName": "Spectrum Finance",
+   "txCount": 480,
+   "rank": 21
+  },
+  {
+   "label": "dripdropz",
+   "displayName": "DripDropz",
+   "txCount": 475,
+   "rank": 22
+  },
+  {
+   "label": "iagon",
+   "displayName": "Iagon",
+   "txCount": 458,
+   "rank": 23
+  },
+  {
+   "label": "usdcx-bridge",
+   "displayName": "USDCx Bridge",
+   "txCount": 425,
+   "rank": 24
+  },
+  {
+   "label": "jpg.store",
+   "displayName": "JpgStore",
+   "txCount": 335,
+   "rank": 25
+  },
+  {
+   "label": "uverify",
+   "displayName": "UVerify",
+   "txCount": 317,
+   "rank": 26
+  },
+  {
+   "label": "h.y.p.e.-cnft",
+   "displayName": "H.Y.P.E. CNFT",
+   "txCount": 308,
+   "rank": 27
+  },
+  {
+   "label": "realfi",
+   "displayName": "RealFi",
+   "txCount": 251,
+   "rank": 28
+  },
+  {
+   "label": "chilled-kongs",
+   "displayName": "Chilled Kongs",
+   "txCount": 202,
+   "rank": 29
+  },
+  {
+   "label": "unfrack.it",
+   "displayName": "Unfrack.it",
+   "txCount": 194,
+   "rank": 30
+  },
+  {
+   "label": "wanchain",
+   "displayName": "Wanchain",
+   "txCount": 155,
+   "rank": 31
+  },
+  {
+   "label": "masumi",
+   "displayName": "Masumi",
+   "txCount": 122,
+   "rank": 32
+  },
+  {
+   "label": "dreptalk.com",
+   "displayName": "DRepTalk",
+   "txCount": 92,
+   "rank": 33
+  },
+  {
+   "label": "seedelf",
+   "displayName": "Seedelf",
+   "txCount": 85,
+   "rank": 34
+  },
+  {
+   "label": "lovejoin",
+   "displayName": "Lovejoin",
+   "txCount": 84,
+   "rank": 35
+  },
+  {
+   "label": "teddyswap",
+   "displayName": "TeddySwap",
+   "txCount": 50,
+   "rank": 36
+  },
+  {
+   "label": "genius-yield",
+   "displayName": "Genius Yield",
+   "txCount": 35,
+   "rank": 37
+  },
+  {
+   "label": "lenfi",
+   "displayName": "Lenfi",
+   "txCount": 29,
+   "rank": 38
+  },
+  {
+   "label": "intersect",
+   "displayName": "Intersect Budget Contracts",
+   "txCount": 24,
+   "rank": 39
+  },
+  {
+   "label": "saturn-swap",
+   "displayName": "Saturn Swap",
+   "txCount": 24,
+   "rank": 40
+  },
+  {
+   "label": "orbitwan-xotc",
+   "displayName": "OrbitWan xOTC",
+   "txCount": 19,
+   "rank": 41
+  },
+  {
+   "label": "l4va-protocol",
+   "displayName": "L4VA Protocol",
+   "txCount": 17,
+   "rank": 42
+  },
+  {
+   "label": "$usdm",
+   "displayName": "$USDM",
+   "txCount": 10,
+   "rank": 43
+  },
+  {
+   "label": "strike-finance",
+   "displayName": "Strike Finance",
+   "txCount": 8,
+   "rank": 44
+  },
+  {
+   "label": "book.io",
+   "displayName": "Book.io",
+   "txCount": 6,
+   "rank": 45
+  },
+  {
+   "label": "levvy-finance",
+   "displayName": "Levvy Finance",
+   "txCount": 6,
+   "rank": 46
+  },
+  {
+   "label": "anetabtc",
+   "displayName": "anetaBTC",
+   "txCount": 3,
+   "rank": 47
+  },
+  {
+   "label": "adalink",
+   "displayName": "AdaLink",
+   "txCount": 2,
+   "rank": 48
+  },
+  {
+   "label": "disco-solaris",
+   "displayName": "Disco Solaris",
+   "txCount": 2,
+   "rank": 49
+  },
+  {
+   "label": "generic",
+   "displayName": "Generic",
+   "txCount": 2,
+   "rank": 50
+  },
+  {
+   "label": "cardano.org",
+   "displayName": "Cardano.org",
+   "txCount": 1,
+   "rank": 51
+  },
+  {
+   "label": "coinecta",
+   "displayName": "Coinecta",
+   "txCount": 1,
+   "rank": 52
+  },
+  {
+   "label": "explosif",
+   "displayName": "Explosif",
+   "txCount": 1,
+   "rank": 53
+  },
+  {
+   "label": "pondora",
+   "displayName": "Pondora",
+   "txCount": 1,
+   "rank": 54
+  }
+ ]
+}

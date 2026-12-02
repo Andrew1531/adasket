@@ -1,0 +1,15 @@
+{
+  "name": "adasket-indexer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Collects public data about Cardano projects and builds the JSON feeds behind adasket.net (directory + Builder Scoreboard).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/run.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+ "_note": "Synthetic sample shaped like https://www.catalystexplorer.com/api/v1/proposals (fields from the open-source ProposalResource). Not real proposals.",
+ "data": [
+  {"id": 101, "title": {"en": "Minswap: concentrated liquidity pools"}, "slug": "minswap-clp-f12", "status": "complete", "funding_status": "funded",
+   "amount_requested": 120000000000, "amount_received": 120000000000, "currency": "ADA", "website": "https://app.minswap.org", "opensource": true,
+   "funded_at": "2024-07-01T00:00:00Z", "link": "https://projectcatalyst.io/funds/12/x/minswap-clp",
+   "fund": {"title": "Fund 12", "currency": "ADA"}, "campaign": {"title": "Cardano Use Cases: Product"},
+   "schedule": {"status": "completed", "milestone_count": 4, "on_track": true, "milestones": [
+     {"milestone": 1, "status": "completed"}, {"milestone": 2, "status": "completed"}, {"milestone": 3, "status": "completed"}, {"milestone": 4, "status": "completed"}]}},
+  {"id": 102, "title": "Minswap - Mobile app", "slug": "minswap-mobile-f13", "status": "in_progress", "funding_status": "funded",
+   "amount_requested": 80000, "amount_received": 40000, "currency": "ADA", "website": "https://minswap.org", "opensource": false,
+   "funded_at": "2025-01-10T00:00:00Z", "fund": {"title": "Fund 13"},
+   "schedule": {"milestone_count": 5, "milestones": [{"status": "completed"}, {"status": "completed"}, {"status": "pending"}, {"status": "pending"}, {"status": "pending"}]}},
+  {"id": 103, "title": {"en": "FarmTrace: supply-chain records for coffee farmers"}, "slug": "farmtrace-f14", "status": "not_approved", "funding_status": "not_approved",
+   "amount_requested": 50000, "amount_received": 0, "currency": "ADA", "website": null, "opensource": false, "funded_at": null, "fund": {"title": "Fund 14"}},
+  {"id": 104, "title": "Old USD proposal (Fund 6)", "slug": "old-usd", "status": "complete", "funding_status": "funded",
+   "amount_requested": 15000, "amount_received": 15000, "currency": "USD", "website": "https://oldproject.io", "funded_at": "2021-10-01T00:00:00Z",
+   "fund": {"title": "Fund 6", "currency": "USD"}}
+ ],
+ "meta": {"current_page": 1, "last_page": 1, "per_page": 60, "total": 4}
+}

@@ -1,0 +1,6 @@
+[
+ {"_note": "Synthetic sample shaped like https://api.llama.fi/protocols. Not live numbers."},
+ {"name": "Minswap", "slug": "minswap", "url": "https://minswap.org", "category": "Dexs", "chains": ["Cardano"], "tvl": 30000000, "chainTvls": {"Cardano": 30000000}, "twitter": "MinswapDEX", "github": ["minswap"], "audits": "2"},
+ {"name": "Liqwid", "slug": "liqwid", "url": "https://liqwid.finance", "category": "Lending", "chains": ["Cardano"], "tvl": 12000000, "chainTvls": {"Cardano": 12000000}},
+ {"name": "Aave", "slug": "aave", "url": "https://aave.com", "category": "Lending", "chains": ["Ethereum"], "tvl": 9000000000, "chainTvls": {"Ethereum": 9000000000}}
+]

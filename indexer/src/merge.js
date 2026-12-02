@@ -1,0 +1,145 @@
+// Merge records from every source into one list of projects.
+// Two records are the same project when they share a website, or when their names
+// match and their websites don't contradict each other.
+
+import { isWebsite, nameKey, normalizeCategory, parseUrl, siteKey, slugify } from './util.js';
+
+const NAME_PRIORITY = ['cardano-org', 'defillama', 'cardanocube', 'adastack', 'builtoncardano', 'essential-cardano', 'catalyst'];
+const DESC_PRIORITY = ['cardano-org', 'cardanocube', 'defillama', 'builtoncardano', 'adastack', 'essential-cardano', 'catalyst'];
+const CAT_PRIORITY = ['cardano-org', 'defillama', 'adastack', 'cardanocube', 'builtoncardano', 'essential-cardano', 'catalyst'];
+
+const rank = (order, src) => {
+  const i = order.indexOf(src);
+  return i < 0 ? order.length : i;
+};
+
+class UnionFind {
+  constructor(n) {
+    this.parent = Array.from({ length: n }, (_, i) => i);
+    this.sites = Array.from({ length: n }, () => new Set());
+  }
+  find(i) {
+    while (this.parent[i] !== i) i = this.parent[i] = this.parent[this.parent[i]];
+    return i;
+  }
+  union(a, b) {
+    const ra = this.find(a);
+    const rb = this.find(b);
+    if (ra === rb) return;
+    this.parent[rb] = ra;
+    for (const s of this.sites[rb]) this.sites[ra].add(s);
+  }
+  compatible(a, b) {
+    const sa = this.sites[this.find(a)];
+    const sb = this.sites[this.find(b)];
+    if (!sa.size || !sb.size) return true;
+    for (const s of sa) if (sb.has(s)) return true;
+    return false;
+  }
+}
+
+function pick(records, order, getter) {
+  const sorted = [...records].sort((a, b) => rank(order, a.source) - rank(order, b.source));
+  for (const r of sorted) {
+    const v = getter(r);
+    if (v != null && v !== '') return v;
+  }
+  return null;
+}
+
+function fundingSummary(records) {
+  const proposals = records.flatMap((r) => r.catalystProposals || []);
+  const seen = new Set();
+  const unique = proposals.filter((p) => (seen.has(p.id) ? false : seen.add(p.id)));
+  const funded = unique.filter((p) => p.funded);
+  const sum = (list, key, cur) =>
+    list.filter((p) => String(p.currency || 'ADA').toUpperCase().includes(cur)).reduce((a, p) => a + (Number(p[key]) || 0), 0);
+  const ms = funded.map((p) => p.milestones).filter(Boolean);
+  const applied = unique.length > 0 || records.some((r) => r.appliedForFunding);
+  return {
+    appliedForFunding: applied,
+    proposals: unique,
+    links: records.map((r) => r.fundingLink).filter(Boolean),
+    totals: {
+      applied: unique.length,
+      funded: funded.length,
+      completed: funded.filter((p) => /complet/i.test(String(p.status || ''))).length,
+      requestedAda: sum(unique, 'requested', 'ADA'),
+      receivedAda: sum(funded, 'received', 'ADA'),
+      requestedUsd: sum(unique, 'requested', 'USD'),
+      receivedUsd: sum(funded, 'received', 'USD'),
+      milestonesDone: ms.reduce((a, m) => a + (m.done || 0), 0),
+      milestonesTotal: ms.reduce((a, m) => a + (m.total || 0), 0),
+    },
+  };
+}
+
+export function mergeRecords(records) {
+  const uf = new UnionFind(records.length);
+  const bySite = new Map();
+  records.forEach((r, i) => {
+    const sk = r.website && isWebsite(r.website) ? siteKey(r.website) : null;
+    if (sk) {
+      uf.sites[i].add(sk);
+      if (bySite.has(sk)) uf.union(bySite.get(sk), i);
+      else bySite.set(sk, i);
+    }
+  });
+  const byName = new Map();
+  records.forEach((r, i) => {
+    const nk = nameKey(r.name);
+    if (!nk) return;
+    if (!byName.has(nk)) byName.set(nk, []);
+    for (const j of byName.get(nk)) {
+      if (uf.compatible(i, j)) {
+        uf.union(j, i);
+        break;
+      }
+    }
+    byName.get(nk).push(i);
+  });
+
+  const groups = new Map();
+  records.forEach((r, i) => {
+    const root = uf.find(i);
+    if (!groups.has(root)) groups.set(root, []);
+    groups.get(root).push(r);
+  });
+
+  const usedIds = new Set();
+  const projects = [];
+  for (const recs of groups.values()) {
+    const name = pick(recs, NAME_PRIORITY, (r) => r.name);
+    const website = pick(recs, NAME_PRIORITY, (r) => (r.website && isWebsite(r.website) ? parseUrl(r.website).href : null));
+    let id = slugify(name) || slugify(siteKey(website)) || 'project';
+    for (let n = 2; usedIds.has(id); n++) id = `${slugify(name)}-${n}`;
+    usedIds.add(id);
+
+    const metrics = {};
+    for (const r of recs) {
+      const m = r.metrics || {};
+      if (m.txCount30d != null) metrics.txCount30d = Math.max(metrics.txCount30d || 0, m.txCount30d);
+      if (m.txWindow) metrics.txWindow = m.txWindow;
+      if (m.tvlUsd != null) metrics.tvlUsd = Math.max(metrics.tvlUsd || 0, m.tvlUsd);
+    }
+    const rawCategory = pick(recs, CAT_PRIORITY, (r) => r.category);
+    projects.push({
+      id,
+      name,
+      description: pick(recs, DESC_PRIORITY, (r) => r.description),
+      category: normalizeCategory(rawCategory),
+      links: {
+        website,
+        github: pick(recs, NAME_PRIORITY, (r) => r.github),
+        twitter: pick(recs, NAME_PRIORITY, (r) => r.twitter),
+      },
+      onMainnet: recs.some((r) => r.onMainnet) || (metrics.txCount30d || 0) > 0 || (metrics.tvlUsd || 0) > 0,
+      openSource: recs.some((r) => r.openSource) || recs.some((r) => (r.catalystProposals || []).some((p) => p.openSource)),
+      maintainerPick: recs.some((r) => r.maintainerPick) || undefined,
+      metrics,
+      funding: fundingSummary(recs),
+      sources: [...new Map(recs.map((r) => [r.source + '|' + (r.url || ''), { id: r.source, url: r.url || null }])).values()],
+    });
+  }
+  return projects.sort((a, b) => a.name.localeCompare(b.name));
+}

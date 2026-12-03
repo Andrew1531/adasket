@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.4, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2)
+> **Status:** Draft v0.5, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
 > **Website:** [adasket.net](https://adasket.net)
@@ -138,34 +138,63 @@ Current Cardano liquidity is too thin for a larger index to rebalance safely (se
 
 ### 5.3 The Index Rulebook (draft)
 
-**Eligibility.** A token must meet all of these to enter the index:
+> **Draft numbers, open for feedback.** Every threshold below is a starting proposal. They will be tuned with community input and tested on Preprod before launch.
 
-| Criterion | Draft threshold |
-|---|---|
-| Native to Cardano | Required |
-| Minimum average daily trading volume (30-day) | **[TBD]** |
-| Minimum DEX liquidity depth | **[TBD]** |
-| Minimum time since launch | **[TBD]**, e.g. 12 months |
-| Smart contracts audited (if the project uses contracts) | Required |
-| Active development (public commits or releases in the last 90 days) | Required |
-| Not a stablecoin | Stablecoins are held separately as a defensive reserve, not as index members |
+The Index holds **working Cardano platforms with real utility**, through their tokens. It does not hold tokens just because they trade.
 
-**Weighting and caps**
+#### 5.3.1 Entry rules (all required)
 
-- Weighting method: **[TBD]**. The options are market-cap weighting with caps, liquidity weighting or equal weighting.
-- **Maximum weight per token: [TBD]**, e.g. 25–30%.
-- **ADA treatment:** ADA makes up roughly 88% of Cardano ecosystem market value [6]. Pure market-cap weighting would make the index almost entirely ADA. ADA is therefore held as the **staking base** and is not ranked as an index member. **[TBD]**: the ADA share of the vault.
+| # | Rule | Draft threshold |
+|---|---|---|
+| 1 | **Live platform on Cardano mainnet** | Launched at least **12 months** ago |
+| 2 | **Real usage** | At least **1,000 transactions** in the last 30 days, or at least **$1M** of value locked |
+| 3 | **Native Cardano token** | Not a stablecoin, wrapped asset or token without a platform behind it |
+| 4 | **Token utility** | Using the platform requires or rewards holding, staking, locking or spending the token (for example fee discounts, collateral or governance with real power). A yes/no check. |
+| 5 | **Audited** | A public audit report for the contracts that hold user funds |
+| 6 | **Active development** | Public commits or releases in the last 90 days |
+| 7 | **Liquidity** | 30-day average daily DEX volume of at least **₳50,000**, and a ₳10,000 trade moves the price by **2% or less** |
+| 8 | **Insider transparency** | Team and treasury wallets are disclosed, and team/investor tokens follow a public vesting schedule, enforced on-chain where possible |
+| 9 | **No unlock cliff ahead** | Scheduled unlocks over the next 90 days are below **5%** of circulating supply |
 
-**Rebalancing**
+Among the platforms that pass every rule, the five with the highest **free-float market value** (circulating supply × price) are selected. A newcomer replaces a current member only if its free-float value is at least **20% higher**, so the Index doesn't churn on small moves.
 
-- Schedule: **[TBD]**, monthly or quarterly.
-- Each rebalance trade is size-limited relative to the token's DEX liquidity, to avoid moving prices.
-- Large rebalances are split across several transactions or epochs.
+Stablecoins are held separately as a defensive reserve, not as Index members.
 
-**Removal**
+#### 5.3.2 Token health checks (weighting)
 
-- A token that falls below the eligibility thresholds is removed at the next scheduled rebalance.
-- **Emergency removal** applies when a project is exploited, abandoned or delisted from major DEXes. **[TBD]**: who triggers it and how (see Section 12).
+These come from community feedback. They measure whether a token has a real economic link to its platform. They adjust weights; they are not entry gates, because many Cardano tokens are still governance-only and revenue data is patchy.
+
+| Check | What it measures | Effect |
+|---|---|---|
+| **Real yield** | Platform revenue going to token holders over 90 days, minus new tokens issued (emissions and unlocks) over the same period | Positive: weight **×1.2**. Negative (rewards are mostly newly printed tokens): weight **×0.8** |
+| **Holder revenue share** | Share of protocol fees paid to stakers, used for buybacks or burned, verified on-chain | Above 0%: weight **×1.1** |
+| **Unlock overhang** | Circulating value ÷ fully diluted value (float-to-FDV) | Below 50%: weight capped at **10%** |
+| **Insider selling** | Disclosed team or treasury wallets selling into DEX liquidity outside the public vesting schedule | Removed at the next rebalance (see Removal) |
+
+All of these are read from public on-chain data and published with each rebalance, so anyone can check them.
+
+#### 5.3.3 Weighting and caps
+
+- **ADA staking base: 40%** of the vault (draft). ADA makes up roughly 88% of Cardano ecosystem market value [6], so pure market-cap weighting would make the Index almost all ADA. ADA is held as the staking base and is not ranked as a member.
+- **The five members share the other 60%.** Starting weights follow the **square root** of each member's free-float value, which keeps the largest project from dominating. The health checks in 5.3.2 then adjust them, and weights are re-normalised.
+- **Per-member limits:** at most **30%** and at least **10%** of the member share.
+
+#### 5.3.4 Rebalancing
+
+- **Weights:** rebalanced every **6 epochs** (30 days).
+- **Members:** reviewed every **18 epochs** (90 days), when entry rules are re-checked and changes take effect.
+- **Trade size limit:** no single rebalance trade may exceed **2%** of that token's DEX liquidity. Larger moves are split across several transactions or epochs.
+- **Before every rebalance:** the data behind each decision (usage, liquidity, health checks) is published, and the trades are announced in advance.
+
+#### 5.3.5 Removal
+
+- A member that fails an entry rule at **two monthly checks in a row** is removed at the next rebalance.
+- **Emergency removal** applies when a project is exploited, abandoned, delisted from major DEXes, or caught selling insider tokens outside its vesting schedule. **[TBD]**: who triggers it and how (see Section 12).
+- Removed members can re-enter once they pass every rule again for 90 days.
+
+#### 5.3.6 Choosing the first five
+
+The first members will be selected in public. ADASKET's indexer (Section 9.5) screens every Cardano platform against rules 1, 2 and 7 automatically. The shortlist is posted on GitHub for the community to check the remaining rules, such as audits, utility and vesting, before the Preprod test Index is built. The shortlist is a data screen, not a recommendation.
 
 ### 5.4 Pricing and NAV
 
@@ -289,7 +318,7 @@ Most projects raising through Go Public won't be finished yet. They may have no 
 | **Traction** | 25% | Whether real people use what exists | Unique active wallets using the product (testnet or mainnet) over 30 days, plus 90-day growth. Ranked as a percentile against projects at the same stage |
 | **Delivery Record** | 20% | Whether the team delivers what it promises | Milestones delivered on time ÷ milestones due. A milestone delivered up to 30 days late earns half credit |
 | **Capital Efficiency** | 10% | Progress per unit of funding | Build Progress points per ADA raised so far, ranked as a percentile within the same stage. **[TBD]**: how to score self-funded projects (draft: the stage median) |
-| **Transparency** | 10% | How open the project is | Checklist, 20 points each: open-source code · public update in the last 30 days · named or proven team · public roadmap with milestones · audit completed (or not yet required at this stage) |
+| **Transparency** | 10% | How open the project is | Checklist, 20 points each: open-source code · public update in the last 30 days · named or proven team, with team and treasury wallets disclosed · public roadmap with milestones, and a public vesting schedule if the project has a token · audit completed (or not yet required at this stage) |
 
 **Penalties (subtracted after weighting; the score can't go below 0):**
 
@@ -298,6 +327,7 @@ Most projects raising through Go Public won't be finished yet. They may have no 
 | Each missed milestone (last 12 months) | −10 |
 | 30 days or more without a public update | −10 |
 | Unresolved security incident | −25 |
+| Team or treasury tokens sold outside the public vesting schedule | −25 |
 
 **Disqualification** (removed from the board): evidence of fraud, misrepresented milestones, or funds moved in breach of the published terms.
 
@@ -309,7 +339,7 @@ Most projects raising through Go Public won't be finished yet. They may have no 
 | **Testnet** | Working product on a Cardano testnet |
 | **Early Mainnet** | Live on mainnet, under 12 months |
 
-Projects that have been live on mainnet for over 12 months graduate to the Marketplace's live-project rankings. **[TBD]**: a separate score for mature projects based on usage, revenue and liquidity.
+Projects that have been live on mainnet for over 12 months graduate to the Marketplace's live-project rankings. **[TBD]**: a separate score for mature projects based on usage, revenue and liquidity, plus a **Value Accrual** pillar built from the token health checks in Section 5.3.2 (real yield, holder revenue share, unlock overhang, token utility and insider alignment).
 
 **Rules that protect the score:**
 
@@ -320,7 +350,9 @@ Projects that have been live on mainnet for over 12 months graduate to the Marke
 - **Public methodology:** the formula, data sources and each project's score breakdown are published, and scores update on a regular schedule. **[TBD]**: weekly or daily.
 - **Information, not advice.** A Builder Score is not a recommendation to invest.
 
-**Data sources:** ADASKET's own Cardano indexer (on-chain activity), public code repositories, milestone verification records (Section 8.2), Project Catalyst milestone records where available, and project-submitted information, which is verified before it counts.
+**Who is on the board:** every Cardano project that has publicly applied for community funding, such as a Project Catalyst proposal, whether or not it won the vote. Projects that lose a vote stay visible, can be followed, and keep being ranked on what they ship.
+
+**Data sources:** ADASKET's own Cardano indexer (on-chain activity and the project directory in Section 9.5), public code repositories, milestone verification records (Section 8.2), Project Catalyst milestone records where available, and project-submitted information, which is verified before it counts.
 
 **How the score is used:**
 
@@ -373,6 +405,21 @@ The sign-in message:
 **What ADASKET never stores:** passwords, recovery phrases, private keys, names, emails or identity documents.
 
 **Updates and news** are shared publicly through the official X account and GitHub. If an optional email list is ever offered, it will be completely separate from access, never required, and never needed to use the platform.
+
+### 9.5 Where project data comes from
+
+ADASKET's indexer collects public information about Cardano projects every day and publishes the result as open data in the GitHub repository. Its code is open source.
+
+| Source | What it adds | How it is read |
+|---|---|---|
+| Project Catalyst (via Catalyst Explorer) | Every funding application: amounts, status, milestones | Public API |
+| cardano.org Apps directory | Apps live on mainnet, 30-day transaction counts | Open-source data files |
+| ADAStack | Projects, categories, code repositories | Open-source data file |
+| Essential Cardano | Projects by category | Open-source list |
+| DefiLlama | Value locked on Cardano | Public API |
+| CardanoCube, Built on Cardano | Project descriptions | Only with the site owner's permission |
+
+Records are merged by website and name, then given a stage and a provisional Builder Score. Stages and scores stay marked as **automatic drafts** until a person reviews them. Where no public data exists for a part of the score, that part is left empty rather than guessed.
 
 ---
 
@@ -453,6 +500,8 @@ Making money is what keeps the platform running. Free shared infrastructure with
 
 **What this means:** the ecosystem is small and under financial pressure. That is both the risk and the opportunity. Builders need new funding paths, and investors need simple, safe ways in. The platform starts small and grows only as liquidity allows.
 
+**Funding on Cardano is vote-gated.** Project Catalyst and treasury withdrawals both decide funding by stake-weighted vote, and treasury withdrawals need two-thirds DRep approval. A project that misses the threshold usually drops out of view until its next proposal. Crowdfunding tools on Cardano exist but are small, and none yet ties funds to delivered milestones at scale. ADASKET offers a **second chance**: every applicant stays on the public Builder Scoreboard (Section 8.4), and Go Public (Section 8) lets the community fund builders directly, through milestone escrow, without waiting for a vote.
+
 ---
 
 ## 14. Lessons From Earlier Attempts
@@ -507,17 +556,18 @@ This is not financial advice. Using the platform involves real risk, including t
 
 Feedback is especially welcome on these:
 
-1. Index weighting method and the per-token cap
-2. The ADA share of the index vault
-3. Rebalancing frequency
-4. Exact eligibility thresholds (volume, liquidity, age)
+1. The draft Index thresholds in Section 5.3: usage, liquidity, age and unlock limits
+2. The ADA share of the index vault (draft: 40%) and the per-member caps (draft: 10–30%)
+3. The token health check multipliers (draft: ×0.8 to ×1.2)
+4. Rebalancing frequency (draft: weights every 6 epochs, members every 18 epochs)
 5. Stake pool selection policy
 6. Milestone verification model for Go Public
 7. Fee levels and the stablecoin share of fees
 8. Governance structure and multisig signers
 9. Choice of risk-rating provider for the Marketplace
 10. Builder Score weights, penalties and anti-gaming filters
-11. A separate score for mature, live projects
+11. A separate score for mature, live projects, including the Value Accrual pillar
+12. Which platforms should be on the first Index shortlist (Section 5.3.6)
 
 Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/adasket_).
 
@@ -535,6 +585,8 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **DEX** | Decentralized exchange, e.g. Minswap or SundaeSwap |
 | **DRep** | Delegated Representative who votes in Cardano governance |
 | **Epoch** | Cardano's 5-day accounting period |
+| **FDV** | Fully diluted value: token price × total supply, including tokens not yet released |
+| **Free float** | Tokens actually circulating and tradable, excluding locked team, investor and treasury tokens |
 | **eUTXO** | Cardano's transaction model, where state lives in discrete outputs |
 | **In-kind** | Paid or withdrawn as the actual tokens, not converted into ADA |
 | **ISPO** | Initial Stake Pool Offering: funding a project with staking rewards |
@@ -542,8 +594,10 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **Non-custodial** | Users keep control of their funds; no company holds them |
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
 | **Real money** | Real crypto on Cardano mainnet |
+| **Real yield** | Rewards paid from a platform's actual revenue, as opposed to newly printed tokens |
 | **Test money** | Worthless testnet tokens used for development |
 | **TVL** | Total Value Locked: the value held in a protocol |
+| **Unlock overhang** | Locked tokens due to be released soon, which can push the price down when they reach the market |
 
 ---
 
@@ -566,6 +620,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 ---
 
-*ADASKET Whitepaper. Draft v0.4. Subject to change.*
+*ADASKET Whitepaper. Draft v0.5. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

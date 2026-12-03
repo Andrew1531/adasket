@@ -15,6 +15,11 @@ const NOT_A_WEBSITE = [
   'projectcatalyst.io', 'catalystexplorer.com', 'lidonation.com', 'cardanocube.com', 'cardanocube.io',
   'adastack.io', 'builtoncardano.com', 'defillama.com', 'dappradar.com', 'taptools.io',
   'google.com', 'docs.google.com', 'forms.gle', 'bit.ly',
+  // Ecosystem-wide sites: a link here points at a forum thread or a page, not the project's own site.
+  'cardano.org', 'cardanofoundation.org', 'iog.io', 'iohk.io', 'intersectmbo.org', 'emurgo.io',
+  'essentialcardano.io', 'notion.so', 'notion.site', 'gitbook.io', 'substack.com', 'wordpress.com',
+  'blogspot.com', 'canva.com', 'canva.site', 'dropbox.com', 'drive.google.com', 'gamma.app',
+  'pub.dev', 'npmjs.com', 'pypi.org', 'crates.io', 'hackage.haskell.org', 'figma.com', 'miro.com', 'loom.com',
 ];
 
 export function parseUrl(raw) {
@@ -51,7 +56,20 @@ export function siteKey(raw) {
 export function isWebsite(raw) {
   const key = siteKey(raw);
   if (!key) return false;
-  return !NOT_A_WEBSITE.some((d) => key === d || key.endsWith('.' + d));
+  const host = parseUrl(raw).hostname.toLowerCase();
+  if (/^(forum|forums|community|docs|blog|wiki)\./.test(host)) return false;
+  // Text like "node.js" or "next.js" in a proposal is not a website; nor is an email provider.
+  if (/\.(js|ts|py|rs|go|md|json|txt|sol|hs|jsx|tsx|png|jpe?g|gif|svg|webp|pdf|mp4|zip|docx?|xlsx?|pptx?)$/.test(host)) return false;
+  if (/^\d+\.[a-z]+$/.test(host)) return false; // "1.enhancing": a numbered list item, not a site
+  if (/^(gmail|googlemail|outlook|hotmail|yahoo|icloud|proton|protonmail|live|aol)\.[a-z.]+$/.test(host)) return false;
+  return !NOT_A_WEBSITE.some((d) => key === d || key.endsWith('.' + d) || host === d || host.endsWith('.' + d));
+}
+
+/** A link to a site's home (or one level down), not to an article or forum post deep inside it. */
+export function isHomepage(raw) {
+  if (!isWebsite(raw)) return false;
+  const segs = parseUrl(raw).pathname.split('/').filter(Boolean);
+  return segs.length <= 1;
 }
 
 /** Loose name key: "Minswap DEX" and "minswap-dex" match; "The" and punctuation are ignored. */

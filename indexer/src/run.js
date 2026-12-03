@@ -27,13 +27,16 @@ import * as cardanocube from './sources/cardanocube.js';
 import * as builtoncardano from './sources/builtoncardano.js';
 import * as keyed from './sources/keyed.js';
 import { mergeRecords } from './merge.js';
-import { buildScoreboard, scoreProjects, WEIGHTS } from './score.js';
+import { buildScoreboard, scoreProjects, slimEntry, WEIGHTS } from './score.js';
 import { nowIso } from './util.js';
 
 const SOURCES = [catalyst, cardanoOrg, adastack, essential, defillama, cardanocube, builtoncardano];
+// Sites without an API are read only after their owners say yes (see README). Turn on with --with-pages
+// or INDEXER_PAGE_SOURCES=1.
+const PAGE_SOURCES = ['cardanocube', 'builtoncardano'];
 
 function parseArgs(argv) {
-  const args = { only: null, skip: [], maxPages: undefined, fromCache: false, dry: false, out: null };
+  const args = { only: null, skip: [], maxPages: undefined, fromCache: false, dry: false, out: null, withPages: process.env.INDEXER_PAGE_SOURCES === '1' };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--only') args.only = argv[++i].split(',');
@@ -41,6 +44,7 @@ function parseArgs(argv) {
     else if (a === '--max-pages') args.maxPages = Number(argv[++i]);
     else if (a === '--from-cache') args.fromCache = true;
     else if (a === '--dry') args.dry = true;
+    else if (a === '--with-pages') args.withPages = true;
     else if (a === '--out') args.out = argv[++i];
     else if (a === '--help' || a === '-h') {
       console.log(readFileSyncHelp());
@@ -51,7 +55,7 @@ function parseArgs(argv) {
 }
 
 function readFileSyncHelp() {
-  return 'Usage: node src/run.js [--only ids] [--skip ids] [--max-pages n] [--from-cache] [--dry] [--out dir]\nSources: ' +
+  return 'Usage: node src/run.js [--only ids] [--skip ids] [--with-pages] [--max-pages n] [--from-cache] [--dry] [--out dir]\nSources: ' +
     SOURCES.map((s) => s.meta.id).join(', ');
 }
 
@@ -75,7 +79,8 @@ export async function main(argv = process.argv.slice(2)) {
   const rawDir = join(outDir, 'raw');
   const log = (m) => console.log(m);
 
-  const selected = SOURCES.filter((s) => (!args.only || args.only.includes(s.meta.id)) && !args.skip.includes(s.meta.id));
+  const selected = SOURCES.filter((s) => (!args.only || args.only.includes(s.meta.id)) && !args.skip.includes(s.meta.id) &&
+    (args.withPages || (args.only && args.only.includes(s.meta.id)) || !PAGE_SOURCES.includes(s.meta.id)));
   const report = [];
   const all = [];
 
@@ -90,7 +95,7 @@ export async function main(argv = process.argv.slice(2)) {
         all.push(...cached.records);
         Object.assign(entry, { state: 'cached', records: cached.records.length, fetchedAt: cached.fetchedAt });
       } else {
-        entry.state = 'skipped';
+        entry.state = PAGE_SOURCES.includes(id) && !args.withPages ? 'off (waiting for permission, see README)' : 'skipped';
       }
       report.push(entry);
       continue;
@@ -141,8 +146,13 @@ export async function main(argv = process.argv.slice(2)) {
     weights: WEIGHTS,
     count: scoreboard.length,
     byStage: counts,
-    projects: scoreboard,
+    projects: scoreboard.map(slimEntry),
   });
+  // One smaller file per stage, so the website can load a single tab quickly.
+  for (const [stage, file] of [['Early Mainnet', 'early-mainnet'], ['Testnet', 'testnet'], ['Idea', 'idea']]) {
+    const list = scoreboard.filter((p) => p.stage === stage).map(slimEntry);
+    await writeJson(join(outDir, 'scoreboard', `${file}.json`), { ...header, stage, count: list.length, weights: WEIGHTS, projects: list });
+  }
   await writeJson(join(outDir, 'sources.json'), { generatedAt, sources: report });
   log(`Wrote ${outDir}/projects.json, scoreboard.json, sources.json`);
   return { projects, scoreboard, report };

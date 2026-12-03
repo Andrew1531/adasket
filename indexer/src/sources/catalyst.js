@@ -4,7 +4,7 @@
 // exactly the rule for the ADASKET Builder Scoreboard.
 
 import { getJson } from '../http.js';
-import { cleanText, isWebsite, nameKey, parseUrl, siteKey } from '../util.js';
+import { cleanText, isHomepage, isWebsite, nameKey, parseUrl, siteKey } from '../util.js';
 
 export const meta = {
   id: 'catalyst',
@@ -35,14 +35,21 @@ const DONE = /complet|approv|accept|paid|done|signed|closed/i;
 export function summarizeMilestones(schedule) {
   if (!schedule) return null;
   const list = Array.isArray(schedule.milestones) ? schedule.milestones : [];
-  const total = Number(schedule.milestone_count) || list.length || 0;
-  let done = list.filter((m) => DONE.test(String(m.status || '')) || Number(m.completion_percent) >= 100).length;
+  // A milestone can appear several times (resubmissions), so count distinct milestone numbers.
+  const byNumber = new Map();
+  list.forEach((m, i) => {
+    const n = m.milestone ?? `row${i}`;
+    const done = DONE.test(String(m.status || '')) || Number(m.completion_percent) >= 100;
+    byNumber.set(n, Boolean(byNumber.get(n)) || done);
+  });
+  const total = Math.max(Number(schedule.milestone_count) || 0, byNumber.size);
+  let done = [...byNumber.values()].filter(Boolean).length;
   if (!list.length && Number.isFinite(Number(schedule.completion_rate)) && total) {
     done = Math.round((Number(schedule.completion_rate) / 100) * total);
   }
   return {
     total,
-    done,
+    done: Math.min(done, total),
     onTrack: schedule.on_track ?? null,
     status: schedule.status ?? null,
     startedAt: schedule.started_at ?? null,
@@ -59,8 +66,10 @@ export function projectNameFromTitle(title) {
 export function mapProposal(p) {
   const title = cleanText(text(p.title), 240);
   const currency = p.currency || p.fund?.currency || null;
-  const websiteRaw = p.website || (Array.isArray(p.links) ? p.links.map((l) => l.link).find(isWebsite) : null);
-  const website = isWebsite(websiteRaw) ? parseUrl(websiteRaw).href : null;
+  const candidates = [p.website, ...(Array.isArray(p.links) ? p.links.map((l) => l.link) : [])];
+  // Only real links (with http/https) count: bare words like "links.final" in a form field are not websites.
+  const websiteRaw = candidates.find((c) => typeof c === 'string' && /^https?:\/\//i.test(c.trim()) && isHomepage(c));
+  const website = websiteRaw ? parseUrl(websiteRaw).href : null;
   return {
     id: p.id,
     title,
@@ -78,23 +87,36 @@ export function mapProposal(p) {
     website,
     link: p.link || (p.slug ? `https://www.catalystexplorer.com/proposals/${p.slug}` : null),
     milestones: summarizeMilestones(p.schedule),
+    proposerId: p.user?.id ?? null,
+    proposerName: cleanText(p.user?.name, 80),
     updatedAt: p.updated_at || null,
   };
 }
 
-/** Group proposals that belong to the same project (same website, else same name). */
+/**
+ * Group proposals into projects. Same website = same project. Without a website, the same
+ * proposer's proposals are grouped when their project names match, so one person's
+ * unrelated ideas stay separate.
+ */
+export function teamKey(pr) {
+  if (pr.website) return 'site:' + siteKey(pr.website);
+  const name = nameKey(pr.projectName) || 'p' + pr.id;
+  return pr.proposerId != null ? `user:${pr.proposerId}:${name}` : `name:${name}`;
+}
+
 export function toRecords(proposals) {
   const groups = new Map();
   for (const pr of proposals) {
-    const key = (pr.website && 'site:' + siteKey(pr.website)) || 'name:' + (nameKey(pr.projectName) || pr.id);
+    const key = teamKey(pr);
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(pr);
   }
-  return [...groups.values()].map((list) => {
+  return [...groups.entries()].map(([key, list]) => {
     list.sort((a, b) => String(b.fundedAt || b.updatedAt || '').localeCompare(String(a.fundedAt || a.updatedAt || '')));
     const head = list[0];
     return {
       source: 'catalyst',
+      teamKey: key,
       name: head.projectName,
       website: list.map((p) => p.website).find(Boolean) || null,
       description: null,
@@ -110,7 +132,7 @@ export async function fetchAll({ log = console.log, maxPages = Infinity } = {}) 
   let page = 1;
   let lastPage = 1;
   do {
-    const url = `${BASE}?per_page=${PER_PAGE}&page=${page}&include=fund,campaign,schedule.milestones,links&sort=-created_at`;
+    const url = `${BASE}?per_page=${PER_PAGE}&page=${page}&include=fund,campaign,schedule.milestones,links,user&sort=-created_at`;
     const body = await getJson(url, { delayMs: 1200 });
     for (const p of body.data || []) proposals.push(mapProposal(p));
     lastPage = Number(body.meta?.last_page) || (body.links?.next ? page + 1 : page);

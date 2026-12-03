@@ -85,19 +85,28 @@ export function mergeRecords(records) {
       else bySite.set(sk, i);
     }
   });
+  // Names: directory records first, then Catalyst groups. A Catalyst group joins by name only a
+  // project that a directory lists, so two unrelated teams with the same idea name stay apart.
   const byName = new Map();
-  records.forEach((r, i) => {
+  const hasDirectory = new Set();
+  const order = records.map((r, i) => i).sort((a, b) => (records[a].source === 'catalyst') - (records[b].source === 'catalyst'));
+  for (const i of order) {
+    const r = records[i];
     const nk = nameKey(r.name);
-    if (!nk) return;
+    if (!nk) continue;
     if (!byName.has(nk)) byName.set(nk, []);
     for (const j of byName.get(nk)) {
+      if (r.source === 'catalyst' && !hasDirectory.has(uf.find(j))) continue;
       if (uf.compatible(i, j)) {
         uf.union(j, i);
         break;
       }
     }
+    if (r.source !== 'catalyst') hasDirectory.add(uf.find(i));
     byName.get(nk).push(i);
-  });
+  }
+  // Keep the "has a directory record" mark on whatever root each group ended up with.
+  for (const i of order) if (records[i].source !== 'catalyst') hasDirectory.add(uf.find(i));
 
   const groups = new Map();
   records.forEach((r, i) => {

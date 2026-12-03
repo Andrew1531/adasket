@@ -7,6 +7,8 @@
 
 export const WEIGHTS = { build: 35, traction: 25, delivery: 20, capital: 10, transparency: 10 };
 
+const clamp = (v) => (v == null ? null : Math.max(0, Math.min(100, Math.round(v))));
+
 /** Idea → Testnet → Early Mainnet, from evidence only. Always flagged for human review. */
 export function stageOf(p) {
   const t = p.funding?.totals || {};
@@ -62,6 +64,8 @@ export function scoreProjects(projects) {
 
     parts.transparency = (p.links?.github ? 50 : 0) + (p.openSource ? 50 : 0);
 
+    for (const k of Object.keys(parts)) parts[k] = clamp(parts[k]);
+
     let weighted = 0;
     let covered = 0;
     for (const [k, w] of Object.entries(WEIGHTS)) {
@@ -81,7 +85,7 @@ export function scoreProjects(projects) {
       builderScore: {
         provisional: true,
         // Transparency alone (10%) is too thin to rank on, so no score until real progress data exists.
-        score: covered > WEIGHTS.transparency ? Math.round(weighted / covered) : null,
+        score: covered > WEIGHTS.transparency ? clamp(weighted / covered) : null,
         coverage: covered, // percent of the formula backed by data
         parts,
         penalties: null,
@@ -102,4 +106,27 @@ export function buildScoreboard(scored) {
     counters[p.stage] = (counters[p.stage] || 0) + 1;
     return { rankInStage: counters[p.stage], ...p };
   });
+}
+
+/** Small version of a Scoreboard entry for the website: no full proposal list. */
+export function slimEntry(p) {
+  const recent = [...(p.funding?.proposals || [])]
+    .sort((a, b) => String(b.fundedAt || b.updatedAt || '').localeCompare(String(a.fundedAt || a.updatedAt || '')))
+    .slice(0, 3)
+    .map((x) => ({ title: x.title, fund: x.fund, status: x.status, requested: x.requested, received: x.received, currency: x.currency, link: x.link }));
+  return {
+    rankInStage: p.rankInStage,
+    id: p.id,
+    name: p.name,
+    description: p.description,
+    category: p.category,
+    stage: p.stage,
+    stageReason: p.stageReason,
+    stageReviewed: p.stageReviewed,
+    links: p.links,
+    metrics: p.metrics,
+    builderScore: p.builderScore,
+    funding: { totals: p.funding.totals, recentProposals: recent },
+    sources: p.sources.map((s) => s.id),
+  };
 }

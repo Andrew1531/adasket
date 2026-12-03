@@ -21,6 +21,9 @@ export async function fetchAll({ log, maxPages } = {}) {
     pagePattern: PAGE,
     source: 'cardanocube',
     siteName: 'Cardano ?Cube',
+    // CardanoCube publishes no sitemap, so start from its project listings.
+    seeds: ['https://www.cardanocube.com/projects', 'https://www.cardanocube.com/explore'],
+    listPattern: /^\/(projects|explore|categories?)(\/[a-z0-9-]+)?\/?(\?page=\d+)?$/i,
     maxPages,
     log,
   });

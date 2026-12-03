@@ -78,7 +78,40 @@ export async function sitemapUrls(sitemapUrl, robots, depth = 0, delayMs = 2000)
  * @param {string} [cfg.siteName]   trimmed from page titles
  * @param {number} [cfg.maxPages]   hard stop
  */
-export async function readDirectory({ origin, pagePattern, source, siteName, maxPages = 1500, minDelayMs = 2000, log = console.log }) {
+/** No sitemap? Walk the site's own listing pages (and their "next page" links) to find project pages. */
+export async function crawlListings({ seeds, pagePattern, listPattern, robots, delayMs, maxListPages = 60, log }) {
+  const queue = [...seeds];
+  const seenLists = new Set();
+  const found = new Set();
+  while (queue.length && seenLists.size < maxListPages) {
+    const url = queue.shift();
+    if (seenLists.has(url)) continue;
+    seenLists.add(url);
+    const u = parseUrl(url);
+    if (!u || !robotsAllows(robots, u.pathname + u.search)) continue;
+    let html;
+    try {
+      html = await getText(url, { delayMs, accept: 'text/html', retries: 1 });
+    } catch (err) {
+      log(`  listing ${url} skipped (${err.message})`);
+      continue;
+    }
+    for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["']/gi)) {
+      let link;
+      try {
+        link = new URL(decodeEntities(m[1]), url);
+      } catch {
+        continue;
+      }
+      if (link.host !== u.host) continue;
+      if (pagePattern.test(link.pathname)) found.add(link.origin + link.pathname);
+      else if (listPattern && listPattern.test(link.pathname + link.search)) queue.push(link.href);
+    }
+  }
+  return [...found];
+}
+
+export async function readDirectory({ origin, pagePattern, source, siteName, seeds = [], listPattern = null, maxPages = 1500, minDelayMs = 2000, log = console.log }) {
   const robots = await loadRobots(origin);
   if (robots.unreachable) throw new Error(`${source}: robots.txt unreachable, not crawling`);
   const delayMs = Math.max(minDelayMs, (robots.crawlDelay || 0) * 1000);
@@ -96,6 +129,10 @@ export async function readDirectory({ origin, pagePattern, source, siteName, max
     const p = parseUrl(u);
     return p && pagePattern.test(p.pathname) && robotsAllows(robots, p.pathname + p.search);
   });
+  if (!pages.length && seeds.length) {
+    log(`  ${source}: no project pages in a sitemap, reading the site's listing pages instead`);
+    pages.push(...(await crawlListings({ seeds, pagePattern, listPattern, robots, delayMs, log })));
+  }
   log(`  ${source}: ${pages.length} project pages allowed by robots.txt (reading up to ${maxPages}, ${delayMs / 1000}s apart)`);
 
   const records = [];

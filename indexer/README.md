@@ -20,8 +20,9 @@ results to `/data`, which GitHub Pages serves at `https://adasket.net/data/...`.
 | [Built on Cardano](https://www.builtoncardano.com) | Projects by vertical | Same polite page reading |
 | DappRadar, TapTools | Active wallets, token markets | Paid API keys. Off until `DAPPRADAR_API_KEY` / `TAPTOOLS_API_KEY` secrets are added. |
 
-Ask CardanoCube and Built on Cardano for permission or a data export before relying on
-them in production. If either says no, run with `--skip cardanocube,builtoncardano`.
+CardanoCube and Built on Cardano are **off by default** until their owners give permission.
+Turn them on with `--with-pages` (or the secret/env `INDEXER_PAGE_SOURCES=1`) once they say yes.
+CardanoCube has no sitemap, so the reader starts from its project listings instead.
 
 ## Run it
 
@@ -40,10 +41,15 @@ says so.
 ## Output
 
 - `data/projects.json`: every project, merged across sources (same website or same name = same project).
-- `data/scoreboard.json`: projects that applied for community funding, ranked inside their stage.
+- `data/scoreboard.json`: projects that applied for community funding, ranked inside their stage (summary per project).
+- `data/scoreboard/early-mainnet.json`, `testnet.json`, `idea.json`: the same list split by stage, small enough for one website tab.
 - `data/sources.json`: what each source returned on the last run.
 
 ## How stage and score are worked out
+
+**Grouping:** proposals with the same real website are one project. Without a website, a proposer's
+proposals are grouped when their project names match. A Catalyst group joins a directory listing by
+name only when a directory lists that name, so two unrelated teams with the same idea name stay apart.
 
 **Stage** comes from evidence only, and every stage is marked `stageReviewed: false` until a person checks it:
 

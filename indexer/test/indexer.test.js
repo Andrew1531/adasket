@@ -132,3 +132,26 @@ test('end to end: merge, stage, score and scoreboard', () => {
   const stages = board.map((p) => p.stage);
   assert.deepEqual(stages, [...stages].sort((a, b) => ['Early Mainnet', 'Testnet', 'Idea'].indexOf(a) - ['Early Mainnet', 'Testnet', 'Idea'].indexOf(b)));
 });
+
+test('website detection skips forum threads, file names and email providers', async () => {
+  const { isHomepage } = await import('../src/util.js');
+  assert.equal(isHomepage('https://forum.cardano.org/t/some-thread/123'), false);
+  assert.equal(isHomepage('https://cardano.org/'), false);
+  assert.equal(isHomepage('node.js'), false);
+  assert.equal(isHomepage('https://gmail.com/'), false);
+  assert.equal(isHomepage('https://gamechanger.finance/'), true);
+  assert.equal(isHomepage('https://minswap.org/blog/2024/some-post'), false);
+});
+
+test('milestones count each number once and never exceed the total', () => {
+  const m = catalyst.summarizeMilestones({ milestone_count: 4, milestones: [
+    { milestone: 1, status: 'completed' }, { milestone: 1, status: 'completed' },
+    { milestone: 2, status: 'completed' }, { milestone: 2, status: 'pending' }, { milestone: 3, status: 'pending' } ] });
+  assert.deepEqual([m.done, m.total], [2, 4]);
+});
+
+test('scores always stay between 0 and 100', () => {
+  const [p] = scoreProjects([{ id: 'x', name: 'X', links: { github: 'g' }, openSource: true, metrics: {},
+    funding: { proposals: [], totals: { milestonesDone: 9, milestonesTotal: 4, funded: 1, completed: 1 } } }]);
+  assert.ok(p.builderScore.parts.build <= 100 && p.builderScore.score <= 100);
+});

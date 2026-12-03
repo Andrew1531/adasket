@@ -12,7 +12,8 @@ export const meta = {
 
 export function toRecords(protocols) {
   return protocols
-    .filter((p) => Array.isArray(p.chains) && p.chains.includes('Cardano'))
+    // Centralised exchanges hold ADA but aren't Cardano projects.
+    .filter((p) => Array.isArray(p.chains) && p.chains.includes('Cardano') && !/^(CEX|Chain)$/i.test(p.category || ''))
     .map((p) => {
       const tvl = p.chainTvls?.Cardano ?? (p.chains.length === 1 ? p.tvl : null);
       return {

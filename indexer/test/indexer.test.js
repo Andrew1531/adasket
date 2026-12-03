@@ -155,3 +155,13 @@ test('scores always stay between 0 and 100', () => {
     funding: { proposals: [], totals: { milestonesDone: 9, milestonesTotal: 4, funded: 1, completed: 1 } } }]);
   assert.ok(p.builderScore.parts.build <= 100 && p.builderScore.score <= 100);
 });
+
+test('word-like hosts and exchanges are filtered out', async () => {
+  const { isHomepage } = await import('../src/util.js');
+  assert.equal(isHomepage('https://links.final/'), false);
+  assert.equal(isHomepage('https://no.witness/'), false);
+  assert.equal(isHomepage('https://www.splash.trade/'), true);
+  assert.equal(isHomepage('https://dano.finance/'), true);
+  const recs = defillama.toRecords([{ name: 'Binance CEX', category: 'CEX', chains: ['Cardano'], tvl: 1 }]);
+  assert.equal(recs.length, 0);
+});

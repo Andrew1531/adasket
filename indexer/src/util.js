@@ -22,6 +22,16 @@ const NOT_A_WEBSITE = [
   'pub.dev', 'npmjs.com', 'pypi.org', 'crates.io', 'hackage.haskell.org', 'figma.com', 'miro.com', 'loom.com',
 ];
 
+// Common generic top-level domains. Every two-letter country domain is accepted as well.
+const KNOWN_TLDS = new Set(('com org net edu gov app dev xyz tech network art store world club land space online site info biz pro life ' +
+  'digital global foundation community exchange market markets money cash games game studio agency solutions systems social media ' +
+  'news blog wiki link page live one today zone fun cloud host codes build tools software works run trade capital ventures fund ' +
+  'finance financial dao lol wtf earth farm energy green eco health care academy school education university training institute ' +
+  'design photo photography gallery music video film events center company group partners team services consulting ' +
+  'shop shopping sale deals africa asia lat ltd inc llc cool city town love art city ninja rocks guru expert email chat ' +
+  'llc page click win bet poker casino bio garden coffee kitchen restaurant travel tours house homes estate properties ' +
+  'blue red black pink green gold vip xyz top icu best monster mobi name aero coop museum jobs tel asia int').split(' '));
+
 export function parseUrl(raw) {
   if (!raw || typeof raw !== 'string') return null;
   let s = raw.trim();
@@ -61,6 +71,8 @@ export function isWebsite(raw) {
   // Text like "node.js" or "next.js" in a proposal is not a website; nor is an email provider.
   if (/\.(js|ts|py|rs|go|md|json|txt|sol|hs|jsx|tsx|png|jpe?g|gif|svg|webp|pdf|mp4|zip|docx?|xlsx?|pptx?)$/.test(host)) return false;
   if (/^\d+\.[a-z]+$/.test(host)) return false; // "1.enhancing": a numbered list item, not a site
+  const tld = host.split('.').pop();
+  if (tld.length > 2 && !KNOWN_TLDS.has(tld)) return false; // "links.final", "no.witness": words, not sites
   if (/^(gmail|googlemail|outlook|hotmail|yahoo|icloud|proton|protonmail|live|aol)\.[a-z.]+$/.test(host)) return false;
   return !NOT_A_WEBSITE.some((d) => key === d || key.endsWith('.' + d) || host === d || host.endsWith('.' + d));
 }

@@ -52,6 +52,10 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 - **Fix my project's data:** your project is missing, merged with another, in the wrong stage, or shows wrong numbers on the Builder Scoreboard. Scores are never changed for payment.
 - **Suggest a Top 5 Index candidate:** propose a Cardano platform and show which entry rules it meets (whitepaper Section 5.3).
 
+## We're hiring
+
+ADASKET needs a Cardano smart-contract developer (Aiken) to build the Top 5 Index contracts on Preprod. Read the [developer brief](docs/developer-brief.md).
+
 ## Open data
 
 The [indexer](indexer) collects public data on Cardano projects every day and publishes it in [`data/`](data): the project directory, the Builder Scoreboard (by stage), and a report on each data source. Stages and scores are automatic drafts until reviewed.

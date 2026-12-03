@@ -1,0 +1,35 @@
+name: Fix my project's data
+description: Your project is missing, merged with another, in the wrong stage, or shows wrong numbers
+title: "[Data] "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - Missing from the directory or Scoreboard
+        - Merged with a different project
+        - Split into several entries
+        - Wrong stage (Idea / Testnet / Early Mainnet)
+        - Wrong funding, milestone or usage numbers
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and proof
+      description: Links to Catalyst proposals, on-chain addresses, repos or audits help us verify quickly. Scores are never changed for payment.
+    validations:
+      required: true

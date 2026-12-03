@@ -1,0 +1,29 @@
+name: Suggest a Top 5 Index candidate
+description: Propose a Cardano platform for the Top 5 Index shortlist
+title: "[Index candidate] "
+labels: ["index-candidate"]
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and token
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Which entry rules (whitepaper Section 5.3.1) do you believe it meets?
+      options:
+        - label: Live on Cardano mainnet for 12+ months
+        - label: 1,000+ transactions in 30 days, or $1M+ value locked
+        - label: Native Cardano token with real use in the platform
+        - label: Public audit of contracts holding user funds
+        - label: Commits or releases in the last 90 days
+        - label: Enough DEX liquidity and volume
+        - label: Team and treasury wallets disclosed, public vesting
+        - label: No large unlock in the next 90 days
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to audits, vesting schedules, dashboards or on-chain data.

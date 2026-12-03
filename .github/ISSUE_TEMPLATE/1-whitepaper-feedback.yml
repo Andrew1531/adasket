@@ -1,0 +1,26 @@
+name: Whitepaper feedback
+description: Suggest a change to the ADASKET whitepaper or plan
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which part?
+      options:
+        - Top 5 Index (Section 5)
+        - Build Your Own Basket (Section 6)
+        - Marketplace (Section 7)
+        - Go Public and Builder Score (Section 8)
+        - Technical architecture or security (Sections 9–10)
+        - Fees and sustainability (Section 11)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should change, and why?
+      description: Plain language is perfect. Link sources if you have them.
+    validations:
+      required: true

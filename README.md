@@ -46,7 +46,15 @@ Anything claiming to be ADASKET elsewhere is not official.
 
 ## Give feedback
 
-The whitepaper has open questions on index weighting, fees, rebalancing, milestone verification and governance. Open an **Issue** in this repository to share your thoughts.
+Everything here is a draft, and community input changes it. [Open an issue](https://github.com/Andrew1531/adasket/issues/new/choose) and pick one:
+
+- **Whitepaper feedback:** suggest a change to any part of the plan.
+- **Fix my project's data:** your project is missing, merged with another, in the wrong stage, or shows wrong numbers on the Builder Scoreboard. Scores are never changed for payment.
+- **Suggest a Top 5 Index candidate:** propose a Cardano platform and show which entry rules it meets (whitepaper Section 5.3).
+
+## Open data
+
+The [indexer](indexer) collects public data on Cardano projects every day and publishes it in [`data/`](data): the project directory, the Builder Scoreboard (by stage), and a report on each data source. Stages and scores are automatic drafts until reviewed.
 
 ## Roadmap at a glance
 

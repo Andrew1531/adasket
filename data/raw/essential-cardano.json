@@ -1,6 +1,6 @@
 {
  "source": "essential-cardano",
- "fetchedAt": "2026-12-02T22:08:46.487Z",
+ "fetchedAt": "2026-12-03T15:32:45.771Z",
  "records": [
   {
    "source": "essential-cardano",
@@ -117,7 +117,7 @@
   {
    "source": "essential-cardano",
    "name": "IOHK Atala Trace",
-   "website": "https://iohk.io/enterprise/",
+   "website": null,
    "description": null,
    "category": "Layer 2 Solutions",
    "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
@@ -125,7 +125,7 @@
   {
    "source": "essential-cardano",
    "name": "IOHK Atala Scan",
-   "website": "https://iohk.io/enterprise/",
+   "website": null,
    "description": null,
    "category": "Layer 2 Solutions",
    "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
@@ -133,7 +133,7 @@
   {
    "source": "essential-cardano",
    "name": "EMURGO Traceability",
-   "website": "https://emurgo.io/our-products#emurgo-traceability",
+   "website": null,
    "description": null,
    "category": "Layer 2 Solutions",
    "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
@@ -1037,7 +1037,7 @@
   {
    "source": "essential-cardano",
    "name": "Native tokens explainer",
-   "website": "https://docs.cardano.org/native-tokens/learn",
+   "website": null,
    "description": null,
    "category": "Native Tokens",
    "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"
@@ -1053,7 +1053,7 @@
   {
    "source": "essential-cardano",
    "name": "Minting NFTs explainer",
-   "website": "https://developers.cardano.org/docs/native-tokens/minting-nfts",
+   "website": null,
    "description": null,
    "category": "Native Tokens",
    "url": "https://github.com/IntersectMBO/essential-cardano/blob/main/essential-cardano-list.md"

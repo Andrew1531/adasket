@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-02T22:08:46.753Z",
+ "fetchedAt": "2026-12-03T15:32:46.153Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 66438356
+    "tvlUsd": 63362512
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3816664
+    "tvlUsd": 3164619
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 8215295
+    "tvlUsd": 7839671
    }
   },
   {
@@ -74,7 +74,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 5313877
+    "tvlUsd": 5702158
    }
   },
   {
@@ -89,22 +89,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 10952329
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitstamp",
-   "website": "https://www.bitstamp.net",
-   "description": "Bitstamp makes trading easy, fast & reliable. With live customer support, staking and bank-grade security & insurance. Trusted Crypto Exchange Since 2011.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitstamp",
-   "github": null,
-   "twitter": "https://x.com/Bitstamp",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 11927326
+    "tvlUsd": 10312229
    }
   },
   {
@@ -119,7 +104,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 5289423
+    "tvlUsd": 5102871
    }
   },
   {
@@ -139,6 +124,21 @@
   },
   {
    "source": "defillama",
+   "name": "Bitstamp",
+   "website": "https://www.bitstamp.net",
+   "description": "Bitstamp makes trading easy, fast & reliable. With live customer support, staking and bank-grade security & insurance. Trusted Crypto Exchange Since 2011.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/bitstamp",
+   "github": null,
+   "twitter": "https://x.com/Bitstamp",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 11095283
+   }
+  },
+  {
+   "source": "defillama",
    "name": "KuCoin",
    "website": "https://www.kucoin.com",
    "description": "cex",
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 14233661
+    "tvlUsd": 13740620
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 405334
+    "tvlUsd": 390872
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 14434958
+    "tvlUsd": 13344606
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3978169
+    "tvlUsd": 3780889
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 625
+    "tvlUsd": 600
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 5072105
+    "tvlUsd": 4708302
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 339279
+    "tvlUsd": 317823
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 98042
+    "tvlUsd": 92914
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 754157
+    "tvlUsd": 694840
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 74727
+    "tvlUsd": 69159
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 168143
+    "tvlUsd": 140696
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 140353
+    "tvlUsd": 136576
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 43
+    "tvlUsd": 41
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 11695756
+    "tvlUsd": 10876155
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 48176
+    "tvlUsd": 44315
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 6686081
+    "tvlUsd": 6433803
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 41739
+    "tvlUsd": 38628
    }
   },
   {
@@ -449,7 +449,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4532211
+    "tvlUsd": 4333918
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 621775
+    "tvlUsd": 621343
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1524719
+    "tvlUsd": 1528687
    }
   },
   {
@@ -494,22 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3132409
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Djed Stablecoin",
-   "website": null,
-   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
-   "category": "Dual-Token Stablecoin",
-   "url": "https://defillama.com/protocol/djed-stablecoin",
-   "github": null,
-   "twitter": "https://x.com/DjedAlliance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 3062243
+    "tvlUsd": 3172051
    }
   },
   {
@@ -524,7 +509,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2798478
+    "tvlUsd": 3134212
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2960041
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2573106
+    "tvlUsd": 2335052
    }
   },
   {
@@ -554,22 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2354204
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Coinsquare",
-   "website": "https://coinsquare.com",
-   "description": "The New Coinsquare is here. Securely buy, HODL, and trade Bitcoin, Ethereum, and more on Coinsquare, Canada's home for digital currency.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/coinsquare",
-   "github": null,
-   "twitter": "https://x.com/Coinsquare",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2141116
+    "tvlUsd": 2140387
    }
   },
   {
@@ -584,7 +569,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2009003
+    "tvlUsd": 1969695
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Coinsquare",
+   "website": "https://coinsquare.com",
+   "description": "The New Coinsquare is here. Securely buy, HODL, and trade Bitcoin, Ethereum, and more on Coinsquare, Canada's home for digital currency.",
+   "category": "CEX",
+   "url": "https://defillama.com/protocol/coinsquare",
+   "github": null,
+   "twitter": "https://x.com/Coinsquare",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 1956938
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1444041
+    "tvlUsd": 1398595
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 149
+    "tvlUsd": 251
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 196032
+    "tvlUsd": 180676
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 711915
+    "tvlUsd": 683135
    }
   },
   {
@@ -674,7 +674,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 408701
+    "tvlUsd": 391518
    }
   },
   {
@@ -689,7 +689,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 395192
+    "tvlUsd": 378848
    }
   },
   {
@@ -704,7 +704,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 353649
+    "tvlUsd": 342031
    }
   },
   {
@@ -719,7 +719,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 84974
+    "tvlUsd": 76548
    }
   },
   {
@@ -734,7 +734,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 266373
+    "tvlUsd": 245370
    }
   },
   {
@@ -749,7 +749,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 240619
+    "tvlUsd": 229479
    }
   },
   {
@@ -764,7 +764,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 8
+    "tvlUsd": 7
    }
   },
   {
@@ -779,7 +779,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 113012
+    "tvlUsd": 109212
    }
   },
   {
@@ -794,7 +794,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 99658
+    "tvlUsd": 91610
    }
   },
   {
@@ -824,7 +824,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 80627
+    "tvlUsd": 77846
    }
   },
   {
@@ -844,21 +844,6 @@
   },
   {
    "source": "defillama",
-   "name": "Yamfore",
-   "website": "https://www.yamfore.com",
-   "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/yamfore",
-   "github": null,
-   "twitter": "https://x.com/yamfore",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 39338
-   }
-  },
-  {
-   "source": "defillama",
    "name": "Optim Finance",
    "website": "https://optim.finance",
    "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
@@ -869,7 +854,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 38541
+    "tvlUsd": 36799
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Yamfore",
+   "website": "https://www.yamfore.com",
+   "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/yamfore",
+   "github": null,
+   "twitter": "https://x.com/yamfore",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 36758
    }
   },
   {
@@ -884,7 +884,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 31439
+    "tvlUsd": 29898
    }
   },
   {
@@ -899,7 +899,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 24508
+    "tvlUsd": 23472
    }
   },
   {
@@ -914,7 +914,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 22292
+    "tvlUsd": 20616
    }
   },
   {
@@ -929,7 +929,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 12738
+    "tvlUsd": 11868
    }
   },
   {
@@ -944,7 +944,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5828
+    "tvlUsd": 5560
    }
   },
   {
@@ -959,7 +959,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4963
+    "tvlUsd": 4783
    }
   },
   {
@@ -974,7 +974,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3631
+    "tvlUsd": 3365
    }
   },
   {
@@ -989,7 +989,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2472
+    "tvlUsd": 2387
    }
   },
   {
@@ -1004,7 +1004,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1420
+    "tvlUsd": 1312
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 954
+    "tvlUsd": 908
    }
   },
   {
@@ -1034,7 +1034,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 892
+    "tvlUsd": 806
    }
   },
   {
@@ -1049,7 +1049,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 224
+    "tvlUsd": 215
    }
   },
   {
@@ -1064,7 +1064,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7
+    "tvlUsd": 6
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-02T22:08:44.403Z",
+ "fetchedAt": "2026-12-03T15:32:43.790Z",
  "records": [
   {
    "source": "cardano-org",
@@ -1486,6 +1486,19 @@
    "website": "https://drep.forum",
    "description": "Discover DReps and voting histories, register or manage your DRep, delegate from your wallet, vote with rationales, and trace treasury withdrawals to funded projects and vendors.",
    "category": "governance",
+   "url": "https://cardano.org/apps",
+   "github": null,
+   "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "SteelSwap",
+   "website": "https://steelswap.io",
+   "description": "Cardano aggregator that routes and splits each swap across pools on the major Cardano DEXes for a better total output, with price charts and order tracking.",
+   "category": "dex",
    "url": "https://cardano.org/apps",
    "github": null,
    "openSource": false,

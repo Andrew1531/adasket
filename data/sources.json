@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:09:04.470Z",
+ "generatedAt": "2026-12-03T15:32:46.387Z",
  "sources": [
   {
    "id": "catalyst",
@@ -7,8 +7,8 @@
    "homepage": "https://www.catalystexplorer.com",
    "method": "Public REST API",
    "state": "ok",
-   "records": 9319,
-   "fetchedAt": "2026-12-02T22:08:43.237Z",
+   "records": 9739,
+   "fetchedAt": "2026-12-03T15:32:42.514Z",
    "error": null
   },
   {
@@ -17,8 +17,8 @@
    "homepage": "https://cardano.org/apps",
    "method": "Open-source data files on GitHub (cardano-foundation/cardano-org)",
    "state": "ok",
-   "records": 105,
-   "fetchedAt": "2026-12-02T22:08:44.403Z",
+   "records": 106,
+   "fetchedAt": "2026-12-03T15:32:43.790Z",
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "method": "Open-source data file on GitHub (adastackio/adastack.io)",
    "state": "ok",
    "records": 693,
-   "fetchedAt": "2026-12-02T22:08:45.568Z",
+   "fetchedAt": "2026-12-03T15:32:44.766Z",
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "method": "Open-source Markdown file on GitHub",
    "state": "ok",
    "records": 290,
-   "fetchedAt": "2026-12-02T22:08:46.487Z",
+   "fetchedAt": "2026-12-03T15:32:45.771Z",
    "error": null
   },
   {
@@ -48,7 +48,7 @@
    "method": "Free public API (api.llama.fi)",
    "state": "ok",
    "records": 88,
-   "fetchedAt": "2026-12-02T22:08:46.753Z",
+   "fetchedAt": "2026-12-03T15:32:46.153Z",
    "error": null
   },
   {
@@ -56,20 +56,20 @@
    "label": "CardanoCube",
    "homepage": "https://www.cardanocube.com",
    "method": "Polite page reading (robots.txt, sitemap, 2s+ between pages)",
-   "state": "failed",
+   "state": "off (waiting for permission, see README)",
    "records": 0,
    "fetchedAt": null,
-   "error": "returned 0 records"
+   "error": null
   },
   {
    "id": "builtoncardano",
    "label": "Built on Cardano",
    "homepage": "https://www.builtoncardano.com",
    "method": "Polite page reading (robots.txt, sitemap, 2s+ between pages)",
-   "state": "failed",
+   "state": "off (waiting for permission, see README)",
    "records": 0,
    "fetchedAt": null,
-   "error": "builtoncardano: robots.txt unreachable, not crawling"
+   "error": null
   },
   {
    "id": "dappradar",

@@ -8,6 +8,9 @@ const NAME_PRIORITY = ['cardano-org', 'defillama', 'cardanocube', 'adastack', 'b
 const DESC_PRIORITY = ['cardano-org', 'cardanocube', 'defillama', 'builtoncardano', 'adastack', 'essential-cardano', 'catalyst'];
 const CAT_PRIORITY = ['cardano-org', 'defillama', 'adastack', 'cardanocube', 'builtoncardano', 'essential-cardano', 'catalyst'];
 
+// Names too common to own other projects' titles.
+const GENERIC = new Set(['cardano', 'catalyst', 'project', 'wallet', 'cardanofoundation', 'community', 'education', 'governance', 'marketplace', 'exchange', 'explorer', 'academy']);
+
 const rank = (order, src) => {
   const i = order.indexOf(src);
   return i < 0 ? order.length : i;
@@ -107,6 +110,53 @@ export function mergeRecords(records) {
   }
   // Keep the "has a directory record" mark on whatever root each group ended up with.
   for (const i of order) if (records[i].source !== 'catalyst') hasDirectory.add(uf.find(i));
+
+  // Second pass: a funding-only group, or a directory listing of one feature, whose name is a live
+  // project's name plus more words ("GeroWallet - Bank API", "TapTools Token Volume") belongs to it.
+  // A funding group with exactly that name joins too, even if it gave a different website.
+  const live = new Map();
+  records.forEach((r, i) => {
+    const nk = nameKey(r.name);
+    if (r.source !== 'catalyst' && r.onMainnet && nk && nk.length >= 6 && !GENERIC.has(nk)) live.set(nk, uf.find(i));
+  });
+  const idsOf = (r) => (r.catalystProposals || []).map((p) => p.proposerId).filter((id) => id != null);
+  const proposers = new Map();
+  records.forEach((r, i) => {
+    const ids = idsOf(r);
+    if (!ids.length) return;
+    const root = uf.find(i);
+    if (!proposers.has(root)) proposers.set(root, new Set());
+    for (const id of ids) proposers.get(root).add(id);
+  });
+  const lead = (name) => String(name || '').normalize('NFKD').toLowerCase().split(/\s*[-–—:|｜(\[,]\s*|\s+(?:by|x|for|on)\s+/)[0];
+  records.forEach((r, i) => {
+    const root = uf.find(i);
+    const nk = nameKey(r.name);
+    if (!nk) return;
+    let target = live.get(nk) ?? null;
+    if (target == null) {
+      const words = lead(r.name).split(/\s+/);
+      for (let n = words.length - 1; n >= 1 && target == null; n--) {
+        const k = nameKey(words.slice(0, n).join(' '));
+        if (k && live.has(k)) target = live.get(k);
+      }
+      if (target == null) {
+        const k = nameKey(lead(r.name));
+        if (k && k !== nk && live.has(k)) target = live.get(k);
+      }
+    }
+    if (target == null || uf.find(target) === root) return;
+    // A longer title must not contradict the project's website, and names that start with
+    // "Cardano" are too general to claim other titles.
+    if (live.get(nk) == null) {
+      const base = [...live].find(([, t]) => uf.find(t) === uf.find(target))?.[0] || '';
+      if (base.startsWith('cardano') || !uf.compatible(target, i)) return;
+      // When the project already has its own funding entries, a new title must come from the same proposer.
+      const team = proposers.get(uf.find(target));
+      if (team && team.size && idsOf(r).length && !idsOf(r).some((id) => team.has(id))) return;
+    }
+    uf.union(uf.find(target), i);
+  });
 
   const groups = new Map();
   records.forEach((r, i) => {

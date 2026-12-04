@@ -165,3 +165,15 @@ test('word-like hosts and exchanges are filtered out', async () => {
   const recs = defillama.toRecords([{ name: 'Binance CEX', category: 'CEX', chains: ['Cardano'], tvl: 1 }]);
   assert.equal(recs.length, 0);
 });
+
+test('sub-titled funding entries fold into the live project, unless their website disagrees', async () => {
+  const { mergeRecords } = await import('../src/merge.js');
+  const recs = [
+    { source: 'cardano-org', name: 'Orcfax', website: 'https://orcfax.io', onMainnet: true },
+    { source: 'catalyst', name: 'Orcfax Explorer', website: null, catalystProposals: [{ id: 'a' }] },
+    { source: 'catalyst', name: 'Orcfax Fashion Line', website: 'https://fashionline.com', catalystProposals: [{ id: 'b' }] },
+  ];
+  const out = mergeRecords(recs);
+  const projects = out.projects || out;
+  assert.equal(projects.length, 2);
+});

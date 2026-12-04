@@ -35,6 +35,9 @@ jobs:
           DAPPRADAR_API_KEY: ${{ secrets.DAPPRADAR_API_KEY }}
           TAPTOOLS_API_KEY: ${{ secrets.TAPTOOLS_API_KEY }}
         run: node src/run.js ${{ github.event.inputs.args }}
+      - name: Calculate the Top 5 Index
+        working-directory: indexer
+        run: node src/index/run-index.js
       - name: Commit data
         run: |
           git config user.name "adasket-indexer"

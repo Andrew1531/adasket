@@ -9,7 +9,8 @@
   },
   "scripts": {
     "start": "node src/run.js",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "index": "node src/index/run-index.js"
   },
   "license": "MIT"
 }

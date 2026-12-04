@@ -1,0 +1,801 @@
+{
+ "generatedAt": "2026-12-04T19:54:13.831Z",
+ "disclaimer": "Draft data screen following whitepaper section 5.3. Not a recommendation.",
+ "params": {
+  "minAgeMonths": 12,
+  "minTx30d": 1000,
+  "minTvlUsd": 1000000,
+  "minDailyVolumeAda": 50000,
+  "maxImpactPct": 2,
+  "maxUnlock90dPct": 5,
+  "members": 5,
+  "replaceBuffer": 0.2,
+  "adaWeight": 0.4,
+  "memberMax": 0.3,
+  "memberMin": 0.1,
+  "overhangFloatToFdv": 0.5,
+  "overhangCap": 0.1,
+  "realYieldUp": 1.2,
+  "realYieldDown": 0.8,
+  "holderShareBoost": 1.1,
+  "maxTradeOfLiquidity": 0.02
+ },
+ "members": [],
+ "weights": null,
+ "note": "Only 0 of 5 platforms pass every rule so far; weights are calculated once five do.",
+ "platforms": [
+  {
+   "id": "minswap",
+   "name": "Minswap",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 159139,
+   "tvlUsd": 11141927,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "liqwid",
+   "name": "Liqwid",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 3584,
+   "tvlUsd": 5937864,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "sundaeswap",
+   "name": "SundaeSwap",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 30655,
+   "tvlUsd": 3154382,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "indigo",
+   "name": "Indigo",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 2253,
+   "tvlUsd": 2208576,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "wingriders",
+   "name": "WingRiders",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 20317,
+   "tvlUsd": 680754,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "splash",
+   "name": "Splash",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 12623,
+   "tvlUsd": 1365933,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "dano-finance",
+   "name": "Dano Finance",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 36552,
+   "tvlUsd": 4411487,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "surf-lending",
+   "name": "Surf Lending",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": null,
+   "tvlUsd": 2427663,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "fluidtokens",
+   "name": "FluidTokens",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 1453,
+   "tvlUsd": 1987337,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "strike-finance",
+   "name": "Strike Finance",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 8,
+   "tvlUsd": 1523940,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "vyfinance",
+   "name": "VyFinance",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 4644,
+   "tvlUsd": 379816,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "cswap",
+   "name": "CSWAP",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": null,
+    "3": true,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": null,
+   "tvlUsd": null,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "dexhunter",
+   "name": "DexHunter",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 1190,
+   "tvlUsd": null,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "snek-fun",
+   "name": "Snek.fun",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": false,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "fails",
+   "failed": [
+    2
+   ],
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 849,
+   "tvlUsd": null,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  },
+  {
+   "id": "wayup",
+   "name": "Wayup",
+   "freeFloatUsd": null,
+   "fdvUsd": null,
+   "floatToFdv": null,
+   "rules": {
+    "1": null,
+    "2": true,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+   },
+   "status": "pending",
+   "failed": [],
+   "missing": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "health": {
+    "realYieldUsd": null,
+    "multiplier": 1,
+    "parts": {
+     "realYield": 1,
+     "holderShare": 1
+    },
+    "cap": 0.3,
+    "floatToFdv": null,
+    "missing": [
+     "realYield",
+     "holderShare",
+     "floatToFdv"
+    ]
+   },
+   "symbol": null,
+   "priceUsd": null,
+   "tx30d": 7034,
+   "tvlUsd": null,
+   "holdersRevenue90dUsd": null,
+   "newTokens90d": null,
+   "sources": {}
+  }
+ ]
+}

@@ -37,7 +37,8 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "geckoId": "minswap"
   },
   {
    "id": "liqwid",
@@ -79,7 +80,8 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "geckoId": "sundaeswap"
   },
   {
    "id": "indigo",
@@ -128,7 +130,7 @@
    "name": "Splash",
    "project": "Splash",
    "llama": [
-    "Splash"
+    "Splash Protocol"
    ],
    "nativeToken": true,
    "stablecoin": false,
@@ -247,7 +249,8 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "geckoId": "vyfinance"
   },
   {
    "id": "cswap",

@@ -78,7 +78,8 @@ async function fetchTokenData(platforms, log) {
       Object.assign(o, {
         symbol: m.symbol?.toUpperCase(),
         priceUsd: m.current_price,
-        circulatingSupply: m.circulating_supply,
+        // CoinGecko reports 0 when it doesn't know the circulating supply: treat that as unknown.
+        circulatingSupply: m.circulating_supply > 0 ? m.circulating_supply : null,
         totalSupply: m.total_supply,
         maxSupply: m.max_supply,
         marketCapUsd: m.market_cap,

@@ -9,8 +9,8 @@ const SHARED_HOSTS = [
 
 // Links that point at a social profile or a directory, never at the project's own site.
 const NOT_A_WEBSITE = [
-  // Big tech and AI vendors that proposals link to, not the project's own site.
-  'anthropic.com', 'openai.com', 'google.com', 'microsoft.com', 'apple.com', 'amazon.com', 'aws.amazon.com',
+  // Big tech vendors that proposals link to, not the project's own site.
+  'openai.com', 'google.com', 'microsoft.com', 'apple.com', 'amazon.com', 'aws.amazon.com',
   'twitter.com', 'x.com', 'discord.gg', 'discord.com', 't.me', 'telegram.me', 'youtube.com',
   'youtu.be', 'medium.com', 'github.com', 'gitlab.com', 'linkedin.com', 'facebook.com',
   'instagram.com', 'reddit.com', 'tiktok.com', 'linktr.ee', 'ideascale.com', 'cardano.ideascale.com',

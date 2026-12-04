@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T15:32:46.387Z",
+ "generatedAt": "2026-12-04T06:52:10.280Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Testnet",
- "count": 1945,
+ "count": 1944,
  "weights": {
   "build": 35,
   "traction": 25,
@@ -1940,7 +1940,7 @@
    "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
    "stageReviewed": false,
    "links": {
-    "website": "https://cardanoindia.comwebsite/",
+    "website": "https://www.meetup.com/cardano-blockchain-developers-meetup",
     "github": null,
     "twitter": null
    },
@@ -1965,10 +1965,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 1,
+     "applied": 6,
      "funded": 1,
      "completed": 1,
-     "requestedAda": 54000,
+     "requestedAda": 506410,
      "receivedAda": 70000,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -1984,6 +1984,24 @@
       "received": 70000,
       "currency": "ADA",
       "link": "https://www.catalystexplorer.com/en/proposals/cardano-india-developers-community-hub-f14"
+     },
+     {
+      "title": "SW Florida Community Outreach",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 27860,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/sw-florida-community-outreach-f14"
+     },
+     {
+      "title": "Connect The Dots: Monthly Cardano London Meetups",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 31283,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/connect-the-dots-monthly-cardano-london-meetups-f14"
      }
     ]
    },
@@ -5503,7 +5521,7 @@
    "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
    "stageReviewed": false,
    "links": {
-    "website": "https://level.quality/",
+    "website": null,
     "github": null,
     "twitter": null
    },
@@ -5528,10 +5546,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 1,
+     "applied": 2,
      "funded": 1,
      "completed": 1,
-     "requestedAda": 100000,
+     "requestedAda": 200000,
      "receivedAda": 100000,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -5547,6 +5565,15 @@
       "received": 100000,
       "currency": "ADA",
       "link": "https://www.catalystexplorer.com/en/proposals/production-grade-code-education-aiken-plutarch-plutustx-f13"
+     },
+     {
+      "title": "Production grade code education: Aiken, Plutarch & PlutusTx",
+      "fund": "Fund 12",
+      "status": "complete",
+      "requested": 100000,
+      "received": 100000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/production-grade-code-education-aiken-plutarch-plutustx-f12"
      }
     ]
    },
@@ -61483,10 +61510,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 7,
+     "applied": 8,
      "funded": 3,
      "completed": 2,
-     "requestedAda": 415000,
+     "requestedAda": 535000,
      "receivedAda": 0,
      "requestedUsd": 138080,
      "receivedUsd": 129080,
@@ -65916,7 +65943,7 @@
   },
   {
    "rankInStage": 1048,
-   "id": "cardano-for-the-m-sses",
+   "id": "cardano-for-the-m-sses-2",
    "name": "Cardano For the M₳sses",
    "description": null,
    "category": "Other",
@@ -65977,7 +66004,7 @@
   },
   {
    "rankInStage": 1049,
-   "id": "cardano-for-the-m-sses-2",
+   "id": "cardano-for-the-m-sses-3",
    "name": "Cardano For the M₳sses",
    "description": null,
    "category": "Other",
@@ -70504,10 +70531,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 7,
+     "applied": 8,
      "funded": 2,
      "completed": 2,
-     "requestedAda": 2287142,
+     "requestedAda": 2341142,
      "receivedAda": 699428,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -78527,7 +78554,7 @@
    "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
    "stageReviewed": false,
    "links": {
-    "website": "https://cargo.toml/",
+    "website": null,
     "github": null,
     "twitter": null
    },
@@ -93879,10 +93906,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 4,
+     "applied": 5,
      "funded": 1,
      "completed": 0,
-     "requestedAda": 750000,
+     "requestedAda": 1750000,
      "receivedAda": 24000,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -94556,7 +94583,7 @@
   },
   {
    "rankInStage": 1503,
-   "id": "saib-6",
+   "id": "saib-4",
    "name": "Saib",
    "description": null,
    "category": "Infrastructure",
@@ -101089,10 +101116,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 2,
+     "applied": 4,
      "funded": 1,
      "completed": 0,
-     "requestedAda": 204000,
+     "requestedAda": 634000,
      "receivedAda": 86700,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -101110,13 +101137,22 @@
       "link": "https://www.catalystexplorer.com/en/proposals/cpoker-dred-development-f13"
      },
      {
-      "title": "cPoker: Open Smart Contracts for Multi-User Value Exchange in dApps",
-      "fund": "Fund 13",
+      "title": "CARDANO web3 literacy tour",
+      "fund": "Fund 14",
       "status": "unfunded",
-      "requested": 102000,
+      "requested": 30000,
       "received": 0,
       "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/cpoker-open-smart-contracts-for-multi-user-value-exchange-in-dapps-f13"
+      "link": "https://www.catalystexplorer.com/en/proposals/cardano-web3-literacy-tour-f14"
+     },
+     {
+      "title": "LayerZero Support on Cardano Testnets",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 400000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/layerzero-support-on-cardano-testnets-f14"
      }
     ]
    },
@@ -101950,68 +101986,6 @@
   },
   {
    "rankInStage": 1619,
-   "id": "ekklesia",
-   "name": "Ekklesia",
-   "description": null,
-   "category": "Other",
-   "stage": "Testnet",
-   "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://intersect.ekklesia.vote/",
-    "github": null,
-    "twitter": null
-   },
-   "metrics": {},
-   "builderScore": {
-    "provisional": true,
-    "score": 31,
-    "coverage": 45,
-    "parts": {
-     "build": 25,
-     "traction": null,
-     "delivery": null,
-     "capital": null,
-     "transparency": 50
-    },
-    "penalties": null,
-    "notes": [
-     "Traction: no public on-chain usage data found",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 1,
-     "funded": 1,
-     "completed": 0,
-     "requestedAda": 100000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 1,
-     "milestonesTotal": 4
-    },
-    "recentProposals": [
-     {
-      "title": "Ekklesia: High-Frequency Voting on Cardano with Hydra",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 100000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/ekklesia-high-frequency-voting-on-cardano-with-hydra-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst"
-   ]
-  },
-  {
-   "rankInStage": 1620,
    "id": "embrace-mica-webinar",
    "name": "Embrace MiCA Webinar",
    "description": null,
@@ -102073,7 +102047,7 @@
    ]
   },
   {
-   "rankInStage": 1621,
+   "rankInStage": 1620,
    "id": "eudi4cardano",
    "name": "EUDI4Cardano",
    "description": null,
@@ -102108,10 +102082,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 3,
+     "applied": 4,
      "funded": 2,
      "completed": 0,
-     "requestedAda": 400000,
+     "requestedAda": 694644,
      "receivedAda": 38400,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -102153,7 +102127,7 @@
    ]
   },
   {
-   "rankInStage": 1622,
+   "rankInStage": 1621,
    "id": "expanding-cardano-s-reach",
    "name": "Expanding Cardano's Reach",
    "description": null,
@@ -102215,7 +102189,7 @@
    ]
   },
   {
-   "rankInStage": 1623,
+   "rankInStage": 1622,
    "id": "fluid-swaps",
    "name": "Fluid swaps",
    "description": null,
@@ -102277,7 +102251,7 @@
    ]
   },
   {
-   "rankInStage": 1624,
+   "rankInStage": 1623,
    "id": "food-traceabiliy-by-cardano",
    "name": "Food Traceabiliy by Cardano",
    "description": null,
@@ -102339,7 +102313,7 @@
    ]
   },
   {
-   "rankInStage": 1625,
+   "rankInStage": 1624,
    "id": "fractionalize-rwas-into-native-tokens-on-cardano",
    "name": "Fractionalize RWAs into Native Tokens on Cardano",
    "description": null,
@@ -102401,7 +102375,7 @@
    ]
   },
   {
-   "rankInStage": 1626,
+   "rankInStage": 1625,
    "id": "handshake-decentralized-dns-blockchain-integration-with-cdns",
    "name": "Handshake decentralized DNS blockchain integration with cDNS",
    "description": null,
@@ -102463,7 +102437,7 @@
    ]
   },
   {
-   "rankInStage": 1627,
+   "rankInStage": 1626,
    "id": "hardware-secured-hot-wallets-for-live-services",
    "name": "Hardware-Secured Hot Wallets for Live Services",
    "description": null,
@@ -102534,7 +102508,7 @@
    ]
   },
   {
-   "rankInStage": 1628,
+   "rankInStage": 1627,
    "id": "hashirwa",
    "name": "HashiRWA",
    "description": null,
@@ -102569,10 +102543,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 6,
+     "applied": 7,
      "funded": 1,
      "completed": 0,
-     "requestedAda": 660950,
+     "requestedAda": 760925,
      "receivedAda": 45000,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -102614,7 +102588,7 @@
    ]
   },
   {
-   "rankInStage": 1629,
+   "rankInStage": 1628,
    "id": "hotel-guest-loyalty-reward-system-open-source-api",
    "name": "Hotel Guest Loyalty Reward System Open Source API",
    "description": null,
@@ -102676,7 +102650,7 @@
    ]
   },
   {
-   "rankInStage": 1630,
+   "rankInStage": 1629,
    "id": "hydra-hexcore",
    "name": "Hydra Hexcore",
    "description": null,
@@ -102747,7 +102721,7 @@
    ]
   },
   {
-   "rankInStage": 1631,
+   "rankInStage": 1630,
    "id": "hydra-hub",
    "name": "Hydra Hub",
    "description": null,
@@ -102809,7 +102783,7 @@
    ]
   },
   {
-   "rankInStage": 1632,
+   "rankInStage": 1631,
    "id": "hydra-sdk",
    "name": "Hydra SDK",
    "description": null,
@@ -102871,7 +102845,7 @@
    ]
   },
   {
-   "rankInStage": 1633,
+   "rankInStage": 1632,
    "id": "hydra-wall-street-library",
    "name": "Hydra Wall Street Library",
    "description": null,
@@ -102933,7 +102907,7 @@
    ]
   },
   {
-   "rankInStage": 1634,
+   "rankInStage": 1633,
    "id": "hydrozoa-l2",
    "name": "Hydrozoa L2",
    "description": null,
@@ -103004,7 +102978,7 @@
    ]
   },
   {
-   "rankInStage": 1635,
+   "rankInStage": 1634,
    "id": "hydrozoa-l2-2",
    "name": "Hydrozoa L2",
    "description": null,
@@ -103075,7 +103049,7 @@
    ]
   },
   {
-   "rankInStage": 1636,
+   "rankInStage": 1635,
    "id": "id-latam",
    "name": "ID-LATAM",
    "description": null,
@@ -103137,7 +103111,7 @@
    ]
   },
   {
-   "rankInStage": 1637,
+   "rankInStage": 1636,
    "id": "implementing-the-cardano-foundation-identity-wallet-in-landa",
    "name": "Implementing the Cardano Foundation Identity Wallet in Landa",
    "description": null,
@@ -103199,7 +103173,7 @@
    ]
   },
   {
-   "rankInStage": 1638,
+   "rankInStage": 1637,
    "id": "integrating-ai-and-blockchain",
    "name": "Integrating AI and Blockchain",
    "description": null,
@@ -103261,7 +103235,7 @@
    ]
   },
   {
-   "rankInStage": 1639,
+   "rankInStage": 1638,
    "id": "integrating-hydra-scaling-into-cardano-kuber-library",
    "name": "Integrating Hydra Scaling into Cardano Kuber Library",
    "description": null,
@@ -103323,7 +103297,7 @@
    ]
   },
   {
-   "rankInStage": 1640,
+   "rankInStage": 1639,
    "id": "integration-of-dia-price-oracles-on-cardano",
    "name": "Integration of DIA Price Oracles on Cardano",
    "description": null,
@@ -103385,7 +103359,7 @@
    ]
   },
   {
-   "rankInStage": 1641,
+   "rankInStage": 1640,
    "id": "japanese-llc-dao-where-1-million-people-can-join-and-contrib",
    "name": "Japanese LLC DAO where 1 million people can join and contrib",
    "description": null,
@@ -103447,7 +103421,7 @@
    ]
   },
   {
-   "rankInStage": 1642,
+   "rankInStage": 1641,
    "id": "kamino-cardano",
    "name": "Kamino + Cardano",
    "description": null,
@@ -103524,6 +103498,87 @@
    },
    "sources": [
     "catalyst"
+   ]
+  },
+  {
+   "rankInStage": 1642,
+   "id": "levvy-fi",
+   "name": "Levvy.fi",
+   "description": null,
+   "category": "Lending",
+   "stage": "Testnet",
+   "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://levvy.fi/",
+    "github": null,
+    "twitter": null
+   },
+   "metrics": {},
+   "builderScore": {
+    "provisional": true,
+    "score": 31,
+    "coverage": 45,
+    "parts": {
+     "build": 25,
+     "traction": null,
+     "delivery": null,
+     "capital": null,
+     "transparency": 50
+    },
+    "penalties": null,
+    "notes": [
+     "Traction: no public on-chain usage data found",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 5,
+     "funded": 1,
+     "completed": 0,
+     "requestedAda": 825000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 1,
+     "milestonesTotal": 4
+    },
+    "recentProposals": [
+     {
+      "title": "SAIB: Chrysalis.Plutus.Core - Parser & CEK Engine for .NET",
+      "fund": "Fund 14",
+      "status": "in_progress",
+      "requested": 100000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/saib-chrysalisplutuscore-parser-cek-engine-for-net-f14"
+     },
+     {
+      "title": "SAIB: Chrysalis.CBOR – .NET's CBOR (De)serialization Engine",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 100000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/saib-chrysaliscbor-nets-cbor-deserialization-engine-f14"
+     },
+     {
+      "title": "SAIB: Chrysalis.Plutus.Builtins - Core Runtime Operations",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 100000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/saib-chrysalisplutusbuiltins-core-runtime-operations-f14"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "adastack"
    ]
   },
   {
@@ -104033,7 +104088,7 @@
   },
   {
    "rankInStage": 1651,
-   "id": "no-witness-3",
+   "id": "no-witness-2",
    "name": "No Witness",
    "description": null,
    "category": "Infrastructure",
@@ -104067,10 +104122,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 2,
+     "applied": 4,
      "funded": 1,
      "completed": 0,
-     "requestedAda": 168000,
+     "requestedAda": 455600,
      "receivedAda": 16000,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -104086,6 +104141,15 @@
       "received": 16000,
       "currency": "ADA",
       "link": "https://www.catalystexplorer.com/en/proposals/no-witness-hydra-manager-f14"
+     },
+     {
+      "title": "No Witness - DeFi Data Layer for Cardano",
+      "fund": "Fund 15",
+      "status": "pending",
+      "requested": 200000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/no-witness-defi-data-layer-for-cardano-f15"
      },
      {
       "title": "No Witness - Common Vulnerabilities Patterns",
@@ -104174,7 +104238,7 @@
    "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
    "stageReviewed": false,
    "links": {
-    "website": "https://ogmiosdotnet.blockchainevents/",
+    "website": "https://ogmios.dev/clients",
     "github": null,
     "twitter": null
    },
@@ -105264,7 +105328,7 @@
    "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
    "stageReviewed": false,
    "links": {
-    "website": "https://contributions.documentation/",
+    "website": null,
     "github": null,
     "twitter": null
    },
@@ -105442,77 +105506,6 @@
   },
   {
    "rankInStage": 1673,
-   "id": "saib-3",
-   "name": "SAIB",
-   "description": null,
-   "category": "Infrastructure",
-   "stage": "Testnet",
-   "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://cardano.sync/",
-    "github": null,
-    "twitter": null
-   },
-   "metrics": {},
-   "builderScore": {
-    "provisional": true,
-    "score": 31,
-    "coverage": 45,
-    "parts": {
-     "build": 25,
-     "traction": null,
-     "delivery": null,
-     "capital": null,
-     "transparency": 50
-    },
-    "penalties": null,
-    "notes": [
-     "Traction: no public on-chain usage data found",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 2,
-     "funded": 1,
-     "completed": 0,
-     "requestedAda": 200000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 1,
-     "milestonesTotal": 4
-    },
-    "recentProposals": [
-     {
-      "title": "SAIB: Chrysalis.Plutus.Core - Parser & CEK Engine for .NET",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 100000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/saib-chrysalisplutuscore-parser-cek-engine-for-net-f14"
-     },
-     {
-      "title": "SAIB: Chrysalis.Plutus.SDK - Developer Tools & Integration",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 100000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/saib-chrysalisplutussdk-developer-tools-integration-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst"
-   ]
-  },
-  {
-   "rankInStage": 1674,
    "id": "sap-cardano-odata-v4-api-with-cap-sap-cardano-sdk",
    "name": "SAP–Cardano OData V4 API with CAP & SAP-Cardano SDK",
    "description": null,
@@ -105574,7 +105567,7 @@
    ]
   },
   {
-   "rankInStage": 1675,
+   "rankInStage": 1674,
    "id": "serpentine",
    "name": "Serpentine",
    "description": null,
@@ -105636,7 +105629,7 @@
    ]
   },
   {
-   "rankInStage": 1676,
+   "rankInStage": 1675,
    "id": "spo-japan-guild",
    "name": "SPO JAPAN GUILD",
    "description": null,
@@ -105698,7 +105691,7 @@
    ]
   },
   {
-   "rankInStage": 1677,
+   "rankInStage": 1676,
    "id": "spo-online-business-academy",
    "name": "SPO Online Business Academy",
    "description": null,
@@ -105769,7 +105762,7 @@
    ]
   },
   {
-   "rankInStage": 1678,
+   "rankInStage": 1677,
    "id": "streamlining-cardano-dapp-development-with-open-source-batch",
    "name": "Streamlining Cardano DApp Development with Open-Source Batch",
    "description": null,
@@ -105831,7 +105824,7 @@
    ]
   },
   {
-   "rankInStage": 1679,
+   "rankInStage": 1678,
    "id": "sundae-labs-comprehensive-specification-development-for-gumm",
    "name": "Sundae Labs Comprehensive Specification Development for Gumm",
    "description": null,
@@ -105893,7 +105886,7 @@
    ]
   },
   {
-   "rankInStage": 1680,
+   "rankInStage": 1679,
    "id": "trivolve-tech",
    "name": "Trivolve Tech",
    "description": null,
@@ -105974,7 +105967,7 @@
    ]
   },
   {
-   "rankInStage": 1681,
+   "rankInStage": 1680,
    "id": "trustless-and-self-custodial-crypto-inheritance-dapp",
    "name": "Trustless and Self-Custodial Crypto Inheritance Dapp",
    "description": null,
@@ -106036,7 +106029,7 @@
    ]
   },
   {
-   "rankInStage": 1682,
+   "rankInStage": 1681,
    "id": "university-forum-in-argentina",
    "name": "University Forum in Argentina",
    "description": null,
@@ -106098,7 +106091,7 @@
    ]
   },
   {
-   "rankInStage": 1683,
+   "rankInStage": 1682,
    "id": "usdm-and-btc-payments-support-in-hydra-contactless-micropaym",
    "name": "USDM and BTC payments support in Hydra Contactless Micropaym",
    "description": null,
@@ -106160,7 +106153,7 @@
    ]
   },
   {
-   "rankInStage": 1684,
+   "rankInStage": 1683,
    "id": "veriscript",
    "name": "VeriScript",
    "description": null,
@@ -106222,7 +106215,7 @@
    ]
   },
   {
-   "rankInStage": 1685,
+   "rankInStage": 1684,
    "id": "vietnam-university-cardano-workshop-onboarding-series",
    "name": "Vietnam University Cardano Workshop & Onboarding Series",
    "description": null,
@@ -106284,7 +106277,7 @@
    ]
   },
   {
-   "rankInStage": 1686,
+   "rankInStage": 1685,
    "id": "waffle-capital",
    "name": "Waffle Capital",
    "description": null,
@@ -106364,7 +106357,7 @@
    ]
   },
   {
-   "rankInStage": 1687,
+   "rankInStage": 1686,
    "id": "west-africa-undergraduate-early-developer-hackathon",
    "name": "West Africa Undergraduate & Early Developer Hackathon",
    "description": null,
@@ -106426,7 +106419,7 @@
    ]
   },
   {
-   "rankInStage": 1688,
+   "rankInStage": 1687,
    "id": "yaad-labs-adalink-frenchies-club-cardano-curation",
    "name": "Yaad Labs + AdaLink/Frenchies Club + Cardano Curation",
    "description": null,
@@ -106488,7 +106481,7 @@
    ]
   },
   {
-   "rankInStage": 1689,
+   "rankInStage": 1688,
    "id": "zk-login-in-cardano",
    "name": "ZK Login in Cardano",
    "description": null,
@@ -106568,7 +106561,7 @@
    ]
   },
   {
-   "rankInStage": 1690,
+   "rankInStage": 1689,
    "id": "zk-stables",
    "name": "ZK-Stables",
    "description": null,
@@ -106639,7 +106632,7 @@
    ]
   },
   {
-   "rankInStage": 1691,
+   "rankInStage": 1690,
    "id": "spectrum",
    "name": "Spectrum",
    "description": null,
@@ -106721,7 +106714,7 @@
    ]
   },
   {
-   "rankInStage": 1692,
+   "rankInStage": 1691,
    "id": "dead-man-switch-permission-based-wallet",
    "name": "(Dead-man-switch) Permission based Wallet",
    "description": null,
@@ -106783,7 +106776,7 @@
    ]
   },
   {
-   "rankInStage": 1693,
+   "rankInStage": 1692,
    "id": "tempo-multi-party-alliance",
    "name": "[Tempo] Multi-party alliance",
    "description": null,
@@ -106845,7 +106838,7 @@
    ]
   },
   {
-   "rankInStage": 1694,
+   "rankInStage": 1693,
    "id": "10-marlowe-contract-templates",
    "name": "10 Marlowe contract templates",
    "description": null,
@@ -106907,7 +106900,7 @@
    ]
   },
   {
-   "rankInStage": 1695,
+   "rankInStage": 1694,
    "id": "adapulse-3",
    "name": "AdaPulse",
    "description": null,
@@ -106969,7 +106962,7 @@
    ]
   },
   {
-   "rankInStage": 1696,
+   "rankInStage": 1695,
    "id": "adastat-cardano-explorer",
    "name": "AdaStat Cardano Explorer",
    "description": null,
@@ -107031,7 +107024,7 @@
    ]
   },
   {
-   "rankInStage": 1697,
+   "rankInStage": 1696,
    "id": "add-more-and-easier-levels-to-cardano-capture-the-flag",
    "name": "Add more and easier levels to Cardano Capture the Flag",
    "description": null,
@@ -107093,7 +107086,7 @@
    ]
   },
   {
-   "rankInStage": 1698,
+   "rankInStage": 1697,
    "id": "afrocharts",
    "name": "Afrocharts",
    "description": null,
@@ -107155,7 +107148,7 @@
    ]
   },
   {
-   "rankInStage": 1699,
+   "rankInStage": 1698,
    "id": "agora-suite-expansion",
    "name": "Agora Suite Expansion",
    "description": null,
@@ -107217,7 +107210,7 @@
    ]
   },
   {
-   "rankInStage": 1700,
+   "rankInStage": 1699,
    "id": "aiken-zkp-standards-library-for-cardano",
    "name": "AIKEN ZKP standards library for Cardano",
    "description": null,
@@ -107279,7 +107272,7 @@
    ]
   },
   {
-   "rankInStage": 1701,
+   "rankInStage": 1700,
    "id": "argentina-2",
    "name": "Argentina",
    "description": null,
@@ -107341,7 +107334,7 @@
    ]
   },
   {
-   "rankInStage": 1702,
+   "rankInStage": 1701,
    "id": "bafin-audited-cardano-smart-contract-for-compliant-real-worl",
    "name": "BaFin Audited Cardano Smart Contract for compliant Real Worl",
    "description": null,
@@ -107403,7 +107396,7 @@
    ]
   },
   {
-   "rankInStage": 1703,
+   "rankInStage": 1702,
    "id": "blaze-2",
    "name": "Blaze",
    "description": null,
@@ -107465,7 +107458,7 @@
    ]
   },
   {
-   "rankInStage": 1704,
+   "rankInStage": 1703,
    "id": "bright-future-ethio-japan-high-school",
    "name": "Bright Future @ Ethio Japan High School",
    "description": null,
@@ -107527,7 +107520,7 @@
    ]
   },
   {
-   "rankInStage": 1705,
+   "rankInStage": 1704,
    "id": "btc-eth-smart-accounts-on-cardano",
    "name": "BTC/ETH smart accounts on Cardano",
    "description": null,
@@ -107589,7 +107582,7 @@
    ]
   },
   {
-   "rankInStage": 1706,
+   "rankInStage": 1705,
    "id": "cardano-dex-protocol-with-dids-layer",
    "name": "Cardano DEX Protocol with DIDs Layer",
    "description": null,
@@ -107651,7 +107644,7 @@
    ]
   },
   {
-   "rankInStage": 1707,
+   "rankInStage": 1706,
    "id": "cardano-gpt-plutustutor",
    "name": "Cardano GPT + PlutusTutor",
    "description": null,
@@ -107713,7 +107706,7 @@
    ]
   },
   {
-   "rankInStage": 1708,
+   "rankInStage": 1707,
    "id": "cardano-layer-2",
    "name": "Cardano Layer 2",
    "description": null,
@@ -107775,7 +107768,7 @@
    ]
   },
   {
-   "rankInStage": 1709,
+   "rankInStage": 1708,
    "id": "cardano-real-world-asset-launch-pad",
    "name": "Cardano Real World Asset Launch Pad",
    "description": null,
@@ -107837,7 +107830,7 @@
    ]
   },
   {
-   "rankInStage": 1710,
+   "rankInStage": 1709,
    "id": "cardano-smart",
    "name": "Cardano Smart",
    "description": null,
@@ -107899,7 +107892,7 @@
    ]
   },
   {
-   "rankInStage": 1711,
+   "rankInStage": 1710,
    "id": "cardano-standardized-supply-chains-library",
    "name": "Cardano Standardized Supply Chains Library",
    "description": null,
@@ -107961,7 +107954,7 @@
    ]
   },
   {
-   "rankInStage": 1712,
+   "rankInStage": 1711,
    "id": "cardano-treasury-explorer-open-data-source",
    "name": "Cardano Treasury Explorer Open Data Source",
    "description": null,
@@ -108041,7 +108034,7 @@
    ]
   },
   {
-   "rankInStage": 1713,
+   "rankInStage": 1712,
    "id": "cardano-sync",
    "name": "Cardano.Sync",
    "description": null,
@@ -108103,7 +108096,7 @@
    ]
   },
   {
-   "rankInStage": 1714,
+   "rankInStage": 1713,
    "id": "careblock",
    "name": "CareBlock",
    "description": null,
@@ -108165,7 +108158,7 @@
    ]
   },
   {
-   "rankInStage": 1715,
+   "rankInStage": 1714,
    "id": "catalystexplorer-2-0",
    "name": "CatalystExplorer 2.0",
    "description": null,
@@ -108227,7 +108220,7 @@
    ]
   },
   {
-   "rankInStage": 1716,
+   "rankInStage": 1715,
    "id": "cloud-native-blockchain-archive-node-by-blink-labs",
    "name": "Cloud Native Blockchain Archive Node by Blink Labs",
    "description": null,
@@ -108289,7 +108282,7 @@
    ]
   },
   {
-   "rankInStage": 1717,
+   "rankInStage": 1716,
    "id": "dao-governance-x-atala-prism",
    "name": "DAO Governance x Atala PRISM",
    "description": null,
@@ -108351,7 +108344,7 @@
    ]
   },
   {
-   "rankInStage": 1718,
+   "rankInStage": 1717,
    "id": "decentralized-domain-name-system-dns-marketplace-powered-b",
    "name": "Decentralized Domain Name System (DNS) Marketplace powered b",
    "description": null,
@@ -108413,7 +108406,7 @@
    ]
   },
   {
-   "rankInStage": 1719,
+   "rankInStage": 1718,
    "id": "djed-alliance-ecosystem-boost",
    "name": "Djed Alliance Ecosystem Boost",
    "description": null,
@@ -108475,7 +108468,7 @@
    ]
   },
   {
-   "rankInStage": 1720,
+   "rankInStage": 1719,
    "id": "dripdropz-open-source-voting-gated-polling",
    "name": "DripDropz Open Source Voting Gated Polling",
    "description": null,
@@ -108537,7 +108530,7 @@
    ]
   },
   {
-   "rankInStage": 1721,
+   "rankInStage": 1720,
    "id": "dripdropz-open-source-voting-petition-management",
    "name": "DripDropz Open Source Voting Petition Management",
    "description": null,
@@ -108599,7 +108592,7 @@
    ]
   },
   {
-   "rankInStage": 1722,
+   "rankInStage": 1721,
    "id": "east-africa",
    "name": "East Africa",
    "description": null,
@@ -108661,7 +108654,7 @@
    ]
   },
   {
-   "rankInStage": 1723,
+   "rankInStage": 1722,
    "id": "enable-use-cases-that-require-frequent-message-signing-by-in",
    "name": "Enable use-cases that require frequent message signing by in",
    "description": null,
@@ -108723,7 +108716,7 @@
    ]
   },
   {
-   "rankInStage": 1724,
+   "rankInStage": 1723,
    "id": "encoins-v2",
    "name": "ENCOINS v2",
    "description": null,
@@ -108803,7 +108796,7 @@
    ]
   },
   {
-   "rankInStage": 1725,
+   "rankInStage": 1724,
    "id": "enhancing-marketplaces",
    "name": "Enhancing Marketplaces",
    "description": null,
@@ -108865,7 +108858,7 @@
    ]
   },
   {
-   "rankInStage": 1726,
+   "rankInStage": 1725,
    "id": "entrepreneurship-series-for-the-cardano-community",
    "name": "Entrepreneurship Series for the Cardano Community",
    "description": null,
@@ -108927,7 +108920,7 @@
    ]
   },
   {
-   "rankInStage": 1727,
+   "rankInStage": 1726,
    "id": "ephemeral-cardano-devnets-by-txpipe",
    "name": "Ephemeral Cardano DevNets by TxPipe",
    "description": null,
@@ -108989,7 +108982,7 @@
    ]
   },
   {
-   "rankInStage": 1728,
+   "rankInStage": 1727,
    "id": "eutxo-l2-interoperability",
    "name": "EUTxO-L2 interoperability",
    "description": null,
@@ -109051,7 +109044,7 @@
    ]
   },
   {
-   "rankInStage": 1729,
+   "rankInStage": 1728,
    "id": "for-the-community-by-the-community",
    "name": "For the community, by the community",
    "description": null,
@@ -109113,7 +109106,7 @@
    ]
   },
   {
-   "rankInStage": 1730,
+   "rankInStage": 1729,
    "id": "grow-cardano-defi-with-transparent-on-chain-fund-management",
    "name": "Grow Cardano DeFi with transparent on-chain Fund Management ",
    "description": null,
@@ -109175,7 +109168,7 @@
    ]
   },
   {
-   "rankInStage": 1731,
+   "rankInStage": 1730,
    "id": "growing-atala-prism-100x-faster-with-self-issued-credentials",
    "name": "Growing Atala Prism 100X faster with self-issued credentials",
    "description": null,
@@ -109237,7 +109230,7 @@
    ]
   },
   {
-   "rankInStage": 1732,
+   "rankInStage": 1731,
    "id": "haskledger-an-edsl-for-scalable-cardano-sidechains",
    "name": "HaskLedger, An EDSL for Scalable Cardano Sidechains",
    "description": null,
@@ -109299,7 +109292,7 @@
    ]
   },
   {
-   "rankInStage": 1733,
+   "rankInStage": 1732,
    "id": "hydra-enabled-accounting-and-micropayments-system",
    "name": "Hydra-Enabled Accounting and Micropayments System",
    "description": null,
@@ -109361,7 +109354,7 @@
    ]
   },
   {
-   "rankInStage": 1734,
+   "rankInStage": 1733,
    "id": "interoperability-and-cross-chain-communication-for-cardano",
    "name": "Interoperability and Cross-chain communication for Cardano",
    "description": null,
@@ -109423,7 +109416,7 @@
    ]
   },
   {
-   "rankInStage": 1735,
+   "rankInStage": 1734,
    "id": "legendary-humanity-a-platform-for-reserving-on-physical-fash",
    "name": "Legendary Humanity：A Platform for reserving on physical fash",
    "description": null,
@@ -109485,7 +109478,7 @@
    ]
   },
   {
-   "rankInStage": 1736,
+   "rankInStage": 1735,
    "id": "lucid-evolution-2-0",
    "name": "Lucid Evolution 2.0",
    "description": null,
@@ -109565,7 +109558,7 @@
    ]
   },
   {
-   "rankInStage": 1737,
+   "rankInStage": 1736,
    "id": "margin-pool",
    "name": "Margin Pool",
    "description": null,
@@ -109627,7 +109620,7 @@
    ]
   },
   {
-   "rankInStage": 1738,
+   "rankInStage": 1737,
    "id": "mastering-open-enterprise-agent",
    "name": "Mastering Open Enterprise Agent",
    "description": null,
@@ -109689,7 +109682,7 @@
    ]
   },
   {
-   "rankInStage": 1739,
+   "rankInStage": 1738,
    "id": "maya-protocol",
    "name": "Maya Protocol",
    "description": null,
@@ -109751,7 +109744,7 @@
    ]
   },
   {
-   "rankInStage": 1740,
+   "rankInStage": 1739,
    "id": "minswap-ios-app",
    "name": "Minswap iOS app",
    "description": null,
@@ -109813,7 +109806,7 @@
    ]
   },
   {
-   "rankInStage": 1741,
+   "rankInStage": 1740,
    "id": "onboarding-316-million-gamers-to-cardano",
    "name": "Onboarding 316 Million Gamers to Cardano",
    "description": null,
@@ -109875,7 +109868,7 @@
    ]
   },
   {
-   "rankInStage": 1742,
+   "rankInStage": 1741,
    "id": "open-source-for-hydra-wallet-integrated-into-telegram",
    "name": "Open-source for Hydra Wallet integrated into Telegram",
    "description": null,
@@ -109937,7 +109930,7 @@
    ]
   },
   {
-   "rankInStage": 1743,
+   "rankInStage": 1742,
    "id": "open-source-plutus-v3-dao-smart-contract",
    "name": "Open-source Plutus v3 DAO Smart-contract",
    "description": null,
@@ -109999,7 +109992,7 @@
    ]
   },
   {
-   "rankInStage": 1744,
+   "rankInStage": 1743,
    "id": "open-source-smart-contract-library-for-midnight",
    "name": "Open-Source Smart Contract Library for Midnight",
    "description": null,
@@ -110061,7 +110054,7 @@
    ]
   },
   {
-   "rankInStage": 1745,
+   "rankInStage": 1744,
    "id": "optim-dao-stack-next-gen-dao-software-open-source-mod",
    "name": "Optim DAO Stack -- Next-Gen DAO Software -- Open Source, Mod",
    "description": null,
@@ -110123,7 +110116,7 @@
    ]
   },
   {
-   "rankInStage": 1746,
+   "rankInStage": 1745,
    "id": "optim-oada-open",
    "name": "Optim OADA OPEN",
    "description": null,
@@ -110185,7 +110178,7 @@
    ]
   },
   {
-   "rankInStage": 1747,
+   "rankInStage": 1746,
    "id": "optim-account-2",
    "name": "Optim-Account",
    "description": null,
@@ -110247,7 +110240,7 @@
    ]
   },
   {
-   "rankInStage": 1748,
+   "rankInStage": 1747,
    "id": "otoken-system",
    "name": "OTOKEN System",
    "description": null,
@@ -110309,7 +110302,7 @@
    ]
   },
   {
-   "rankInStage": 1749,
+   "rankInStage": 1748,
    "id": "poap-in-cardano",
    "name": "POAP in Cardano",
    "description": null,
@@ -110371,7 +110364,7 @@
    ]
   },
   {
-   "rankInStage": 1750,
+   "rankInStage": 1749,
    "id": "preparing-for-the-bull-run",
    "name": "Preparing for the bull run",
    "description": null,
@@ -110433,7 +110426,7 @@
    ]
   },
   {
-   "rankInStage": 1751,
+   "rankInStage": 1750,
    "id": "researching-zero-knowledge-proofs-in-blockchain-ecosystems-f",
    "name": "Researching Zero-Knowledge Proofs in Blockchain Ecosystems f",
    "description": null,
@@ -110495,7 +110488,7 @@
    ]
   },
   {
-   "rankInStage": 1752,
+   "rankInStage": 1751,
    "id": "sea-hackathon",
    "name": "SEA Hackathon",
    "description": null,
@@ -110557,7 +110550,7 @@
    ]
   },
   {
-   "rankInStage": 1753,
+   "rankInStage": 1752,
    "id": "shrine-stamp-nft-with-sustainable-system-in-tokushima-japan",
    "name": "Shrine Stamp NFT with sustainable system in Tokushima Japan",
    "description": null,
@@ -110619,7 +110612,7 @@
    ]
   },
   {
-   "rankInStage": 1754,
+   "rankInStage": 1753,
    "id": "stablepay",
    "name": "StablePay",
    "description": null,
@@ -110681,7 +110674,7 @@
    ]
   },
   {
-   "rankInStage": 1755,
+   "rankInStage": 1754,
    "id": "the-social-platform-that-realizes-blockchain-authentication",
    "name": "The social platform that realizes blockchain authentication ",
    "description": null,
@@ -110743,7 +110736,7 @@
    ]
   },
   {
-   "rankInStage": 1756,
+   "rankInStage": 1755,
    "id": "trace-it",
    "name": "Trace It",
    "description": null,
@@ -110814,7 +110807,7 @@
    ]
   },
   {
-   "rankInStage": 1757,
+   "rankInStage": 1756,
    "id": "triphut",
    "name": "TripHut",
    "description": null,
@@ -110876,7 +110869,7 @@
    ]
   },
   {
-   "rankInStage": 1758,
+   "rankInStage": 1757,
    "id": "universal-liquidity-composition-and-mev-resistance-framework",
    "name": "Universal Liquidity Composition and MEV resistance framework",
    "description": null,
@@ -110938,7 +110931,7 @@
    ]
   },
   {
-   "rankInStage": 1759,
+   "rankInStage": 1758,
    "id": "unlock-apollo-s-potential",
    "name": "Unlock Apollo’s Potential",
    "description": null,
@@ -111000,7 +110993,7 @@
    ]
   },
   {
-   "rankInStage": 1760,
+   "rankInStage": 1759,
    "id": "verifiable-data-registry-for-identus-in-cardano",
    "name": "Verifiable Data Registry for Identus in Cardano",
    "description": null,
@@ -111062,7 +111055,7 @@
    ]
   },
   {
-   "rankInStage": 1761,
+   "rankInStage": 1760,
    "id": "vietnam-unitour",
    "name": "Vietnam Unitour",
    "description": null,
@@ -111124,7 +111117,7 @@
    ]
   },
   {
-   "rankInStage": 1762,
+   "rankInStage": 1761,
    "id": "wine-supply-chain-tracking-and-reporting-system",
    "name": "Wine Supply Chain Tracking and Reporting System",
    "description": null,
@@ -111186,7 +111179,7 @@
    ]
   },
   {
-   "rankInStage": 1763,
+   "rankInStage": 1762,
    "id": "winter-protocol",
    "name": "Winter Protocol",
    "description": null,
@@ -111248,7 +111241,7 @@
    ]
   },
   {
-   "rankInStage": 1764,
+   "rankInStage": 1763,
    "id": "xsy",
    "name": "XSY",
    "description": null,
@@ -111328,7 +111321,7 @@
    ]
   },
   {
-   "rankInStage": 1765,
+   "rankInStage": 1764,
    "id": "zero-knowledge-zksnark-voting-protocol-on-cardano-for-dao",
    "name": "Zero-Knowledge (zkSNARK) Voting Protocol on Cardano for DAO ",
    "description": null,
@@ -111390,7 +111383,7 @@
    ]
   },
   {
-   "rankInStage": 1766,
+   "rankInStage": 1765,
    "id": "zero-knowledge-privacy-protocol-for-defi-lending-and-borrowi",
    "name": "Zero-Knowledge Privacy Protocol for DeFi Lending and Borrowi",
    "description": null,
@@ -111452,7 +111445,7 @@
    ]
   },
   {
-   "rankInStage": 1767,
+   "rankInStage": 1766,
    "id": "zkfetch",
    "name": "zkFetch",
    "description": null,
@@ -111514,7 +111507,7 @@
    ]
   },
   {
-   "rankInStage": 1768,
+   "rankInStage": 1767,
    "id": "zkfold-x-defy",
    "name": "zkFold x Defy",
    "description": null,
@@ -111576,7 +111569,7 @@
    ]
   },
   {
-   "rankInStage": 1769,
+   "rankInStage": 1768,
    "id": "graph",
    "name": "µgraph",
    "description": null,
@@ -111638,7 +111631,7 @@
    ]
   },
   {
-   "rankInStage": 1770,
+   "rankInStage": 1769,
    "id": "aira",
    "name": "AIRA",
    "description": null,
@@ -111700,7 +111693,7 @@
    ]
   },
   {
-   "rankInStage": 1771,
+   "rankInStage": 1770,
    "id": "cardano-japan-hub-restart",
    "name": "Cardano Japan Hub Restart カルダノ・ジャパン・ハブ再起動",
    "description": null,
@@ -111771,7 +111764,7 @@
    ]
   },
   {
-   "rankInStage": 1772,
+   "rankInStage": 1771,
    "id": "casia-x-cardano4good",
    "name": "CASIA x Cardano4Good",
    "description": null,
@@ -111833,7 +111826,7 @@
    ]
   },
   {
-   "rankInStage": 1773,
+   "rankInStage": 1772,
    "id": "cutting-edge-web3-threat-detection-for-the-cardano-network-b",
    "name": "Cutting-edge web3 threat detection for the Cardano Network b",
    "description": null,
@@ -111895,7 +111888,7 @@
    ]
   },
   {
-   "rankInStage": 1774,
+   "rankInStage": 1773,
    "id": "defi-tradfi",
    "name": "DeFi & TradFi",
    "description": null,
@@ -111957,7 +111950,7 @@
    ]
   },
   {
-   "rankInStage": 1775,
+   "rankInStage": 1774,
    "id": "easy-speak",
    "name": "Easy Speak",
    "description": null,
@@ -112019,7 +112012,7 @@
    ]
   },
   {
-   "rankInStage": 1776,
+   "rankInStage": 1775,
    "id": "indigo-v3",
    "name": "Indigo V3",
    "description": null,
@@ -112081,7 +112074,7 @@
    ]
   },
   {
-   "rankInStage": 1777,
+   "rankInStage": 1776,
    "id": "paper-wallet-change-receipts",
    "name": "Paper Wallet Change Receipts",
    "description": null,
@@ -112143,7 +112136,7 @@
    ]
   },
   {
-   "rankInStage": 1778,
+   "rankInStage": 1777,
    "id": "pool-monitoring-statistics-portal",
    "name": "Pool Monitoring Statistics Portal",
    "description": null,
@@ -112205,7 +112198,7 @@
    ]
   },
   {
-   "rankInStage": 1779,
+   "rankInStage": 1778,
    "id": "protecting-indonesia-s-ecosystems",
    "name": "Protecting Indonesia’s ecosystems",
    "description": null,
@@ -112267,7 +112260,7 @@
    ]
   },
   {
-   "rankInStage": 1780,
+   "rankInStage": 1779,
    "id": "real-world-adoption",
    "name": "Real World Adoption",
    "description": null,
@@ -112329,7 +112322,7 @@
    ]
   },
   {
-   "rankInStage": 1781,
+   "rankInStage": 1780,
    "id": "stablegain",
    "name": "StableGain",
    "description": null,
@@ -112391,7 +112384,7 @@
    ]
   },
   {
-   "rankInStage": 1782,
+   "rankInStage": 1781,
    "id": "tokenized-gold-on-cardano-with-the-apex-group",
    "name": "Tokenized Gold on Cardano with the APEX Group",
    "description": null,
@@ -112453,7 +112446,7 @@
    ]
   },
   {
-   "rankInStage": 1783,
+   "rankInStage": 1782,
    "id": "45b",
    "name": "45B",
    "description": null,
@@ -112533,7 +112526,7 @@
    ]
   },
   {
-   "rankInStage": 1784,
+   "rankInStage": 1783,
    "id": "beginner-to-advance-plutus-mastery-in-collab-with-gadjah-mad",
    "name": "Beginner to Advance Plutus Mastery in collab with Gadjah Mad",
    "description": null,
@@ -112595,7 +112588,7 @@
    ]
   },
   {
-   "rankInStage": 1785,
+   "rankInStage": 1784,
    "id": "bitcoin-runes-on-cardano-via-rosen-bridge",
    "name": "Bitcoin Runes on Cardano via Rosen Bridge",
    "description": null,
@@ -112657,7 +112650,7 @@
    ]
   },
   {
-   "rankInStage": 1786,
+   "rankInStage": 1785,
    "id": "cardano-multisig-platform-by-mesh-clarity-dao-fluid-token",
    "name": "Cardano Multisig Platform by Mesh, Clarity DAO & Fluid Token",
    "description": null,
@@ -112719,7 +112712,7 @@
    ]
   },
   {
-   "rankInStage": 1787,
+   "rankInStage": 1786,
    "id": "cardano-partnerchain-reference-implementation-by-txpipe",
    "name": "Cardano Partnerchain Reference Implementation by TxPipe",
    "description": null,
@@ -112781,7 +112774,7 @@
    ]
   },
   {
-   "rankInStage": 1788,
+   "rankInStage": 1787,
    "id": "cardano-partnerchain-supernode-by-txpipe",
    "name": "Cardano Partnerchain SuperNode by TxPipe",
    "description": null,
@@ -112843,7 +112836,7 @@
    ]
   },
   {
-   "rankInStage": 1789,
+   "rankInStage": 1788,
    "id": "cardano-seedsigner",
    "name": "Cardano SeedSigner",
    "description": null,
@@ -112905,7 +112898,7 @@
    ]
   },
   {
-   "rankInStage": 1790,
+   "rankInStage": 1789,
    "id": "charli3-open-source-oracle-marketplace-and-launchpad",
    "name": "CHARLI3 Open Source Oracle Marketplace and Launchpad",
    "description": null,
@@ -112985,7 +112978,7 @@
    ]
   },
   {
-   "rankInStage": 1791,
+   "rankInStage": 1790,
    "id": "cshell-by-txpipe",
    "name": "CShell by TxPipe",
    "description": null,
@@ -113047,7 +113040,7 @@
    ]
   },
   {
-   "rankInStage": 1792,
+   "rankInStage": 1791,
    "id": "emurgo-lm-x-undp-accelerator",
    "name": "EMURGO LM x UNDP Accelerator",
    "description": null,
@@ -113109,7 +113102,7 @@
    ]
   },
   {
-   "rankInStage": 1793,
+   "rankInStage": 1792,
    "id": "extend-nft-sale-drop-tools-to-support-dropping-more-comple",
    "name": "Extend NFT sale & drop tools to support dropping more comple",
    "description": null,
@@ -113171,7 +113164,7 @@
    ]
   },
   {
-   "rankInStage": 1794,
+   "rankInStage": 1793,
    "id": "framework-for-authenticity-verification-of-tokenized-real-wo",
    "name": "Framework for Authenticity Verification of Tokenized Real-Wo",
    "description": null,
@@ -113233,7 +113226,7 @@
    ]
   },
   {
-   "rankInStage": 1795,
+   "rankInStage": 1794,
    "id": "handlechat-by-ada-handle",
    "name": "HandleChat by ADA Handle",
    "description": null,
@@ -113295,7 +113288,7 @@
    ]
   },
   {
-   "rankInStage": 1796,
+   "rankInStage": 1795,
    "id": "indigo-x-minswap",
    "name": "Indigo x Minswap",
    "description": null,
@@ -113357,7 +113350,7 @@
    ]
   },
   {
-   "rankInStage": 1797,
+   "rankInStage": 1796,
    "id": "institutional-grade-layer-2-for-bitcoin-defi-on-cardano-in",
    "name": "Institutional-Grade Layer-2 for Bitcoin DeFi on Cardano, in ",
    "description": null,
@@ -113419,7 +113412,7 @@
    ]
   },
   {
-   "rankInStage": 1798,
+   "rankInStage": 1797,
    "id": "marlowe-pbl-2025",
    "name": "Marlowe PBL 2025",
    "description": null,
@@ -113481,7 +113474,7 @@
    ]
   },
   {
-   "rankInStage": 1799,
+   "rankInStage": 1798,
    "id": "masumi-ai-agent-network-2-0-by-serviceplan-group",
    "name": "Masumi AI Agent Network 2.0 by Serviceplan Group",
    "description": null,
@@ -113543,7 +113536,7 @@
    ]
   },
   {
-   "rankInStage": 1800,
+   "rankInStage": 1799,
    "id": "maya-protocol-cardano",
    "name": "Maya Protocol Cardano",
    "description": null,
@@ -113605,7 +113598,7 @@
    ]
   },
   {
-   "rankInStage": 1801,
+   "rankInStage": 1800,
    "id": "minswap-fluid-tokens",
    "name": "Minswap + Fluid Tokens",
    "description": null,
@@ -113667,7 +113660,7 @@
    ]
   },
   {
-   "rankInStage": 1802,
+   "rankInStage": 1801,
    "id": "mlabs-clear-contracts-agora-drep-effect-validator",
    "name": "MLabs + Clear Contracts -Agora dRep Effect Validator",
    "description": null,
@@ -113729,7 +113722,7 @@
    ]
   },
   {
-   "rankInStage": 1803,
+   "rankInStage": 1802,
    "id": "open-standard-for-cross-game-achievement-system-to-gamify-on",
    "name": "Open standard for cross-game achievement system to gamify on",
    "description": null,
@@ -113791,7 +113784,7 @@
    ]
   },
   {
-   "rankInStage": 1804,
+   "rankInStage": 1803,
    "id": "optim-account",
    "name": "Optim-Account",
    "description": null,
@@ -113853,7 +113846,7 @@
    ]
   },
   {
-   "rankInStage": 1805,
+   "rankInStage": 1804,
    "id": "orcfax-architecture-audit",
    "name": "Orcfax architecture audit",
    "description": null,
@@ -113915,7 +113908,7 @@
    ]
   },
   {
-   "rankInStage": 1806,
+   "rankInStage": 1805,
    "id": "plastiks-and-csa-powering-plastic-waste-recovery-for-danone",
    "name": "Plastiks and CSA powering plastic waste recovery for Danone ",
    "description": null,
@@ -113977,7 +113970,7 @@
    ]
   },
   {
-   "rankInStage": 1807,
+   "rankInStage": 1806,
    "id": "pool-pm-visual-explorer",
    "name": "Pool.pm Visual Explorer",
    "description": null,
@@ -114039,7 +114032,7 @@
    ]
   },
   {
-   "rankInStage": 1808,
+   "rankInStage": 1807,
    "id": "powering-onchain-game-functionality-using-cardano-stakepools",
    "name": "Powering onchain game functionality using Cardano stakepools",
    "description": null,
@@ -114101,7 +114094,7 @@
    ]
   },
   {
-   "rankInStage": 1809,
+   "rankInStage": 1808,
    "id": "protocol-risk-simulation-engine-built-by-xerberus",
    "name": "Protocol Risk Simulation Engine built by Xerberus",
    "description": null,
@@ -114163,7 +114156,7 @@
    ]
   },
   {
-   "rankInStage": 1810,
+   "rankInStage": 1809,
    "id": "provide-multiple-templates-on-how-to-write-apps-and-games-fo",
    "name": "Provide multiple templates on how to write apps and games fo",
    "description": null,
@@ -114225,7 +114218,7 @@
    ]
   },
   {
-   "rankInStage": 1811,
+   "rankInStage": 1810,
    "id": "real-world-asset-tokenization-minting-capabilities-in-nmkr-s",
    "name": "Real World Asset Tokenization Minting Capabilities in NMKR S",
    "description": null,
@@ -114287,7 +114280,7 @@
    ]
   },
   {
-   "rankInStage": 1812,
+   "rankInStage": 1811,
    "id": "scaling-cardano-adoption-in-latam",
    "name": "Scaling Cardano Adoption in Latam",
    "description": null,
@@ -114349,7 +114342,7 @@
    ]
   },
   {
-   "rankInStage": 1813,
+   "rankInStage": 1812,
    "id": "subbit-xyz",
    "name": "Subbit.xyz",
    "description": null,
@@ -114429,7 +114422,7 @@
    ]
   },
   {
-   "rankInStage": 1814,
+   "rankInStage": 1813,
    "id": "token-terminal",
    "name": "Token Terminal",
    "description": null,
@@ -114492,7 +114485,7 @@
    ]
   },
   {
-   "rankInStage": 1815,
+   "rankInStage": 1814,
    "id": "xerberus-nodes",
    "name": "Xerberus Nodes",
    "description": null,
@@ -114554,7 +114547,7 @@
    ]
   },
   {
-   "rankInStage": 1816,
+   "rankInStage": 1815,
    "id": "zkfold-x-anastasia-labs",
    "name": "zkFold x Anastasia Labs",
    "description": null,
@@ -114608,6 +114601,86 @@
       "received": 345000,
       "currency": "ADA",
       "link": "https://www.catalystexplorer.com/en/proposals/zkfold-x-anastasia-labs-zk-bridge-using-mithril-f12"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst"
+   ]
+  },
+  {
+   "rankInStage": 1816,
+   "id": "zkfold-x-asterizm",
+   "name": "zkFold x Asterizm",
+   "description": null,
+   "category": "Other",
+   "stage": "Testnet",
+   "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://b.sc/",
+    "github": null,
+    "twitter": null
+   },
+   "metrics": {},
+   "builderScore": {
+    "provisional": true,
+    "score": 24,
+    "coverage": 45,
+    "parts": {
+     "build": 17,
+     "traction": null,
+     "delivery": null,
+     "capital": null,
+     "transparency": 50
+    },
+    "penalties": null,
+    "notes": [
+     "Traction: no public on-chain usage data found",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 7,
+     "funded": 1,
+     "completed": 0,
+     "requestedAda": 2842033,
+     "receivedAda": 420000,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 1,
+     "milestonesTotal": 6
+    },
+    "recentProposals": [
+     {
+      "title": "zkFold x Asterizm - Interoperability Solution",
+      "fund": "Fund 13",
+      "status": "in_progress",
+      "requested": 500000,
+      "received": 420000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/zkfold-x-asterizm-interoperability-solution-f13"
+     },
+     {
+      "title": "ADANSIE ASSET MANAGEMENT SYSTEM (Adansie= Evidence in Twi)",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 1000000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/adansie-asset-management-system-adansie-evidence-in-twi-f14"
+     },
+     {
+      "title": "AfriSports Chain - Enhancing professional sports & athletes.",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 100000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/afrisports-chain-enhancing-professional-sports-athletes-f14"
      }
     ]
    },
@@ -120509,68 +120582,6 @@
   },
   {
    "rankInStage": 1910,
-   "id": "zkfold-x-asterizm",
-   "name": "zkFold x Asterizm",
-   "description": null,
-   "category": "Other",
-   "stage": "Testnet",
-   "stageReason": "Public code or delivered milestones, no mainnet usage found yet",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://networks.the/",
-    "github": null,
-    "twitter": null
-   },
-   "metrics": {},
-   "builderScore": {
-    "provisional": true,
-    "score": 13,
-    "coverage": 45,
-    "parts": {
-     "build": 17,
-     "traction": null,
-     "delivery": null,
-     "capital": null,
-     "transparency": 0
-    },
-    "penalties": null,
-    "notes": [
-     "Traction: no public on-chain usage data found",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 1,
-     "funded": 1,
-     "completed": 0,
-     "requestedAda": 500000,
-     "receivedAda": 420000,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 1,
-     "milestonesTotal": 6
-    },
-    "recentProposals": [
-     {
-      "title": "zkFold x Asterizm - Interoperability Solution",
-      "fund": "Fund 13",
-      "status": "in_progress",
-      "requested": 500000,
-      "received": 420000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/zkfold-x-asterizm-interoperability-solution-f13"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst"
-   ]
-  },
-  {
-   "rankInStage": 1911,
    "id": "audit-ocean",
    "name": "Audit Ocean",
    "description": null,
@@ -120634,7 +120645,7 @@
    ]
   },
   {
-   "rankInStage": 1912,
+   "rankInStage": 1911,
    "id": "blocks-live-explorer",
    "name": "Blocks Live Explorer",
    "description": null,
@@ -120698,7 +120709,7 @@
    ]
   },
   {
-   "rankInStage": 1913,
+   "rankInStage": 1912,
    "id": "cardanoapi-mempool-check",
    "name": "CardanoAPI Mempool Check",
    "description": null,
@@ -120762,7 +120773,7 @@
    ]
   },
   {
-   "rankInStage": 1914,
+   "rankInStage": 1913,
    "id": "cardanogpt",
    "name": "CardanoGPT",
    "description": null,
@@ -120826,7 +120837,7 @@
    ]
   },
   {
-   "rankInStage": 1915,
+   "rankInStage": 1914,
    "id": "cardanospot-community",
    "name": "CardanoSpot Community",
    "description": null,
@@ -120890,7 +120901,7 @@
    ]
   },
   {
-   "rankInStage": 1916,
+   "rankInStage": 1915,
    "id": "chain-crib",
    "name": "Chain Crib",
    "description": null,
@@ -120954,7 +120965,7 @@
    ]
   },
   {
-   "rankInStage": 1917,
+   "rankInStage": 1916,
    "id": "cpoker",
    "name": "cPoker",
    "description": null,
@@ -121038,7 +121049,7 @@
    ]
   },
   {
-   "rankInStage": 1918,
+   "rankInStage": 1917,
    "id": "dapps-on-cardano",
    "name": "DApps on Cardano",
    "description": null,
@@ -121102,7 +121113,7 @@
    ]
   },
   {
-   "rankInStage": 1919,
+   "rankInStage": 1918,
    "id": "dynamic-strategies",
    "name": "Dynamic Strategies",
    "description": null,
@@ -121175,7 +121186,7 @@
    ]
   },
   {
-   "rankInStage": 1920,
+   "rankInStage": 1919,
    "id": "enter-the-mandala",
    "name": "Enter the Mandala",
    "description": null,
@@ -121239,7 +121250,7 @@
    ]
   },
   {
-   "rankInStage": 1921,
+   "rankInStage": 1920,
    "id": "fetch",
    "name": "Fetch",
    "description": null,
@@ -121303,7 +121314,7 @@
    ]
   },
   {
-   "rankInStage": 1922,
+   "rankInStage": 1921,
    "id": "foreon",
    "name": "Foreon",
    "description": null,
@@ -121368,7 +121379,7 @@
    ]
   },
   {
-   "rankInStage": 1923,
+   "rankInStage": 1922,
    "id": "futurefest",
    "name": "FutureFest",
    "description": null,
@@ -121432,7 +121443,7 @@
    ]
   },
   {
-   "rankInStage": 1924,
+   "rankInStage": 1923,
    "id": "grabbit-market",
    "name": "Grabbit Market",
    "description": null,
@@ -121516,7 +121527,7 @@
    ]
   },
   {
-   "rankInStage": 1925,
+   "rankInStage": 1924,
    "id": "ikigai-tech",
    "name": "Ikigai Tech",
    "description": null,
@@ -121580,7 +121591,7 @@
    ]
   },
   {
-   "rankInStage": 1926,
+   "rankInStage": 1925,
    "id": "larissa-health",
    "name": "Larissa Health",
    "description": null,
@@ -121663,7 +121674,7 @@
    ]
   },
   {
-   "rankInStage": 1927,
+   "rankInStage": 1926,
    "id": "littlefish-foundation",
    "name": "Littlefish Foundation",
    "description": null,
@@ -121747,7 +121758,7 @@
    ]
   },
   {
-   "rankInStage": 1928,
+   "rankInStage": 1927,
    "id": "market-raker",
    "name": "Market Raker",
    "description": null,
@@ -121811,7 +121822,7 @@
    ]
   },
   {
-   "rankInStage": 1929,
+   "rankInStage": 1928,
    "id": "messari-social-analysis",
    "name": "Messari Social Analysis",
    "description": null,
@@ -121894,7 +121905,7 @@
    ]
   },
   {
-   "rankInStage": 1930,
+   "rankInStage": 1929,
    "id": "mindplex",
    "name": "Mindplex",
    "description": null,
@@ -121958,7 +121969,7 @@
    ]
   },
   {
-   "rankInStage": 1931,
+   "rankInStage": 1930,
    "id": "nuvola-digital",
    "name": "Nuvola Digital",
    "description": null,
@@ -121981,7 +121992,7 @@
      "traction": null,
      "delivery": null,
      "capital": null,
-     "transparency": 50
+     "transparency": 100
     },
     "penalties": null,
     "notes": [
@@ -121994,10 +122005,10 @@
    },
    "funding": {
     "totals": {
-     "applied": 1,
+     "applied": 2,
      "funded": 0,
      "completed": 0,
-     "requestedAda": 700000,
+     "requestedAda": 790800,
      "receivedAda": 0,
      "requestedUsd": 0,
      "receivedUsd": 0,
@@ -122013,6 +122024,15 @@
       "received": 0,
       "currency": "ADA",
       "link": "https://www.catalystexplorer.com/en/proposals/veripress-distributed-censorship-resistant-publishing-f15"
+     },
+     {
+      "title": "Sutra: Elixir SDK for Cardano",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 90800,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/sutra-elixir-sdk-for-cardano-f14"
      }
     ]
    },
@@ -122022,7 +122042,7 @@
    ]
   },
   {
-   "rankInStage": 1932,
+   "rankInStage": 1931,
    "id": "plastiks",
    "name": "Plastiks",
    "description": null,
@@ -122104,7 +122124,7 @@
    ]
   },
   {
-   "rankInStage": 1933,
+   "rankInStage": 1932,
    "id": "protofire-2",
    "name": "Protofire",
    "description": null,
@@ -122188,7 +122208,7 @@
    ]
   },
   {
-   "rankInStage": 1934,
+   "rankInStage": 1933,
    "id": "recheck-vault",
    "name": "ReCheck Vault",
    "description": null,
@@ -122252,7 +122272,7 @@
    ]
   },
   {
-   "rankInStage": 1935,
+   "rankInStage": 1934,
    "id": "reit-circles",
    "name": "Reit Circles",
    "description": null,
@@ -122335,7 +122355,7 @@
    ]
   },
   {
-   "rankInStage": 1936,
+   "rankInStage": 1935,
    "id": "rejuveai",
    "name": "RejuveAI",
    "description": null,
@@ -122408,7 +122428,7 @@
    ]
   },
   {
-   "rankInStage": 1937,
+   "rankInStage": 1936,
    "id": "riskwise-nft-metrics",
    "name": "Riskwise NFT Metrics",
    "description": null,
@@ -122472,7 +122492,7 @@
    ]
   },
   {
-   "rankInStage": 1938,
+   "rankInStage": 1937,
    "id": "summon-platform",
    "name": "Summon Platform",
    "description": null,
@@ -122556,7 +122576,7 @@
    ]
   },
   {
-   "rankInStage": 1939,
+   "rankInStage": 1938,
    "id": "tracecork",
    "name": "Tracecork",
    "description": null,
@@ -122620,7 +122640,7 @@
    ]
   },
   {
-   "rankInStage": 1940,
+   "rankInStage": 1939,
    "id": "trust",
    "name": "Trust",
    "description": null,
@@ -122684,7 +122704,7 @@
    ]
   },
   {
-   "rankInStage": 1941,
+   "rankInStage": 1940,
    "id": "trust-level",
    "name": "Trust Level",
    "description": null,
@@ -122757,7 +122777,7 @@
    ]
   },
   {
-   "rankInStage": 1942,
+   "rankInStage": 1941,
    "id": "vaka-consulting",
    "name": "Vaka Consulting",
    "description": null,
@@ -122821,7 +122841,7 @@
    ]
   },
   {
-   "rankInStage": 1943,
+   "rankInStage": 1942,
    "id": "veralidity",
    "name": "Veralidity",
    "description": null,
@@ -122885,7 +122905,7 @@
    ]
   },
   {
-   "rankInStage": 1944,
+   "rankInStage": 1943,
    "id": "vyra-io",
    "name": "Vyra.io",
    "description": null,
@@ -122959,7 +122979,7 @@
    ]
   },
   {
-   "rankInStage": 1945,
+   "rankInStage": 1944,
    "id": "yepple",
    "name": "Yepple",
    "description": null,

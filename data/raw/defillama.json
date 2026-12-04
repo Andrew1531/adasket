@@ -1,52 +1,7 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-03T15:32:46.153Z",
+ "fetchedAt": "2026-12-04T06:52:09.974Z",
  "records": [
-  {
-   "source": "defillama",
-   "name": "Binance CEX",
-   "website": "https://www.binance.com",
-   "description": "Binance is a cryptocurrency exchange which is the largest exchange in the world in terms of daily trading volume of cryptocurrencies",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/binance-cex",
-   "github": null,
-   "twitter": "https://x.com/binance",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 63362512
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bybit",
-   "website": "https://www.bybit.com",
-   "description": "Crypto trading experience elevated. Buy, sell, trade BTC, altcoins & NFTs. Get access to the spot and futures market or stake your coins securely.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bybit",
-   "github": null,
-   "twitter": "https://x.com/Bybit_Official",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 3164619
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitfinex",
-   "website": "https://www.bitfinex.com",
-   "description": "Bitfinex facilitates a graphical trading experience with advanced charting functionality that allows traders to visualise orders, positions and price alerts",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitfinex",
-   "github": null,
-   "twitter": "https://x.com/bitfinex",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 0
-   }
-  },
   {
    "source": "defillama",
    "name": "Coinbase Bridge",
@@ -59,187 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7839671
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitget",
-   "website": "https://www.bitget.com",
-   "description": "Bitget is the leading crypto exchange platform for crypto derivatives trading.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitget",
-   "github": null,
-   "twitter": "https://x.com/bitget",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 5702158
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Gate",
-   "website": "https://www.gate.com",
-   "description": "Established in 2013, Gate is a cryptocurrency exchange serving over 63 million+ global users. The platform supports spot trading, futures trading, margin trading, and wealth management products for more than 5,500+ digital assets and 12,800+ stock assets, using zero-knowledge technology to ensure transparency and verifiability of user assets. Various Gate entities have obtained or completed regulatory registrations, licences, authorizations, or approvals across various jurisdictions",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/gate",
-   "github": null,
-   "twitter": "https://x.com/Gate",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 10312229
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "HTX",
-   "website": "https://www.htx.com/",
-   "description": "Huobi Global is a world-leading cryptocurrency trading exchange.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/htx",
-   "github": null,
-   "twitter": "https://x.com/HuobiGlobal",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 5102871
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "MEXC",
-   "website": "https://www.mexc.com",
-   "description": "Find your next Moonshot.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/mexc",
-   "github": null,
-   "twitter": "https://x.com/MEXC_Official",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 4
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitstamp",
-   "website": "https://www.bitstamp.net",
-   "description": "Bitstamp makes trading easy, fast & reliable. With live customer support, staking and bank-grade security & insurance. Trusted Crypto Exchange Since 2011.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitstamp",
-   "github": null,
-   "twitter": "https://x.com/Bitstamp",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 11095283
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "KuCoin",
-   "website": "https://www.kucoin.com",
-   "description": "cex",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/kucoin",
-   "github": null,
-   "twitter": "https://x.com/kucoincom",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 13740620
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Poloniex",
-   "website": "https://www.poloniex.com/",
-   "description": "Poloniex is a centralized cryptocurrency exchange platform where users can deposit, trade, and withdraw a wide range of digital assets with order books, spot trading, derivatives markets, and custodial wallet services provided by the platform operator.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/poloniex",
-   "github": null,
-   "twitter": "https://x.com/Poloniex",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 390872
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitkub",
-   "website": "https://www.bitkub.com/",
-   "description": "No.1 licensed bitcoin exchange in Thailand that offers services to individuals who intend to buy, sell cryptocurrency",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitkub",
-   "github": null,
-   "twitter": "https://x.com/BitkubOfficial",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 13344606
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SwissBorg",
-   "website": "https://swissborg.com",
-   "description": "Making crypto wealth management accessible to everyone.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/swissborg",
-   "github": null,
-   "twitter": "https://x.com/swissborg",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 3780889
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "OSL Exchange",
-   "website": "https://www.osl.com/en",
-   "description": "OSL Digital Securities is Hong Kong’s first and most established SFC-licensed and insured digital asset exchange. Operating since 2018, the platform provides institutional-grade digital asset services to corporations, financial institutions, professional and retail investors.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/osl-exchange",
-   "github": null,
-   "twitter": "https://x.com/OSL_HK",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 600
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Indodax",
-   "website": "https://indodax.com/",
-   "description": "Indodax is a centralized cryptocurrency exchange established in 2014 and is registered in Indonesia",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/indodax",
-   "github": null,
-   "twitter": "https://x.com/indodax",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 4708302
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitunix",
-   "website": "https://www.bitunix.com",
-   "description": "Global Crypto Derivatives Exchange. Better Liquidity, Better Trading",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitunix",
-   "github": null,
-   "twitter": "https://x.com/BitunixOfficial",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 317823
+    "tvlUsd": 7743600
    }
   },
   {
@@ -254,37 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 92914
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "CoinDCX",
-   "website": "https://coindcx.com",
-   "description": "1.3 Crore + Indians choose CoinDCX, India's most valued Crypto Investment App",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/coindcx",
-   "github": null,
-   "twitter": "https://x.com/CoinDCX",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 694840
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitrue",
-   "website": "https://www.bitrue.com",
-   "description": "Bitrue was established by a group of blockchain enthusiasts with a goal of providing complete financial services for the currencies of the future.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitrue",
-   "github": null,
-   "twitter": "https://x.com/BitrueOfficial",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 69159
+    "tvlUsd": 89688
    }
   },
   {
@@ -300,36 +45,6 @@
    "audits": 2,
    "metrics": {
     "tvlUsd": 0
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "BloFin",
-   "website": "https://blofin.com",
-   "description": "Trade with Next-gen Experience, Profit from Functioning Strategies, and Keep Your Crypto Safe.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/blofin",
-   "github": null,
-   "twitter": "https://x.com/BloFin_Official",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 140696
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Gate US",
-   "website": "https://www.gate.com/en-us",
-   "description": "Incorporated in the United States in 2020, Gate US leverages the proven expertise and global infrastructure of Gate to deliver a trusted and forward-looking digital asset platform. Built on a foundation of security, compliance, and innovation, Gate US provides access to a wide range of cryptocurrency trading opportunities while upholding the highest regulatory standards. By combining Gate's international leadership in blockchain technology with a localized U.S. approach, Gate US is committed to empowering individuals and institutions to participate confidently in the evolving digital economy.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/gate-us",
-   "github": null,
-   "twitter": "https://x.com/Gate",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 136576
    }
   },
   {
@@ -389,22 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10876155
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bitlo",
-   "website": "https://www.bitlo.com/",
-   "description": "Bitlo is a Turkish centralized crypto exchange enabling buying/selling of 90+ assets, fiat‑crypto trading (TRY & USDT), and user‑friendly tools like baskets and social trading.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/bitlo",
-   "github": null,
-   "twitter": "https://x.com/bitlocom",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 44315
+    "tvlUsd": 11094533
    }
   },
   {
@@ -419,22 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 6433803
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "NBX",
-   "website": "https://nbx.com",
-   "description": "NBX is a trusted Norwegian exchange, where you can buy and sell cryptocurrency easily and securely. Buy Bitcoin, Ethereum, Cardano and other tokens with card.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/nbx",
-   "github": null,
-   "twitter": "https://x.com/nbxcom",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 38628
+    "tvlUsd": 5777438
    }
   },
   {
@@ -449,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4333918
+    "tvlUsd": 4370385
    }
   },
   {
@@ -464,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 621343
+    "tvlUsd": 638880
    }
   },
   {
@@ -479,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1528687
+    "tvlUsd": 1503719
    }
   },
   {
@@ -494,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3172051
+    "tvlUsd": 3145887
    }
   },
   {
@@ -509,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3134212
+    "tvlUsd": 3111200
    }
   },
   {
@@ -524,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2960041
+    "tvlUsd": 2903537
    }
   },
   {
@@ -539,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2335052
+    "tvlUsd": 2430763
    }
   },
   {
@@ -554,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2140387
+    "tvlUsd": 2202399
    }
   },
   {
@@ -569,22 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1969695
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Coinsquare",
-   "website": "https://coinsquare.com",
-   "description": "The New Coinsquare is here. Securely buy, HODL, and trade Bitcoin, Ethereum, and more on Coinsquare, Canada's home for digital currency.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/coinsquare",
-   "github": null,
-   "twitter": "https://x.com/Coinsquare",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 1956938
+    "tvlUsd": 1956510
    }
   },
   {
@@ -599,22 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1398595
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "NonKYC",
-   "website": "https://nonkyc.io",
-   "description": "NonKYC Exchange. Trade with privacy at NonKYC. Exchanging Crypto. Protecting Identity",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/nonkyc",
-   "github": null,
-   "twitter": "https://x.com/nonkyc_exchange",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 251
+    "tvlUsd": 1370358
    }
   },
   {
@@ -629,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 180676
+    "tvlUsd": 183460
    }
   },
   {
@@ -644,22 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 683135
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "CEX.IO",
-   "website": "http://cex.io/",
-   "description": "CEX.IO, established in 2013 and registered in the UK, is a trusted global cryptocurrency exchange known for its regulatory compliance, deep liquidity, and security-first approach. The platform offers a comprehensive range of services, including spot and margin trading, instant purchases, staking, and crypto card payments",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/cex.io",
-   "github": null,
-   "twitter": "https://x.com/cex_io",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 0
+    "tvlUsd": 673974
    }
   },
   {
@@ -674,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 391518
+    "tvlUsd": 387006
    }
   },
   {
@@ -689,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 378848
+    "tvlUsd": 374102
    }
   },
   {
@@ -704,7 +344,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 342031
+    "tvlUsd": 342732
    }
   },
   {
@@ -719,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 76548
+    "tvlUsd": 76143
    }
   },
   {
@@ -734,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 245370
+    "tvlUsd": 252088
    }
   },
   {
@@ -749,22 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 229479
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Latoken",
-   "website": "https://latoken.com",
-   "description": "LATOKEN is a centralized cryptocurrency exchange established in 2017 and is registered in Cayman Islands. ",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/latoken",
-   "github": null,
-   "twitter": "https://x.com/latokens",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 7
+    "tvlUsd": 227262
    }
   },
   {
@@ -779,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 109212
+    "tvlUsd": 107438
    }
   },
   {
@@ -794,7 +419,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 91610
+    "tvlUsd": 95088
    }
   },
   {
@@ -824,37 +449,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 77846
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Fastex",
-   "website": null,
-   "description": "A Crypto Exchange.",
-   "category": "CEX",
-   "url": "https://defillama.com/protocol/fastex",
-   "github": null,
-   "twitter": null,
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 0
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Optim Finance",
-   "website": "https://optim.finance",
-   "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
-   "category": "Staking Rental",
-   "url": "https://defillama.com/protocol/optim-finance",
-   "github": null,
-   "twitter": "https://x.com/OptimFi",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 36799
+    "tvlUsd": 76691
    }
   },
   {
@@ -869,7 +464,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 36758
+    "tvlUsd": 37259
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Optim Finance",
+   "website": "https://optim.finance",
+   "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
+   "category": "Staking Rental",
+   "url": "https://defillama.com/protocol/optim-finance",
+   "github": null,
+   "twitter": "https://x.com/OptimFi",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 36572
    }
   },
   {
@@ -884,7 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 29898
+    "tvlUsd": 30235
    }
   },
   {
@@ -899,7 +509,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 23472
+    "tvlUsd": 23277
    }
   },
   {
@@ -914,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 20616
+    "tvlUsd": 21444
    }
   },
   {
@@ -929,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 11868
+    "tvlUsd": 12039
    }
   },
   {
@@ -944,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5560
+    "tvlUsd": 5587
    }
   },
   {
@@ -959,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4783
+    "tvlUsd": 4790
    }
   },
   {
@@ -974,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3365
+    "tvlUsd": 3025
    }
   },
   {
@@ -989,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2387
+    "tvlUsd": 2383
    }
   },
   {
@@ -1004,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1312
+    "tvlUsd": 1367
    }
   },
   {
@@ -1019,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 908
+    "tvlUsd": 903
    }
   },
   {
@@ -1034,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 806
+    "tvlUsd": 763
    }
   },
   {
@@ -1049,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 215
+    "tvlUsd": 212
    }
   },
   {

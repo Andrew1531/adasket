@@ -30,7 +30,7 @@ Later: milestone escrow and the ISPO option for Go Public (§8).
 
 | # | Milestone | Status |
 |---|---|---|
-| 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, tests | Done (22 tests passing) |
+| 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, ADASKET multisig approval, tests | Done (32 tests passing) |
 | 2 | Basket assets in the vault: in-kind deposits and redemptions, weight limits | Next |
 | 3 | Price safety: DEX + oracle prices, automatic pause | |
 | 4 | Staking: vault ADA delegated to independent pools, rewards counted in the share price | |

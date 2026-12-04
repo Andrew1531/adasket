@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.5, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5)
+> **Status:** Draft v0.6, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** TBD (intended: open source)
 > **Website:** [adasket.net](https://adasket.net)
@@ -107,7 +107,7 @@ All four phases run on the same core technology: a non-custodial vault that hold
 
 ## 4. Design Principles
 
-1. **Non-custodial.** Smart contracts hold assets, never the team. Users can always redeem their share.
+1. **ADASKET runs the baskets; holders own their share.** Smart contracts hold the assets. ADASKET approves everything that changes a basket, but can never take a holder's share or stop a withdrawal.
 2. **Cardano Layer 1 only.** No sidechains and no bridges. The platform doesn't depend on infrastructure that can disappear.
 3. **Crypto only.** No fiat deposits, withdrawals or banking.
 4. **Rules, not discretion.** Index membership, weights and rebalancing follow a published rulebook.
@@ -477,12 +477,12 @@ Making money is what keeps the platform running. Free shared infrastructure with
 
 ## 12. Governance and Upgrades
 
-**[TBD]**. Draft direction:
+Draft direction (the control model is built into the testnet contracts):
 
-- **Admin keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed.
+- **ADASKET's keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed. The contracts check these signatures on-chain.
 - **Timelock:** any parameter change takes effect only after a public delay, so users can exit first.
-- **What admins can change:** stake pool choices, deposit caps, rebalancing parameters, and pausing deposits and rebalancing.
-- **What admins can never do:** move user funds, or block withdrawals.
+- **What needs ADASKET's approval:** creating a vault, every deposit, every rebalance trade, changes to the basket and its weights, stake pool choices, deposit caps, pausing deposits and rebalancing, and changes to ADASKET's own signing keys. Nothing in a basket moves without it.
+- **What ADASKET can never do:** take a holder's share, move ADA out of a vault without burning matching shares, or block or delay a withdrawal. Withdrawals need no one's approval, so they keep working even if ADASKET is offline.
 - **Long term:** move index decisions toward published rules and community oversight.
 
 ---
@@ -620,6 +620,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 ---
 
-*ADASKET Whitepaper. Draft v0.5. Subject to change.*
+*ADASKET Whitepaper. Draft v0.6. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

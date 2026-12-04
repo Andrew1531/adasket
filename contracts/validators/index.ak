@@ -6,13 +6,19 @@
 ////
 //// Milestone 1 holds ADA only. Basket assets, prices, pause and staking come next.
 ////
+//// Who controls what:
+//// - ADASKET (its multisig: `threshold` of `admins` must sign) approves creating the vault,
+////   every deposit, every change to the basket, and any change to its own signing keys.
+//// - Withdrawals never need ADASKET: a holder can always burn shares and take their
+////   fair part of the vault. ADASKET can never take anyone's share.
+////
 //// Rules:
 //// - Init: spending a seed UTxO creates the vault NFT once, in a vault with 0 shares.
 //// - Shares are minted or burned only in a transaction that spends the vault.
 //// - Depositing: shares minted <= ADA added x shares / ADA in vault (rounds for the vault).
 //// - Redeeming: ADA taken <= shares burned x ADA in vault / shares (rounds for the vault).
-//// - No one needs permission: a user can settle directly, so the vault works with
-////   no batcher and no team (escape hatch).
+//// - Withdrawals need no one's permission: a holder can redeem directly, so the vault
+////   still pays out with no batcher and no team (escape hatch).
 
 use adasket/types.{
   Init, MintRedeemer, Settle, Shares, VaultDatum, VaultRedeemer, share_name,
@@ -20,6 +26,7 @@ use adasket/types.{
 }
 use aiken/collection/dict
 use aiken/collection/list
+use aiken/crypto.{VerificationKeyHash}
 use cardano/address.{Address, Script}
 use cardano/assets.{PolicyId}
 use cardano/transaction.{
@@ -37,7 +44,9 @@ validator index(seed: OutputReference) {
         expect [vault] = vault_outputs(self.outputs, policy_id)
         expect vault.address.payment_credential == Script(policy_id)
         expect only_ada_and_nft(vault, policy_id)
-        let VaultDatum { shares } = vault_datum(vault)
+        let VaultDatum { shares, admins, threshold } = vault_datum(vault)
+        expect valid_admins(admins, threshold)
+        expect approved(self.extra_signatories, admins, threshold)
         shares == 0
       }
       Shares -> {
@@ -54,7 +63,7 @@ validator index(seed: OutputReference) {
     own_ref: OutputReference,
     self: Transaction,
   ) {
-    expect Some(VaultDatum { shares }) = datum
+    expect Some(VaultDatum { shares, admins, threshold }) = datum
     expect Some(own) = transaction.find_input(self.inputs, own_ref)
     expect Script(policy_id) = own.output.address.payment_credential
     // Only the real vault can be settled, and only one at a time.
@@ -67,8 +76,21 @@ validator index(seed: OutputReference) {
     // Same address, so staking stays the same.
     expect next.address == own.output.address
     expect only_ada_and_nft(next, policy_id)
-    let VaultDatum { shares: next_shares } = vault_datum(next)
+    let  
+        VaultDatum {
+          shares: next_shares,
+          admins: next_admins,
+          threshold: next_threshold,
+        }
+      = vault_datum(next)
     let delta = assets.quantity_of(self.mint, policy_id, share_name)
+    let adasket_approved = approved(self.extra_signatories, admins, threshold)
+    // Withdrawals never need ADASKET. Everything else does.
+    expect delta < 0 || adasket_approved
+    // ADASKET's signing keys change only with ADASKET's approval, and stay usable.
+    expect
+      next_admins == admins && next_threshold == threshold || adasket_approved
+    expect valid_admins(next_admins, next_threshold)
     expect next_shares == shares + delta
     expect next_shares >= 0
     let ada_in = assets.lovelace_of(own.output.value)
@@ -104,6 +126,20 @@ pub fn fair_settlement(
     // No shares change: ADA may only come in (staking rewards, donations).
     ada_change >= 0
   }
+}
+
+/// True when at least `threshold` of ADASKET's keys signed the transaction.
+pub fn approved(
+  signers: List<VerificationKeyHash>,
+  admins: List<VerificationKeyHash>,
+  threshold: Int,
+) -> Bool {
+  list.count(admins, fn(a) { list.has(signers, a) }) >= threshold
+}
+
+/// A usable signer set: no duplicates, and a threshold between 1 and the number of keys.
+fn valid_admins(admins: List<VerificationKeyHash>, threshold: Int) -> Bool {
+  threshold >= 1 && threshold <= list.length(admins) && list.unique(admins) == admins
 }
 
 fn is_vault(output: Output, policy_id: PolicyId) -> Bool {
@@ -149,12 +185,19 @@ fn vault_address() -> Address {
   address.from_script(policy)
 }
 
+const admins: List<VerificationKeyHash> = [#"a1", #"a2", #"a3"]
+
+/// Two of ADASKET's three keys sign.
+fn signed(tx: Transaction) -> Transaction {
+  Transaction { ..tx, extra_signatories: [#"a1", #"a3"] }
+}
+
 fn vault_out(lovelace: Int, shares: Int) -> Output {
   Output {
     address: vault_address(),
     value: assets.from_lovelace(lovelace)
       |> assets.add(policy, vault_name, 1),
-    datum: InlineDatum(VaultDatum { shares }),
+    datum: InlineDatum(VaultDatum { shares, admins, threshold: 2 }),
     reference_script: None,
   }
 }
@@ -181,7 +224,7 @@ fn settle_tx(
 fn settles(tx: Transaction, shares_before: Int) -> Bool {
   index.spend(
     seed_ref,
-    Some(VaultDatum { shares: shares_before }),
+    Some(VaultDatum { shares: shares_before, admins, threshold: 2 }),
     Settle,
     vault_ref,
     tx,
@@ -189,20 +232,20 @@ fn settles(tx: Transaction, shares_before: Int) -> Bool {
 }
 
 test first_deposit_ok() {
-  settles(settle_tx(2_000_000, 0, 102_000_000, 100_000_000), 0)
+  settles(signed(settle_tx(2_000_000, 0, 102_000_000, 100_000_000)), 0)
 }
 
 test fair_deposit_ok() {
   // 100 ADA backs 100M shares; adding 50 ADA mints 50M shares.
   settles(
-    settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000),
+    signed(settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000)),
     100_000_000,
   )
 }
 
 test overmint_fails() fail {
   settles(
-    settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_001),
+    signed(settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_001)),
     100_000_000,
   )
 }
@@ -222,28 +265,34 @@ test overdraw_fails() fail {
 }
 
 test staking_rewards_ok() {
-  settles(settle_tx(100_000_000, 100_000_000, 101_000_000, 0), 100_000_000)
+  settles(
+    signed(settle_tx(100_000_000, 100_000_000, 101_000_000, 0)),
+    100_000_000,
+  )
 }
 
 test taking_ada_without_burning_fails() fail {
-  settles(settle_tx(100_000_000, 100_000_000, 99_000_000, 0), 100_000_000)
+  settles(
+    signed(settle_tx(100_000_000, 100_000_000, 99_000_000, 0)),
+    100_000_000,
+  )
 }
 
 test datum_must_match_shares() fail {
-  let tx = settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000)
+  let tx = signed(settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000))
   let lying = Transaction { ..tx, outputs: [vault_out(150_000_000, 1)] }
   settles(lying, 100_000_000)
 }
 
 test foreign_token_in_vault_fails() fail {
-  let tx = settle_tx(100_000_000, 100_000_000, 100_000_000, 0)
+  let tx = signed(settle_tx(100_000_000, 100_000_000, 100_000_000, 0))
   expect [o] = tx.outputs
   let junk = Output { ..o, value: assets.add(o.value, #"cafe", "junk", 1) }
   settles(Transaction { ..tx, outputs: [junk] }, 100_000_000)
 }
 
 test vault_must_stay_at_its_address() fail {
-  let tx = settle_tx(100_000_000, 100_000_000, 100_000_000, 0)
+  let tx = signed(settle_tx(100_000_000, 100_000_000, 100_000_000, 0))
   expect [o] = tx.outputs
   let moved = Output { ..o, address: address.from_verification_key(#"01") }
   settles(Transaction { ..tx, outputs: [moved] }, 100_000_000)
@@ -262,7 +311,7 @@ test mint_shares_with_vault_ok() {
     seed_ref,
     Shares,
     policy,
-    settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000),
+    signed(settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000)),
   )
 }
 
@@ -283,7 +332,7 @@ test init_ok() {
     outputs: [vault_out(2_000_000, 0)],
     mint: assets.from_asset(policy, vault_name, 1),
   }
-  index.mint(seed_ref, Init, policy, tx)
+  index.mint(seed_ref, Init, policy, signed(tx))
 }
 
 test init_without_seed_fails() fail {
@@ -333,4 +382,99 @@ test round_trip_never_drains() {
       )
     },
   )
+}
+
+// ---------------------------------------------------------------------------
+// Control model: ADASKET approves changes; withdrawals never need it.
+
+test deposit_without_adasket_fails() fail {
+  settles(
+    settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000),
+    100_000_000,
+  )
+}
+
+test deposit_with_only_one_of_two_signatures_fails() fail {
+  let tx = settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000)
+  settles(Transaction { ..tx, extra_signatories: [#"a2"] }, 100_000_000)
+}
+
+test stranger_signatures_do_not_count() fail {
+  let tx = settle_tx(100_000_000, 100_000_000, 150_000_000, 50_000_000)
+  settles(
+    Transaction { ..tx, extra_signatories: [#"b1", #"b2", #"b3"] },
+    100_000_000,
+  )
+}
+
+test withdrawal_needs_no_adasket_signature() {
+  // A holder burns 40 shares and takes 40 ADA with nobody else signing.
+  settles(
+    settle_tx(100_000_000, 100_000_000, 60_000_000, -40_000_000),
+    100_000_000,
+  )
+}
+
+test adasket_cannot_take_more_than_a_fair_share() fail {
+  // Even with ADASKET's signatures, ADA can't leave without burning matching shares.
+  settles(
+    signed(settle_tx(100_000_000, 100_000_000, 90_000_000, 0)),
+    100_000_000,
+  )
+}
+
+fn with_next_admins(
+  tx: Transaction,
+  next: List<VerificationKeyHash>,
+  t: Int,
+) -> Transaction {
+  expect [o] = tx.outputs
+  let d = VaultDatum { shares: 100_000_000, admins: next, threshold: t }
+  Transaction { ..tx, outputs: [Output { ..o, datum: InlineDatum(d) }] }
+}
+
+test changing_adasket_keys_needs_approval() fail {
+  let tx = settle_tx(100_000_000, 100_000_000, 100_000_000, 0)
+  settles(with_next_admins(tx, [#"e1"], 1), 100_000_000)
+}
+
+test withdrawal_cannot_sneak_in_a_key_change() fail {
+  let tx = settle_tx(100_000_000, 100_000_000, 60_000_000, -40_000_000)
+  expect [o] = tx.outputs
+  let d = VaultDatum { shares: 60_000_000, admins: [#"e1"], threshold: 1 }
+  settles(
+    Transaction { ..tx, outputs: [Output { ..o, datum: InlineDatum(d) }] },
+    100_000_000,
+  )
+}
+
+test adasket_can_rotate_its_keys() {
+  let tx = signed(settle_tx(100_000_000, 100_000_000, 100_000_000, 0))
+  settles(with_next_admins(tx, [#"a1", #"a3", #"a4"], 2), 100_000_000)
+}
+
+test keys_must_stay_usable() fail {
+  // A threshold higher than the number of keys would lock ADASKET out forever.
+  let tx = signed(settle_tx(100_000_000, 100_000_000, 100_000_000, 0))
+  settles(with_next_admins(tx, [#"a1"], 2), 100_000_000)
+}
+
+test init_without_adasket_fails() fail {
+  let tx = Transaction {
+    ..transaction.placeholder,
+    inputs: [
+      Input {
+        output_reference: seed_ref,
+        output: Output {
+          address: address.from_verification_key(#"01"),
+          value: assets.from_lovelace(10_000_000),
+          datum: transaction.NoDatum,
+          reference_script: None,
+        },
+      },
+    ],
+    outputs: [vault_out(2_000_000, 0)],
+    mint: assets.from_asset(policy, vault_name, 1),
+  }
+  index.mint(seed_ref, Init, policy, tx)
 }

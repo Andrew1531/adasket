@@ -2,6 +2,11 @@
 
 Aiken smart contracts for the Top 5 Index (whitepaper §5 and §9). **Testnet only: not audited, holds no real money.**
 
+## Who controls what
+
+- **ADASKET approves every change to a basket.** Creating a vault, every deposit, every rebalance and any change to ADASKET's own signing keys need `threshold` of ADASKET's `admins` keys (a company multisig, for example 2 of 3) to sign. Nothing in a basket moves without it.
+- **Holders always own their share.** Withdrawals need no one's approval. Not even ADASKET can take ADA out of a vault without burning matching shares, or stop a holder from redeeming.
+
 ## Milestone 1: ADA-only vault
 
 | Validator | What it does |
@@ -18,6 +23,6 @@ The basket assets, price sources and pause, staking delegation, and the off-chai
 ## Build and test
 
 ```sh
-aiken check   # 22 tests
+aiken check   # 32 tests
 aiken build   # writes plutus.json
 ```

@@ -8,7 +8,7 @@
 
 ADASKET is a crypto-only, non-custodial investment platform built directly on Cardano. Users keep control of their funds at all times, and everything runs on Cardano Layer 1. There is no fiat anywhere in the platform.
 
-> **Status:** Early design stage. Whitepaper draft v0.5 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
+> **Status:** Early design stage. Whitepaper draft v0.6 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
 
 ---
 
@@ -54,7 +54,7 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 
 ## Contracts
 
-The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching and the escape hatch) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. Nothing holds real money until an independent audit is published.
+The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching, ADASKET's approval on every basket change, and withdrawals that never need approval) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. Nothing holds real money until an independent audit is published.
 
 ## Open data
 

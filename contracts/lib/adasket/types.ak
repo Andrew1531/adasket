@@ -2,6 +2,9 @@
 //// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 ////
 //// Shared types for the ADASKET Top 5 Index contracts (Testnet milestone 1: ADA only).
+////
+//// Control model (whitepaper section 12): ADASKET approves everything that changes
+//// the baskets. Nobody, ADASKET included, can take a holder's share or stop a withdrawal.
 
 use aiken/crypto.{VerificationKeyHash}
 
@@ -15,6 +18,10 @@ pub const share_name: ByteArray = "ADASKET5"
 pub type VaultDatum {
   /// Index shares in circulation.
   shares: Int,
+  /// ADASKET's signing keys (the company multisig).
+  admins: List<VerificationKeyHash>,
+  /// How many of those keys must sign to approve an action (for example 2 of 3).
+  threshold: Int,
 }
 
 /// The vault has one action: settle a change in shares against a change in ADA.

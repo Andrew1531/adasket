@@ -6,10 +6,10 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.6, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12)
+> **Status:** Draft v0.7, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13)
 > **Network:** Cardano mainnet (Layer 1)
-> **License:** TBD (intended: open source)
+> **License:** to be published before any real money is used (open source; Apache-2.0 or MIT, see Section 17)
 > **Website:** [adasket.net](https://adasket.net)
 > **Official X account:** [@adasket_](https://x.com/adasket_)
 
@@ -86,7 +86,7 @@ Across crypto, launchpads have often handed raised funds to teams on day one, an
 
 ### 2.4 Liquidity is thin
 
-All of Cardano DeFi held about $41.9M in value locked, with under $1M per day in DEX volume, as of November 2026 [5]. Any product that trades tokens has to be designed for this reality: careful rebalancing, liquidity minimums and deposit caps.
+All of Cardano DeFi held about $41.5M in value locked, with about $1.6M per day in DEX volume, as of late November 2026 [5]. Any product that trades tokens has to be designed for this reality: careful rebalancing, liquidity minimums and deposit caps.
 
 ---
 
@@ -384,7 +384,7 @@ Phase 4 launches only once the legal structure in the platform's chosen jurisdic
 
 ### 9.3 Guaranteed exit (escape hatch)
 
-If batchers stop working for a defined period, users can **withdraw directly from the contract** in kind, without any batcher, server or website. This is enforced by the contract itself.
+Holders can **withdraw directly from the contract at any time**, without any batcher, server, website or approval from ADASKET. There is no waiting period. This is enforced by the contract itself: a withdrawal needs no one's signature, and it always pays the holder's fair share (Section 10).
 
 ### 9.4 Sign-in with your wallet
 
@@ -434,6 +434,19 @@ Records are merged by website and name, then given a stage and a provisional Bui
 7. **Pause scope:** emergency pauses can stop deposits and rebalancing but can **never** block withdrawals.
 8. **Nothing to steal:** with no password or personal-data database, a breach of ADASKET's servers exposes no logins and no personal information. Funds sit in smart contracts and users' own wallets, not on servers.
 9. **Never your recovery phrase:** ADASKET will never ask for a recovery phrase or private key: not on the website, in support, or on social media. Anyone who asks is a scammer.
+10. **Enforced by the contracts:** every change to a basket needs ADASKET's multisig approval (Section 12). No ADA can leave a vault unless matching shares are burned, so not even ADASKET's keys can take holders' funds. Withdrawals need no approval and can't be blocked. Each of these rules has its own automated test, published with the code.
+11. **Post-quantum plan:** see Section 10.1.
+
+### 10.1 Post-quantum plan
+
+Large quantum computers could one day weaken the signatures Cardano wallets use today (Ed25519), once a key's public half has been revealed by signing. Hashes, which identify addresses and contracts, are far less affected. ADASKET cannot change Cardano's cryptography, so it is built to have no single weak point and to move to stronger keys as soon as Cardano supports them:
+
+1. **Rotatable keys.** ADASKET's signing keys can be replaced through the contract without moving anyone's funds. When Cardano adds post-quantum signatures, ADASKET moves to them.
+2. **No single key.** Approvals need several of ADASKET's keys (for example 3 of 5). One broken key cannot approve anything, and the others can replace it.
+3. **Keys cannot take funds.** Even with every ADASKET key, no one can withdraw holders' funds without burning matching shares.
+4. **Exit is always open.** Withdrawals need no approval, so holders can leave or move to an upgraded vault at any time.
+5. **Keys kept out of sight.** ADASKET's keys live on hardware wallets, sign rarely and are rotated on a schedule. A key that has never signed has never revealed its public half.
+6. **Published response plan.** If Cardano announces a quantum threat or a post-quantum upgrade, ADASKET pauses new deposits (withdrawals stay open), rotates its keys, deploys a new vault version and lets holders move across.
 
 ---
 
@@ -491,14 +504,15 @@ Draft direction (the control model is built into the testnet contracts):
 
 | Metric | Value | Source |
 |---|---|---|
-| ADA price | ~$0.15 | [5] |
-| Cardano DeFi total value locked | ~$41.9M | [5] |
-| Cardano 24h DEX volume | <$1M | [5] |
+| ADA price | ~$0.14 (4 Dec 2026) | [13] |
+| Cardano DeFi total value locked | ~$41.5M | [5] |
+| Cardano 24h DEX volume | ~$1.6M | [5] |
+| Stablecoins on Cardano | ~$59.4M | [5] |
 | ADA share of Cardano ecosystem market value | ~88% | [6] |
 | ADA staking reward rate | ~2–3% per year | [7] |
 | Catalyst 2026 pilot | 12 of 117 projects funded, 2M ADA pool | [1] |
 
-**What this means:** the ecosystem is small and under financial pressure. That is both the risk and the opportunity. Builders need new funding paths, and investors need simple, safe ways in. The platform starts small and grows only as liquidity allows.
+**What this means:** the ecosystem is small and under financial pressure, and the wider crypto market fell sharply in early December 2026. That is both the risk and the opportunity. Builders need new funding paths, and investors need simple, safe ways in. The platform starts small and grows only as liquidity allows.
 
 **Funding on Cardano is vote-gated.** Project Catalyst and treasury withdrawals both decide funding by stake-weighted vote, and treasury withdrawals need two-thirds DRep approval. A project that misses the threshold usually drops out of view until its next proposal. Crowdfunding tools on Cardano exist but are small, and none yet ties funds to delivered milestones at scale. ADASKET offers a **second chance**: every applicant stays on the public Builder Scoreboard (Section 8.4), and Go Public (Section 8) lets the community fund builders directly, through milestone escrow, without waiting for a vote.
 
@@ -523,17 +537,17 @@ Several teams have pursued parts of this vision. We respect their work and desig
 
 ## 15. Roadmap
 
-| Milestone | Timing (draft) | Deliverables | Proof |
-|---|---|---|---|
-| **M1: Architecture and whitepaper** | Weeks 1–3 | This document, index rulebook, state flows (deposit, rebalance, redeem), fee and NAV maths, governance and escape-hatch design | Public GitHub repo plus walkthrough video |
-| **M2: Funding and setup** | Weeks 3–8 | Company formed in the chosen jurisdiction, legal review, funding secured (Catalyst plus a second source), auditor booked | Entity documents, funding confirmations, auditor engagement |
-| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on Preprod | Open-source repo, live testnet demo, testnet transaction hashes |
-| **M4: Audit and fixes** | Months 4–5 | Independent audit, all critical and high findings fixed, parameters locked | Published audit report |
-| **M5: Guarded mainnet launch** | Months 5–6 | Cardano Top 5 Index live with low deposit caps and working redemptions | Live contract addresses and real mainnet transactions |
-| **M6: Growth** | Month 6+ | Caps raised against published criteria, wallet and DEX integrations, partner outreach | Targets: **[TBD]** active wallets and **[TBD]** TVL |
-| **Phase 2** | After M6 | Build Your Own Basket | Separate milestone plan |
-| **Phase 3** | After Phase 2 | Marketplace and listing standards | Separate milestone plan |
-| **Phase 4** | After Phase 3 and legal sign-off | Go Public with milestone escrow and the ISPO option | Separate milestone plan |
+| Milestone | Timing (draft) | Deliverables | Proof | Status (Dec 2026) |
+|---|---|---|---|---|
+| **M1: Architecture and whitepaper** | Weeks 1–3 | This document, index rulebook, state flows (deposit, rebalance, redeem), fee and NAV maths, governance and escape-hatch design | Public GitHub repo plus walkthrough video | Mostly done: whitepaper, Index rulebook and calculator, control model, app screens |
+| **M2: Funding and setup** | Weeks 3–8 | Company formed in the chosen jurisdiction, legal review, funding secured (Catalyst plus a second source), auditor booked | Entity documents, funding confirmations, auditor engagement | Not started |
+| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on Preprod | Open-source repo, live testnet demo, testnet transaction hashes | In progress: contracts stage 1 (32 tests passing), nightly data indexer and Builder Scoreboard data live |
+| **M4: Audit and fixes** | Months 4–5 | Independent audit, all critical and high findings fixed, parameters locked | Published audit report | Not started |
+| **M5: Guarded mainnet launch** | Months 5–6 | Cardano Top 5 Index live with low deposit caps and working redemptions | Live contract addresses and real mainnet transactions | Not started |
+| **M6: Growth** | Month 6+ | Caps raised against published criteria, wallet and DEX integrations, partner outreach | Targets: **[TBD]** active wallets and **[TBD]** TVL | Not started |
+| **Phase 2** | After M6 | Build Your Own Basket | Separate milestone plan | |
+| **Phase 3** | After Phase 2 | Marketplace and listing standards | Separate milestone plan | |
+| **Phase 4** | After Phase 3 and legal sign-off | Go Public with milestone escrow and the ISPO option | Separate milestone plan | |
 
 ---
 
@@ -549,6 +563,8 @@ This is not financial advice. Using the platform involves real risk, including t
 - **Staking yield risk:** staking rewards vary and are paid in ADA, so their value moves with ADA's price.
 - **Regulatory risk:** rules for crypto products differ by country and can change.
 - **Operational risk:** batchers or infrastructure can fail. Mitigated by the guaranteed exit (Section 9.3).
+- **Cryptography risk (quantum computing):** Cardano signatures (Ed25519) could in future be weakened by large quantum computers. Vault funds are locked by contract rules rather than a single key, ADASKET's own keys are a multisig that can be rotated to post-quantum keys once Cardano supports them, no ADASKET key can withdraw holders' funds, and withdrawals never need approval, so holders can always move to an upgraded vault (Section 10.1). The security of each user's own wallet depends on Cardano's post-quantum roadmap.
+- **Key risk:** if ADASKET loses too many of its keys, new deposits and basket changes stop until keys are replaced. Holders' withdrawals are not affected.
 
 ---
 
@@ -568,6 +584,8 @@ Feedback is especially welcome on these:
 10. Builder Score weights, penalties and anti-gaming filters
 11. A separate score for mature, live projects, including the Value Accrual pillar
 12. Which platforms should be on the first Index shortlist (Section 5.3.6)
+13. How holders' shares are recorded: a receipt token for each holder's share of a shared vault (cheapest to run; a receipt, not a platform token to trade), or a separate position per holder with no token (simpler to explain, higher fees)
+14. Open-source licence for the code: Apache-2.0 or MIT
 
 Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/adasket_).
 
@@ -590,8 +608,10 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **eUTXO** | Cardano's transaction model, where state lives in discrete outputs |
 | **In-kind** | Paid or withdrawn as the actual tokens, not converted into ADA |
 | **ISPO** | Initial Stake Pool Offering: funding a project with staking rewards |
+| **Multisig** | A wallet or rule that needs several keys to sign, for example 3 of 5 |
 | **NAV** | Net Asset Value: the value of one index token |
-| **Non-custodial** | Users keep control of their funds; no company holds them |
+| **Non-custodial** | Users keep control of their funds; no company can take them |
+| **Post-quantum** | Cryptography designed to stay secure against quantum computers |
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
 | **Real money** | Real crypto on Cardano mainnet |
 | **Real yield** | Rewards paid from a platform's actual revenue, as opposed to newly printed tokens |
@@ -607,7 +627,7 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 2. CoinDesk: "Cardano builder seeks smaller funding slice of $46.8 million for scaling and Bitcoin DeFi" (April 2026)
 3. Blockfrost: closure announcement; IO Momentum: Blockfrost community transition proposal (2026)
 4. The Block: "Cardano's Charles Hoskinson warns of 'wave of failures' after TapTools wind-down" (June 2026); Cointelegraph: TapTools wind-down and JPG Store closure (June 2026)
-5. DefiLlama: Cardano chain overview (as of November 2026), https://defillama.com/chain/cardano
+5. DefiLlama: Cardano chain overview (as of 21 November 2026), https://defillama.com/chain/cardano
 6. Sharpe Terminal: Cardano ecosystem chain tracker (2026)
 7. StakingRewards: Cardano overview; cryptoticker.io analysis of Cardano staking yield (October 2026)
 8. Cardano Foundation developer survey, via CoinStats ecosystem map (2026)
@@ -615,11 +635,12 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 10. Blueshift: "The Cardano Index is Launched on the Blueshift DEX" (2022)
 11. Project Catalyst: Trakx Fund 12 proposal, "Add a Cardano Native Tokens basket on the leading platform for crypto-index trading"
 12. Xerberus documentation; CoinGecko: Xerberus (XER)
+13. CoinGlass and Investing.com: Cardano (ADA) price, 4 December 2026
 
 > Figures are point-in-time snapshots and will be updated before each release of this document.
 
 ---
 
-*ADASKET Whitepaper. Draft v0.6. Subject to change.*
+*ADASKET Whitepaper. Draft v0.7. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

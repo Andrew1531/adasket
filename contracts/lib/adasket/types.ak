@@ -1,0 +1,49 @@
+//// Shared types for the ADASKET Top 5 Index contracts (Testnet milestone 1: ADA only).
+
+use aiken/crypto.{VerificationKeyHash}
+
+/// Name of the one-off NFT that marks the real vault UTxO.
+pub const vault_name: ByteArray = "vault"
+
+/// Name of the Index share token.
+pub const share_name: ByteArray = "ADASKET5"
+
+/// State kept in the vault UTxO.
+pub type VaultDatum {
+  /// Index shares in circulation.
+  shares: Int,
+}
+
+/// The vault has one action: settle a change in shares against a change in ADA.
+pub type VaultRedeemer {
+  Settle
+}
+
+pub type MintRedeemer {
+  /// Create the vault, once, by spending the seed UTxO.
+  Init
+  /// Mint or burn Index shares; only valid while the vault is spent.
+  Shares
+}
+
+pub type RequestKind {
+  /// ADA locked in the request, to be turned into shares.
+  Deposit
+  /// Shares locked in the request, to be turned back into ADA.
+  Redeem
+}
+
+/// A user's pending deposit or redemption, waiting for any batcher to fill it.
+pub type RequestDatum {
+  owner: VerificationKeyHash,
+  kind: RequestKind,
+  /// Least the owner accepts: shares for a deposit, lovelace for a redemption.
+  min_out: Int,
+}
+
+pub type RequestRedeemer {
+  /// The owner takes the request back at any time (escape hatch for requests).
+  Cancel
+  /// A batcher fills it in the same transaction that settles the vault.
+  Fill
+}

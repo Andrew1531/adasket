@@ -52,9 +52,9 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 - **Fix my project's data:** your project is missing, merged with another, in the wrong stage, or shows wrong numbers on the Builder Scoreboard. Scores are never changed for payment.
 - **Suggest a Top 5 Index candidate:** propose a Cardano platform and show which entry rules it meets (whitepaper Section 5.3).
 
-## We're hiring
+## Contracts
 
-ADASKET needs a Cardano smart-contract developer (Aiken) to build the Top 5 Index contracts on Preprod. Read the [developer brief](docs/developer-brief.md).
+The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching and the escape hatch) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. Nothing holds real money until an independent audit is published.
 
 ## Open data
 

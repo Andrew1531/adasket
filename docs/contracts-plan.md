@@ -1,6 +1,6 @@
-# Wanted: Cardano smart-contract developer (Aiken)
+# Contracts plan (Aiken)
 
-ADASKET is looking for a Cardano smart-contract developer to build its first audited product, as a contractor or as a technical co-founder.
+The build plan for ADASKET's first audited product, the Top 5 Index. The code lives in [`contracts/`](../contracts).
 
 ## What ADASKET is
 
@@ -10,9 +10,9 @@ ADASKET, The Cardano Market, is a non-custodial platform on Cardano mainnet:
 2. **Builder Scoreboard:** every project that applies for community funding, ranked on what it ships. Price never counts.
 3. **Go Public (later):** the community funds builders directly through milestone escrow.
 
-The [whitepaper](../WHITEPAPER.md) (draft v0.5) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are next, and that's where you come in.**
+The [whitepaper](../WHITEPAPER.md) (draft v0.5) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are being built now.**
 
-## What you'd build first (Testnet MVP on Preprod)
+## Testnet MVP on Preprod
 
 | Piece | Details | Whitepaper |
 |---|---|---|
@@ -26,22 +26,18 @@ The [whitepaper](../WHITEPAPER.md) (draft v0.5) covers the design. Website and a
 
 Later: milestone escrow and the ISPO option for Go Public (§8).
 
-## You probably have
+## Milestones
 
-- Shipped Aiken (or Plutus) validators to Cardano mainnet
-- A solid grasp of eUTXO concurrency: batching, sharding, avoiding contention
-- Experience with Lucid Evolution or MeshJS for off-chain code
-- Comfort working in the open: public repo, written specs, and an external audit at the end
+| # | Milestone | Status |
+|---|---|---|
+| 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, tests | Done (22 tests passing) |
+| 2 | Basket assets in the vault: in-kind deposits and redemptions, weight limits | Next |
+| 3 | Price safety: DEX + oracle prices, automatic pause | |
+| 4 | Staking: vault ADA delegated to independent pools, rewards counted in the share price | |
+| 5 | Off-chain code (Lucid Evolution or MeshJS), batcher bot, Preprod deployment | |
+| 6 | Independent audit, then mainnet | |
 
-**Nice to have:** DEX or oracle integrations (Charli3, Orcfax), Ogmios/Kupo, a past Catalyst delivery record.
+## Ground rules
 
-## How we work
-
-- Paid by **milestone**, in ADA or stablecoins. Terms are agreed up front, before work starts.
-- Everything is open source. No real money goes in before an independent audit is published.
-- A co-founder role is open for the right person.
-
-## Get in touch
-
-- Open an issue in this repo titled **"Developer: your name"** with links to your past work, or
-- DM [@adasket_](https://x.com/adasket_) on X.
+- Everything is open source.
+- No real money goes in before an independent audit is published.

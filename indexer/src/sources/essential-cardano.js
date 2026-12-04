@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Essential Cardano: the crowd-updated list started by Input Output, now kept by
 // Intersect (Apache-2.0). It is a single Markdown file of "- [Name](url)" lines.
 // Note: the list has not been updated since mid-2024, so it adds names, not freshness.

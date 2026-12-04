@@ -1,0 +1,11 @@
+ADASKET · The Cardano Market
+https://adasket.net · hello@adasket.net · https://x.com/adasket_
+
+Copyright (c) 2026 ADASKET.
+
+This repository contains the ADASKET whitepaper, website, open-data indexer
+and smart contracts. The open-source licence will be published here before
+the code is used with real money.
+
+Project data in data/ is collected from public sources, each credited in
+data/sources.json and in whitepaper section 9.5.

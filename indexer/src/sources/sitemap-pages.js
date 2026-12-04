@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Generic, polite page reader for directory sites that have no API.
 // 1. Read robots.txt and obey it (Disallow rules and Crawl-delay).
 // 2. Find project pages through the site's own sitemap.

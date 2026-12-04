@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Merge records from every source into one list of projects.
 // Two records are the same project when they share a website, or when their names
 // match and their websites don't contradict each other.

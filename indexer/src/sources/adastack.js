@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // ADAStack: open-source Cardano ecosystem explorer (MIT). Its whole project list
 // lives in one JSON file, which also carries each team's GitHub link.
 

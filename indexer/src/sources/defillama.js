@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // DefiLlama: free, no-key public API. We keep only protocols that run on Cardano
 // and record the value locked on Cardano specifically.
 

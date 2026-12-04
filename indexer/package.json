@@ -12,5 +12,12 @@
     "test": "node --test test/*.test.js",
     "index": "node src/index/run-index.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "ADASKET <hello@adasket.net> (https://adasket.net)",
+  "homepage": "https://adasket.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Andrew1531/adasket.git",
+    "directory": "indexer"
+  }
 }

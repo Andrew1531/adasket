@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Builds data/index.json: the Top 5 Index screen, rule checks, health checks and draft weights.
 //
 //   node src/index/run-index.js            fetch token data, then calculate

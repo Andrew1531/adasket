@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Market and usage trackers that need a paid API key. They stay switched off until a
 // key is added as a GitHub Actions secret. Their endpoints are deliberately not guessed
 // here: wire them up from the provider's own docs once you have an account.

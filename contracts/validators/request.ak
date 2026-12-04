@@ -1,3 +1,6 @@
+//// ADASKET · The Cardano Market · https://adasket.net
+//// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+////
 //// Deposit and redemption requests, so many users can join one vault settlement
 //// (batching) instead of all fighting over the single vault UTxO.
 ////

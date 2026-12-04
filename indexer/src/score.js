@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Stage and Builder Score (whitepaper §8.4, draft).
 //   Builder Score = 35% Build progress + 25% Traction + 20% Delivery record
 //                 + 10% Capital efficiency + 10% Transparency − Penalties

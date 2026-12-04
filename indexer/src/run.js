@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // ADASKET indexer: collect → merge → score → write JSON feeds for adasket.net.
 //
 //   node src/run.js                         every source

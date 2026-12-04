@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Project Catalyst proposals, from the free public Catalyst Explorer API
 // (https://www.catalystexplorer.com/api/v1, open source, no key needed).
 // Every project that has applied for community funding appears here, which is

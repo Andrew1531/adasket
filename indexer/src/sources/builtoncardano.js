@@ -1,3 +1,5 @@
+// ADASKET · The Cardano Market · https://adasket.net
+// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
 // Built on Cardano: directory grouped by vertical (DeFi, gaming, developer tools...).
 // No public API, so we read its public pages politely, like CardanoCube.
 // The page pattern below is a first guess: run `node src/run.js --only builtoncardano

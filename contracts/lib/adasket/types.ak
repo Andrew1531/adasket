@@ -1,3 +1,6 @@
+//// ADASKET · The Cardano Market · https://adasket.net
+//// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+////
 //// Shared types for the ADASKET Top 5 Index contracts (Testnet milestone 1: ADA only).
 
 use aiken/crypto.{VerificationKeyHash}

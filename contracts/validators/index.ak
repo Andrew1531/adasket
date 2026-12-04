@@ -1,3 +1,6 @@
+//// ADASKET · The Cardano Market · https://adasket.net
+//// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+////
 //// Index vault and share token, one script: the share token's policy ID is the vault's
 //// script hash, so shares can only exist against this vault.
 ////

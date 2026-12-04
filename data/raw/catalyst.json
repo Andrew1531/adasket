@@ -1,6 +1,6 @@
 {
  "source": "catalyst",
- "fetchedAt": "2026-12-04T15:12:00.572Z",
+ "fetchedAt": "2026-12-04T20:04:42.446Z",
  "records": [
   {
    "source": "catalyst",
@@ -52456,9 +52456,9 @@
   },
   {
    "source": "catalyst",
-   "teamKey": "site:anthropic.com",
+   "teamKey": "name:cardanoexplorermcpmodelcontextserver",
    "name": "Cardano Explorer MCP(Model Context Protocol) Server",
-   "website": "https://www.anthropic.com/",
+   "website": null,
    "description": null,
    "category": "F14: Cardano Open: Developers",
    "url": "https://www.catalystexplorer.com/en/proposals/cardano-explorer-mcpmodel-context-protocol-server-f14",
@@ -52477,7 +52477,7 @@
      "requested": 75000,
      "received": 0,
      "openSource": true,
-     "website": "https://www.anthropic.com/",
+     "website": null,
      "link": "https://www.catalystexplorer.com/en/proposals/cardano-explorer-mcpmodel-context-protocol-server-f14",
      "milestones": null,
      "proposerId": null,

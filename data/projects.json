@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:12:04.555Z",
+ "generatedAt": "2026-12-04T20:04:46.565Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "count": 10048,
@@ -95845,7 +95845,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 21024
+    "tvlUsd": 20846
    },
    "funding": {
     "appliedForFunding": false,
@@ -95905,7 +95905,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 29668
+    "tvlUsd": 29251
    },
    "funding": {
     "appliedForFunding": false,
@@ -98342,7 +98342,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 227894
+    "tvlUsd": 221617
    },
    "funding": {
     "appliedForFunding": true,
@@ -124472,7 +124472,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 757
+    "tvlUsd": 742
    },
    "funding": {
     "appliedForFunding": true,
@@ -181400,7 +181400,7 @@
    "description": null,
    "category": "Infrastructure",
    "links": {
-    "website": "https://www.anthropic.com/",
+    "website": null,
     "github": null,
     "twitter": null
    },
@@ -181424,7 +181424,7 @@
       "requested": 75000,
       "received": 0,
       "openSource": true,
-      "website": "https://www.anthropic.com/",
+      "website": null,
       "link": "https://www.catalystexplorer.com/en/proposals/cardano-explorer-mcpmodel-context-protocol-server-f14",
       "milestones": null,
       "proposerId": null,
@@ -272271,7 +272271,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 212
+    "tvlUsd": 206
    },
    "funding": {
     "appliedForFunding": false,
@@ -274856,7 +274856,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 76854
+    "tvlUsd": 73100
    },
    "funding": {
     "appliedForFunding": false,
@@ -277983,7 +277983,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 5646
+    "tvlUsd": 5405
    },
    "funding": {
     "appliedForFunding": false,
@@ -281357,7 +281357,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 251944
+    "tvlUsd": 244596
    },
    "funding": {
     "appliedForFunding": true,
@@ -286472,7 +286472,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 7804633
+    "tvlUsd": 7500868
    },
    "funding": {
     "appliedForFunding": false,
@@ -315418,7 +315418,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 373927
+    "tvlUsd": 365849
    },
    "funding": {
     "appliedForFunding": true,
@@ -319623,7 +319623,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 4411487
+    "tvlUsd": 4325565
    },
    "funding": {
     "appliedForFunding": false,
@@ -362685,7 +362685,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 2898891
+    "tvlUsd": 2823264
    },
    "funding": {
     "appliedForFunding": false,
@@ -396995,7 +396995,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 2361
+    "tvlUsd": 2277
    },
    "funding": {
     "appliedForFunding": true,
@@ -426756,7 +426756,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 1987337
+    "tvlUsd": 1927852
    },
    "funding": {
     "appliedForFunding": true,
@@ -445708,7 +445708,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 4858
+    "tvlUsd": 4760
    },
    "funding": {
     "appliedForFunding": true,
@@ -488047,7 +488047,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 2208576
+    "tvlUsd": 2146856
    },
    "funding": {
     "appliedForFunding": true,
@@ -505880,7 +505880,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 107774
+    "tvlUsd": 104250
    },
    "funding": {
     "appliedForFunding": true,
@@ -525614,7 +525614,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 906
+    "tvlUsd": 880
    },
    "funding": {
     "appliedForFunding": false,
@@ -525674,7 +525674,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 93678
+    "tvlUsd": 92915
    },
    "funding": {
     "appliedForFunding": false,
@@ -530692,7 +530692,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 5937864
+    "tvlUsd": 5749949
    },
    "funding": {
     "appliedForFunding": true,
@@ -554766,7 +554766,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 3002
+    "tvlUsd": 2970
    },
    "funding": {
     "appliedForFunding": true,
@@ -562882,7 +562882,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 11141927
+    "tvlUsd": 10861604
    },
    "funding": {
     "appliedForFunding": true,
@@ -572201,7 +572201,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 77127
+    "tvlUsd": 74447
    },
    "funding": {
     "appliedForFunding": true,
@@ -580496,7 +580496,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 89789
+    "tvlUsd": 86849
    },
    "funding": {
     "appliedForFunding": false,
@@ -628441,7 +628441,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 36813
+    "tvlUsd": 35823
    },
    "funding": {
     "appliedForFunding": true,
@@ -641495,7 +641495,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 23499
+    "tvlUsd": 22718
    },
    "funding": {
     "appliedForFunding": false,
@@ -685782,7 +685782,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 1356
+    "tvlUsd": 1319
    },
    "funding": {
     "appliedForFunding": false,
@@ -697205,7 +697205,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 183013
+    "tvlUsd": 180135
    },
    "funding": {
     "appliedForFunding": true,
@@ -702424,7 +702424,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 10490
+    "tvlUsd": 10094
    },
    "funding": {
     "appliedForFunding": false,
@@ -728810,7 +728810,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 41
+    "tvlUsd": 40
    },
    "funding": {
     "appliedForFunding": false,
@@ -731720,7 +731720,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 1365933
+    "tvlUsd": 1324589
    },
    "funding": {
     "appliedForFunding": true,
@@ -744218,7 +744218,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 1523940
+    "tvlUsd": 1496450
    },
    "funding": {
     "appliedForFunding": false,
@@ -748005,7 +748005,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 3154382
+    "tvlUsd": 3149892
    },
    "funding": {
     "appliedForFunding": true,
@@ -750596,7 +750596,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 2427663
+    "tvlUsd": 2357981
    },
    "funding": {
     "appliedForFunding": true,
@@ -795919,7 +795919,7 @@
    "description": null,
    "category": "Infrastructure",
    "links": {
-    "website": "https://www.amazon.com/Ultimate-Cardano-Smart-Contracts-Development/dp/8197396531",
+    "website": null,
     "github": "https://github.com/lley154",
     "twitter": null
    },
@@ -818606,7 +818606,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 379816
+    "tvlUsd": 373070
    },
    "funding": {
     "appliedForFunding": true,
@@ -822932,7 +822932,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 644138
+    "tvlUsd": 640167
    },
    "funding": {
     "appliedForFunding": false,
@@ -832119,7 +832119,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 680754
+    "tvlUsd": 664161
    },
    "funding": {
     "appliedForFunding": true,
@@ -840276,7 +840276,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 37375
+    "tvlUsd": 36448
    },
    "funding": {
     "appliedForFunding": false,

@@ -52,7 +52,7 @@ It lets anyone with a Cardano wallet:
 - **Discover and research projects** through clear profiles and public listing standards.
 - **Fund new Cardano projects** through milestone-protected escrow, where a builder receives each tranche only after delivering the matching milestone.
 
-There is no fiat anywhere in the platform. Everything is crypto. In this document, **"real money" means real crypto on Cardano mainnet**, and **"test money" means worthless testnet tokens** used during development.
+There is no fiat anywhere in the platform. Everything is crypto. In this document, **mainnet ADA** means ADA and tokens on Cardano mainnet, and **testnet ADA** means worthless test tokens used during development.
 
 Users keep control of their funds at all times. Withdrawals must always work, even if the ADASKET team, website or servers disappear.
 
@@ -111,7 +111,7 @@ All four phases run on the same core technology: a non-custodial vault that hold
 2. **Cardano Layer 1 only.** No sidechains and no bridges. The platform doesn't depend on infrastructure that can disappear.
 3. **Crypto only.** No fiat deposits, withdrawals or banking.
 4. **Rules, not discretion.** Index membership, weights and rebalancing follow a published rulebook.
-5. **Audit before real money.** No mainnet deposits until an independent audit is complete and its findings are fixed.
+5. **Audit before mainnet ADA.** No mainnet deposits until an independent audit is complete and its findings are fixed.
 6. **Guarded launch.** Deposit caps start low and rise only as the system proves itself.
 7. **Guaranteed exit.** Withdrawals must work even if the team, website or batchers go offline.
 8. **Sustainable from day one.** A small protocol fee funds operations. The platform must not depend on treasury votes to survive.
@@ -426,7 +426,7 @@ Records are merged by website and name, then given a stage and a provisional Bui
 ## 10. Security
 
 1. **Testing:** full unit tests and property-based tests in Aiken, covering extreme and adversarial scenarios.
-2. **Testnet first:** the whole system runs on Preprod with test money before mainnet.
+2. **Testnet first:** the whole system runs on Preprod with testnet ADA before mainnet.
 3. **Independent audit:** an experienced Cardano auditor reviews the smart contracts and the off-chain boundaries. The auditor is booked during development, and the report is published with all critical and high findings fixed.
 4. **Guarded launch:** low deposit caps at mainnet launch, raised in steps as stability holds.
 5. **Bug bounty** from mainnet launch. **[TBD]**: size and platform.
@@ -612,9 +612,9 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **Non-custodial** | Users keep control of their funds; no company can take them |
 | **Post-quantum** | Cryptography designed to stay secure against quantum computers |
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
-| **Real money** | Real crypto on Cardano mainnet |
+| **Mainnet ADA** | ADA and tokens on Cardano mainnet |
 | **Real yield** | Rewards paid from a platform's actual revenue, as opposed to newly printed tokens |
-| **Test money** | Worthless testnet tokens used for development |
+| **Testnet ADA** | Worthless test ADA and tokens used for development |
 | **TVL** | Total Value Locked: the value held in a protocol |
 | **Unlock overhang** | Locked tokens due to be released soon, which can push the price down when they reach the market |
 

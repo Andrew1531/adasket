@@ -40,4 +40,4 @@ Later: milestone escrow and the ISPO option for Go Public (§8).
 ## Ground rules
 
 - Everything is open source.
-- No real money goes in before an independent audit is published.
+- No mainnet ADA or tokens go in before an independent audit is published.

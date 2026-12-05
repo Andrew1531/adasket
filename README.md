@@ -27,7 +27,7 @@ ADASKET is a crypto-only, non-custodial investment platform built directly on Ca
 - **Cardano Layer 1 only:** no sidechains, no bridges.
 - **Crypto only:** no fiat.
 - **Rules, not discretion:** index membership follows a published rulebook.
-- **Audit before real money:** no mainnet deposits until an independent audit is complete.
+- **Audit before mainnet ADA:** no mainnet deposits until an independent audit is complete.
 - **Wallet-only access:** no usernames, passwords or personal data. Your wallet is your account.
 - **Guaranteed exit:** withdrawals always work, even if the team or website goes offline.
 - **Sustainable:** a small protocol fee from day one, with no dependence on treasury votes.
@@ -54,7 +54,7 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 
 ## Contracts
 
-The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching, ADASKET's approval on every basket change, and withdrawals that never need approval) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. Nothing holds real money until an independent audit is published.
+The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching, ADASKET's approval on every basket change, and withdrawals that never need approval) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. No mainnet ADA or tokens go in until an independent audit is published.
 
 ## Open data
 
@@ -64,7 +64,7 @@ The [indexer](indexer) collects public data on Cardano projects every day and pu
 
 1. Whitepaper and index rulebook ← **we are here**
 2. Funding and company setup
-3. Testnet MVP (Aiken smart contracts, test money only)
+3. Testnet MVP (Aiken smart contracts, testnet ADA only)
 4. Independent security audit
 5. Guarded mainnet launch of the Cardano Top 5 Index
 6. Growth, then Phases 2–4

@@ -1,6 +1,6 @@
 # ADASKET contracts
 
-Aiken smart contracts for the Top 5 Index (whitepaper §5 and §9). **Testnet only: not audited, holds no real money.**
+Aiken smart contracts for the Top 5 Index (whitepaper §5 and §9). **Testnet only: not audited, holds no mainnet ADA or tokens.**
 
 ## Who controls what
 

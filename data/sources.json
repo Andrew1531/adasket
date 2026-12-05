@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-04T20:05:59.791Z",
+ "generatedAt": "2026-12-05T15:42:15.370Z",
  "sources": [
   {
    "id": "catalyst",
    "label": "Project Catalyst (via Catalyst Explorer)",
    "homepage": "https://www.catalystexplorer.com",
    "method": "Public REST API",
-   "state": "cached",
+   "state": "ok",
    "records": 9698,
-   "fetchedAt": "2026-12-04T20:04:42.446Z",
+   "fetchedAt": "2026-12-05T15:42:11.389Z",
    "error": null
   },
   {
@@ -16,9 +16,9 @@
    "label": "cardano.org Apps directory",
    "homepage": "https://cardano.org/apps",
    "method": "Open-source data files on GitHub (cardano-foundation/cardano-org)",
-   "state": "cached",
+   "state": "ok",
    "records": 108,
-   "fetchedAt": "2026-12-04T20:04:43.743Z",
+   "fetchedAt": "2026-12-05T15:42:12.628Z",
    "error": null
   },
   {
@@ -26,9 +26,9 @@
    "label": "ADAStack",
    "homepage": "https://adastack.io",
    "method": "Open-source data file on GitHub (adastackio/adastack.io)",
-   "state": "cached",
+   "state": "ok",
    "records": 693,
-   "fetchedAt": "2026-12-04T20:04:44.853Z",
+   "fetchedAt": "2026-12-05T15:42:13.663Z",
    "error": null
   },
   {
@@ -36,9 +36,9 @@
    "label": "Essential Cardano",
    "homepage": "https://github.com/IntersectMBO/essential-cardano",
    "method": "Open-source Markdown file on GitHub",
-   "state": "cached",
+   "state": "ok",
    "records": 290,
-   "fetchedAt": "2026-12-04T20:04:45.732Z",
+   "fetchedAt": "2026-12-05T15:42:14.666Z",
    "error": null
   },
   {
@@ -46,9 +46,9 @@
    "label": "DefiLlama",
    "homepage": "https://defillama.com/chain/Cardano",
    "method": "Free public API (api.llama.fi)",
-   "state": "cached",
+   "state": "ok",
    "records": 62,
-   "fetchedAt": "2026-12-04T20:04:46.205Z",
+   "fetchedAt": "2026-12-05T15:42:15.055Z",
    "error": null
   },
   {

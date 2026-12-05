@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:05:59.791Z",
+ "generatedAt": "2026-12-05T15:42:15.370Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Early Mainnet",
@@ -32,7 +32,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 5749949
+    "tvlUsd": 4993831
    },
    "builderScore": {
     "provisional": true,
@@ -119,7 +119,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2357981
+    "tvlUsd": 1963399
    },
    "builderScore": {
     "provisional": true,
@@ -401,7 +401,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 1324589
+    "tvlUsd": 1187038
    },
    "builderScore": {
     "provisional": true,
@@ -483,7 +483,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 373070
+    "tvlUsd": 341795
    },
    "builderScore": {
     "provisional": true,
@@ -646,7 +646,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 104250
+    "tvlUsd": 92733
    },
    "builderScore": {
     "provisional": true,
@@ -735,15 +735,15 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 74447
+    "tvlUsd": 64194
    },
    "builderScore": {
     "provisional": true,
-    "score": 74,
+    "score": 73,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 64,
+     "traction": 62,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -827,7 +827,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 10861604
+    "tvlUsd": 9871301
    },
    "builderScore": {
     "provisional": true,
@@ -918,7 +918,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 221617
+    "tvlUsd": 195522
    },
    "builderScore": {
     "provisional": true,
@@ -989,100 +989,6 @@
   },
   {
    "rankInStage": 13,
-   "id": "indigo",
-   "name": "Indigo",
-   "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
-   "category": "Lending",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://indigoprotocol.io/",
-    "github": "https://github.com/IndigoProtocol/indigo-upgrade-details-v2",
-    "twitter": "https://x.com/Indigo_protocol"
-   },
-   "metrics": {
-    "txCount30d": 2253,
-    "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
-    },
-    "tvlUsd": 2146856
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 67,
-    "coverage": 90,
-    "parts": {
-     "build": 23,
-     "traction": 88,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 7,
-     "funded": 7,
-     "completed": 5,
-     "requestedAda": 1400000,
-     "receivedAda": 876000,
-     "requestedUsd": 125000,
-     "receivedUsd": 111154,
-     "milestonesDone": 5,
-     "milestonesTotal": 22
-    },
-    "recentProposals": [
-     {
-      "title": "Indigo V3 – CNT-Backed Collateral for Indigo CDPs",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 550000,
-      "received": 60000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-v3-cnt-backed-collateral-for-indigo-cdps-f14"
-     },
-     {
-      "title": "Indigo Iris: DEX API & Indexer",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 200000,
-      "received": 200000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-iris-dex-api-indexer-f11"
-     },
-     {
-      "title": "Indigo Protocol V2 Audit",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 450000,
-      "received": 450000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-protocol-v2-audit-f11"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 14,
    "id": "sundaeswap",
    "name": "SundaeSwap",
    "description": "Native, scalable Cardano AMM DEX with automated liquidity provision, yield farming, and an order-book overlay built on Plutus.",
@@ -1101,7 +1007,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 3149892
+    "tvlUsd": 3131088
    },
    "builderScore": {
     "provisional": true,
@@ -1165,7 +1071,7 @@
    ]
   },
   {
-   "rankInStage": 15,
+   "rankInStage": 14,
    "id": "clarity-protocol",
    "name": "Clarity Protocol",
    "description": "Community governance and management toolkit usable by any Cardano project. Provides proposal flows, voting, treasury controls, and member registries.",
@@ -1179,7 +1085,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 244596
+    "tvlUsd": 209315
    },
    "builderScore": {
     "provisional": true,
@@ -1257,6 +1163,100 @@
    ]
   },
   {
+   "rankInStage": 15,
+   "id": "indigo",
+   "name": "Indigo",
+   "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
+   "category": "Lending",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://indigoprotocol.io/",
+    "github": "https://github.com/IndigoProtocol/indigo-upgrade-details-v2",
+    "twitter": "https://x.com/Indigo_protocol"
+   },
+   "metrics": {
+    "txCount30d": 2253,
+    "txWindow": {
+     "start": "2026-10-31T21:44:54",
+     "end": "2026-11-30T21:44:39"
+    },
+    "tvlUsd": 1713192
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 66,
+    "coverage": 90,
+    "parts": {
+     "build": 23,
+     "traction": 86,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 7,
+     "funded": 7,
+     "completed": 5,
+     "requestedAda": 1400000,
+     "receivedAda": 876000,
+     "requestedUsd": 125000,
+     "receivedUsd": 111154,
+     "milestonesDone": 5,
+     "milestonesTotal": 22
+    },
+    "recentProposals": [
+     {
+      "title": "Indigo V3 – CNT-Backed Collateral for Indigo CDPs",
+      "fund": "Fund 14",
+      "status": "in_progress",
+      "requested": 550000,
+      "received": 60000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-v3-cnt-backed-collateral-for-indigo-cdps-f14"
+     },
+     {
+      "title": "Indigo Iris: DEX API & Indexer",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 200000,
+      "received": 200000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-iris-dex-api-indexer-f11"
+     },
+     {
+      "title": "Indigo Protocol V2 Audit",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 450000,
+      "received": 450000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-protocol-v2-audit-f11"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
    "rankInStage": 16,
    "id": "wingriders",
    "name": "WingRiders",
@@ -1276,7 +1276,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 664161
+    "tvlUsd": 588206
    },
    "builderScore": {
     "provisional": true,
@@ -1361,7 +1361,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 180135
+    "tvlUsd": 166852
    },
    "builderScore": {
     "provisional": true,
@@ -1513,7 +1513,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 1927852
+    "tvlUsd": 1788867
    },
    "builderScore": {
     "provisional": true,
@@ -1521,7 +1521,7 @@
     "coverage": 90,
     "parts": {
      "build": 17,
-     "traction": 86,
+     "traction": 88,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -2170,7 +2170,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 742
+    "tvlUsd": 637
    },
    "builderScore": {
     "provisional": true,
@@ -2600,7 +2600,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 2970
+    "tvlUsd": 2748
    },
    "builderScore": {
     "provisional": true,
@@ -2686,7 +2686,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4760
+    "tvlUsd": 4512
    },
    "builderScore": {
     "provisional": true,
@@ -2861,7 +2861,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 2277
+    "tvlUsd": 1664
    },
    "builderScore": {
     "provisional": true,
@@ -2944,7 +2944,7 @@
     "twitter": "https://x.com/MAYZProtocol"
    },
    "metrics": {
-    "tvlUsd": 6
+    "tvlUsd": 5
    },
    "builderScore": {
     "provisional": true,
@@ -3643,7 +3643,7 @@
      "start": "2026-10-31T21:44:54",
      "end": "2026-11-30T21:44:39"
     },
-    "tvlUsd": 365849
+    "tvlUsd": 327089
    },
    "builderScore": {
     "provisional": true,
@@ -3719,7 +3719,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 35823
+    "tvlUsd": 30085
    },
    "builderScore": {
     "provisional": true,

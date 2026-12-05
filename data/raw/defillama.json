@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-04T20:04:46.205Z",
+ "fetchedAt": "2026-12-05T15:42:15.055Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7500868
+    "tvlUsd": 6814575
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 86849
+    "tvlUsd": 84082
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 40
+    "tvlUsd": 36
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10861604
+    "tvlUsd": 9871301
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5749949
+    "tvlUsd": 4993831
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4325565
+    "tvlUsd": 4089090
    }
   },
   {
@@ -149,22 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 640167
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Strike Finance Perpetuals",
-   "website": "https://www.strikefinance.org/",
-   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
-   "category": "Derivatives",
-   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
-   "github": null,
-   "twitter": "https://x.com/strikeperps",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1496450
+    "tvlUsd": 575780
    }
   },
   {
@@ -179,7 +164,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3149892
+    "tvlUsd": 3131088
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Strike Finance Perpetuals",
+   "website": "https://www.strikefinance.org/",
+   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
+   "category": "Derivatives",
+   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
+   "github": null,
+   "twitter": "https://x.com/strikeperps",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1485593
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3091079
+    "tvlUsd": 2925365
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2823264
+    "tvlUsd": 2499797
    }
   },
   {
@@ -224,22 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2357981
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Indigo",
-   "website": "https://app.indigoprotocol.io/",
-   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
-   "category": "CDP",
-   "url": "https://defillama.com/protocol/indigo",
-   "github": "https://github.com/IndigoProtocol",
-   "twitter": "https://x.com/Indigo_protocol",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2146856
+    "tvlUsd": 1963399
    }
   },
   {
@@ -254,7 +239,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1927852
+    "tvlUsd": 1788867
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Indigo",
+   "website": "https://app.indigoprotocol.io/",
+   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
+   "category": "CDP",
+   "url": "https://defillama.com/protocol/indigo",
+   "github": "https://github.com/IndigoProtocol",
+   "twitter": "https://x.com/Indigo_protocol",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1713192
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1324589
+    "tvlUsd": 1187038
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 180135
+    "tvlUsd": 166852
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 664161
+    "tvlUsd": 588206
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 373070
+    "tvlUsd": 341795
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 365849
+    "tvlUsd": 327089
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 329367
+    "tvlUsd": 293101
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 73100
+    "tvlUsd": 69443
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 244596
+    "tvlUsd": 209315
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 221617
+    "tvlUsd": 195522
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 104250
+    "tvlUsd": 92733
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 92915
+    "tvlUsd": 82169
    }
   },
   {
@@ -449,7 +449,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 74447
+    "tvlUsd": 64194
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 36448
+    "tvlUsd": 31825
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 35823
+    "tvlUsd": 30085
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 29251
+    "tvlUsd": 25678
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 22718
+    "tvlUsd": 19326
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 20846
+    "tvlUsd": 18258
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10094
+    "tvlUsd": 8892
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5405
+    "tvlUsd": 4645
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4760
+    "tvlUsd": 4512
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2970
+    "tvlUsd": 2748
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2277
+    "tvlUsd": 1664
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1319
+    "tvlUsd": 1152
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 880
+    "tvlUsd": 752
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 742
+    "tvlUsd": 637
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 206
+    "tvlUsd": 177
    }
   },
   {
@@ -674,7 +674,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 6
+    "tvlUsd": 5
    }
   },
   {

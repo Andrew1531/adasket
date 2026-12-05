@@ -10,7 +10,7 @@ ADASKET, The Cardano Market, is a non-custodial platform on Cardano mainnet:
 2. **Builder Scoreboard:** every project that applies for community funding, ranked on what it ships. Price never counts.
 3. **Go Public (later):** the community funds builders directly through milestone escrow.
 
-The [whitepaper](../WHITEPAPER.md) (draft v0.7) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are being built now.**
+The [whitepaper](../WHITEPAPER.md) (draft v0.8) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are being built now.**
 
 ## Testnet MVP on Preprod
 

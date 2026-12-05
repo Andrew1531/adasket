@@ -1,5 +1,6 @@
 // ADASKET · The Cardano Market · https://adasket.net
 // Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// SPDX-License-Identifier: Apache-2.0
 // cardano.org/apps: the official community portal's curated list of apps running on
 // mainnet, read straight from its open-source repo (Apache-2.0), plus the 30-day
 // on-chain transaction counts the portal publishes alongside it.

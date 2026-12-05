@@ -6,10 +6,10 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.7, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13)
+> **Status:** Draft v0.8, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence)
 > **Network:** Cardano mainnet (Layer 1)
-> **License:** to be published before any real money is used (open source; Apache-2.0 or MIT, see Section 17)
+> **License:** Apache-2.0 (open source). See LICENSE and NOTICE in the repository.
 > **Website:** [adasket.net](https://adasket.net)
 > **Official X account:** [@adasket_](https://x.com/adasket_)
 
@@ -126,7 +126,7 @@ All four phases run on the same core technology: a non-custodial vault that hold
 ### 5.1 How it works (plain English)
 
 1. A user deposits ADA (or, later, any token in the index).
-2. They receive **index tokens** representing their share of the basket.
+2. They receive **ADASKET5 receipt tokens** representing their share of the basket. A receipt is proof of ownership, like a claim ticket; it is not a coin ADASKET promotes.
 3. The vault holds the five index tokens in set proportions, plus ADA.
 4. The vault's ADA is delegated to stake pools, earning staking rewards.
 5. The basket is rebalanced on a fixed schedule according to the rulebook.
@@ -372,9 +372,9 @@ Phase 4 launches only once the legal structure in the platform's chosen jurisdic
 
 - **Language:** Aiken, the most widely used Cardano smart-contract language [8].
 - **Model:** Cardano's eUTXO model. Contract state lives in discrete UTxOs, not global account balances.
-- **Share tokens:** CIP-0113 programmable tokens, so transfer rules (lock-ups or allowlists, if ever needed) are enforced at the ledger level. **[TBD]**: confirm CIP-0113 readiness at build time.
+- **Receipt tokens (ADASKET5):** each holder's share of a vault is recorded as a receipt token in their own wallet. Receipts are created only when ADA enters a vault and destroyed when it leaves, always at the vault's fair value, so the number of receipts always matches what the vault holds. A holder can redeem at any time, or sell the receipt on a DEX. Testnet milestone 1 uses a plain Cardano native token; CIP-0113 programmable tokens remain an option if transfer rules are ever needed.
 - **Metadata:** CIP-68 for on-chain NAV and vault metadata.
-- **Concurrency:** many users acting at once is handled with a **request-and-batch** pattern (users submit requests, batchers settle them in groups) and, if needed, **multiple vault shards**.
+- **Concurrency:** many users acting at once is handled with a **request-and-batch** pattern (users submit requests, batchers settle them in groups) and **several vaults running side by side**, each holding the same basket. A withdrawal normally settles in the next block (about 20 seconds to a minute); on the busiest days, queued withdrawals are grouped so the wait stays within minutes. One set of rebalancing trades serves every holder, which keeps fees and price impact low.
 
 ### 9.2 Off-chain
 
@@ -461,7 +461,7 @@ Sustainability is a design requirement, not an afterthought.
 | Go Public success fee | **[TBD]** | Charged only on funds actually released to builders |
 
 - Part of the fee may be collected in stablecoins, so platform operations don't depend on ADA's price. **[TBD]**
-- The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need.
+- The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need. The ADASKET5 receipt (Section 9.1) is not a platform token: it only records a holder's share of a vault, is created and destroyed at the vault's fair value, and earns ADASKET nothing.
 - Funding sources: a modest, milestone-based Catalyst proposal, plus at least one non-treasury source, plus protocol fees from launch.
 
 ### 11.1 Other income (draft)
@@ -584,8 +584,6 @@ Feedback is especially welcome on these:
 10. Builder Score weights, penalties and anti-gaming filters
 11. A separate score for mature, live projects, including the Value Accrual pillar
 12. Which platforms should be on the first Index shortlist (Section 5.3.6)
-13. How holders' shares are recorded: a receipt token for each holder's share of a shared vault (cheapest to run; a receipt, not a platform token to trade), or a separate position per holder with no token (simpler to explain, higher fees)
-14. Open-source licence for the code: Apache-2.0 or MIT
 
 Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/adasket_).
 
@@ -609,7 +607,8 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **In-kind** | Paid or withdrawn as the actual tokens, not converted into ADA |
 | **ISPO** | Initial Stake Pool Offering: funding a project with staking rewards |
 | **Multisig** | A wallet or rule that needs several keys to sign, for example 3 of 5 |
-| **NAV** | Net Asset Value: the value of one index token |
+| **NAV** | Net Asset Value: the value of one ADASKET5 receipt |
+| **Receipt token** | A token that records your share of a vault, like a claim ticket; ADASKET5 for the Top 5 Index |
 | **Non-custodial** | Users keep control of their funds; no company can take them |
 | **Post-quantum** | Cryptography designed to stay secure against quantum computers |
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
@@ -641,6 +640,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 
 ---
 
-*ADASKET Whitepaper. Draft v0.7. Subject to change.*
+*ADASKET Whitepaper. Draft v0.8. Subject to change.*
 
 *Official channels: Website [adasket.net](https://adasket.net) · X [@adasket_](https://x.com/adasket_) · GitHub [Andrew1531/adasket](https://github.com/Andrew1531/adasket). Anything claiming to be ADASKET elsewhere is not official.*

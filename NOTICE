@@ -1,11 +1,14 @@
 ADASKET · The Cardano Market
 https://adasket.net · hello@adasket.net · https://x.com/adasket_
 
-Copyright (c) 2026 ADASKET.
+Copyright 2026 ADASKET.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Anyone who
+redistributes this code, changed or unchanged, must keep this NOTICE file.
 
 This repository contains the ADASKET whitepaper, website, open-data indexer
-and smart contracts. The open-source licence will be published here before
-the code is used with real money.
+and smart contracts. The contracts are unaudited and for testnet use only
+until an independent audit is published.
 
 Project data in data/ is collected from public sources, each credited in
 data/sources.json and in whitepaper section 9.5.

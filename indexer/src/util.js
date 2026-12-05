@@ -1,5 +1,6 @@
 // ADASKET · The Cardano Market · https://adasket.net
 // Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// SPDX-License-Identifier: Apache-2.0
 // Small helpers shared by every source adapter.
 
 // Hosts where each subdomain belongs to a different owner, so the full host is the identity.

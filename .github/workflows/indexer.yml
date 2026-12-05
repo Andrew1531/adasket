@@ -1,4 +1,5 @@
 # ADASKET · The Cardano Market · https://adasket.net
+# Copyright (c) 2026 ADASKET. SPDX-License-Identifier: Apache-2.0
 name: Indexer
 
 on:

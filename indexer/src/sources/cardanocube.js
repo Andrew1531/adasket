@@ -1,5 +1,6 @@
 // ADASKET · The Cardano Market · https://adasket.net
 // Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// SPDX-License-Identifier: Apache-2.0
 // CardanoCube: the largest visual directory (650+ projects, plus a "Graveyard" of
 // discontinued ones). No public API, so we read its public project pages politely.
 // Before relying on this in production, ask the CardanoCube team for permission or a

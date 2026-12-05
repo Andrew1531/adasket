@@ -1,5 +1,6 @@
 // ADASKET · The Cardano Market · https://adasket.net
 // Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// SPDX-License-Identifier: Apache-2.0
 // Polite HTTP client: one queue per host, a delay between requests, retries with
 // back-off, a clear User-Agent, and robots.txt rules for every HTML page we read.
 

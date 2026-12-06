@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:42:30.004Z",
+ "generatedAt": "2026-12-06T15:47:02.974Z",
  "disclaimer": "Draft data screen following whitepaper section 5.3. Not a recommendation.",
  "params": {
   "minAgeMonths": 12,
@@ -27,8 +27,8 @@
   {
    "id": "minswap",
    "name": "Minswap",
-   "freeFloatUsd": 3559968.4077475,
-   "fdvUsd": 10307500,
+   "freeFloatUsd": 3823266.19243305,
+   "fdvUsd": 11069850,
    "floatToFdv": 0.345376513,
    "rules": {
     "1": null,
@@ -66,19 +66,19 @@
     ]
    },
    "symbol": "MIN",
-   "priceUsd": 0.0020615,
+   "priceUsd": 0.00221397,
    "tx30d": 159139,
-   "tvlUsd": 9871301,
-   "holdersRevenue90dUsd": 105764,
+   "tvlUsd": 10195279,
+   "holdersRevenue90dUsd": 105598,
    "newTokens90d": null,
    "sources": {}
   },
   {
    "id": "liqwid",
    "name": "Liqwid",
-   "freeFloatUsd": 1963866.4755621203,
-   "fdvUsd": 2029523.9999999998,
-   "floatToFdv": 0.9676488061053333,
+   "freeFloatUsd": 2137587.4980734047,
+   "fdvUsd": 2209053,
+   "floatToFdv": 0.9676488061053332,
    "rules": {
     "1": null,
     "2": true,
@@ -109,15 +109,15 @@
      "holderShare": 1
     },
     "cap": 0.3,
-    "floatToFdv": 0.9676488061053333,
+    "floatToFdv": 0.9676488061053332,
     "missing": [
      "realYield"
     ]
    },
    "symbol": "LQ",
-   "priceUsd": 0.096644,
+   "priceUsd": 0.105193,
    "tx30d": 3584,
-   "tvlUsd": 4993831,
+   "tvlUsd": 5103585,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -126,7 +126,7 @@
    "id": "sundaeswap",
    "name": "SundaeSwap",
    "freeFloatUsd": 0,
-   "fdvUsd": 980860.0000000001,
+   "fdvUsd": 1102520,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -164,18 +164,18 @@
     ]
    },
    "symbol": "SUNDAE",
-   "priceUsd": 0.00049043,
+   "priceUsd": 0.00055126,
    "tx30d": 30655,
-   "tvlUsd": 3131088,
-   "holdersRevenue90dUsd": 1369.6299999999992,
+   "tvlUsd": 3127500,
+   "holdersRevenue90dUsd": 1420.3799999999992,
    "newTokens90d": null,
    "sources": {}
   },
   {
    "id": "indigo",
    "name": "Indigo",
-   "freeFloatUsd": 1501152.7,
-   "fdvUsd": 2569210,
+   "freeFloatUsd": 1679967.5,
+   "fdvUsd": 2875250,
    "floatToFdv": 0.5842857142857143,
    "rules": {
     "1": null,
@@ -213,9 +213,9 @@
     ]
    },
    "symbol": "INDY",
-   "priceUsd": 0.073406,
+   "priceUsd": 0.08215,
    "tx30d": 2253,
-   "tvlUsd": 1713192,
+   "tvlUsd": 1710766,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -223,8 +223,8 @@
   {
    "id": "wingriders",
    "name": "WingRiders",
-   "freeFloatUsd": 176477.61773078796,
-   "fdvUsd": 182527,
+   "freeFloatUsd": 178720.72737010394,
+   "fdvUsd": 184847,
    "floatToFdv": 0.96685760315344,
    "rules": {
     "1": null,
@@ -263,9 +263,9 @@
     ]
    },
    "symbol": "WRT",
-   "priceUsd": 0.00182527,
+   "priceUsd": 0.00184847,
    "tx30d": 20317,
-   "tvlUsd": 588206,
+   "tvlUsd": 621099,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -316,7 +316,7 @@
    "symbol": null,
    "priceUsd": null,
    "tx30d": 12623,
-   "tvlUsd": 1187038,
+   "tvlUsd": 1227550,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -368,7 +368,7 @@
    "symbol": null,
    "priceUsd": null,
    "tx30d": 36552,
-   "tvlUsd": 4089090,
+   "tvlUsd": 4190515,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -376,9 +376,9 @@
   {
    "id": "surf-lending",
    "name": "Surf Lending",
-   "freeFloatUsd": 803073.83861661,
-   "fdvUsd": 1003842.75,
-   "floatToFdv": 0.79999964,
+   "freeFloatUsd": 884145.4021343901,
+   "fdvUsd": 1105182.25,
+   "floatToFdv": 0.7999996400000001,
    "rules": {
     "1": null,
     "2": true,
@@ -410,16 +410,16 @@
      "holderShare": 1
     },
     "cap": 0.3,
-    "floatToFdv": 0.79999964,
+    "floatToFdv": 0.7999996400000001,
     "missing": [
      "realYield",
      "holderShare"
     ]
    },
    "symbol": "SURF",
-   "priceUsd": 0.04015371,
+   "priceUsd": 0.04420729,
    "tx30d": null,
-   "tvlUsd": 1963399,
+   "tvlUsd": 2204819,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -428,7 +428,7 @@
    "id": "fluidtokens",
    "name": "FluidTokens",
    "freeFloatUsd": 0,
-   "fdvUsd": 1887043.9999999998,
+   "fdvUsd": 2080191,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -466,9 +466,9 @@
     ]
    },
    "symbol": "FLDT",
-   "priceUsd": 0.01887044,
+   "priceUsd": 0.02080191,
    "tx30d": 1453,
-   "tvlUsd": 1788867,
+   "tvlUsd": 1985038,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -476,9 +476,9 @@
   {
    "id": "strike-finance",
    "name": "Strike Finance",
-   "freeFloatUsd": 6449814,
-   "fdvUsd": 8958075,
-   "floatToFdv": 0.72,
+   "freeFloatUsd": 7268561.999999999,
+   "fdvUsd": 10095225,
+   "floatToFdv": 0.7199999999999999,
    "rules": {
     "1": null,
     "2": true,
@@ -509,16 +509,16 @@
      "holderShare": 1.1
     },
     "cap": 0.3,
-    "floatToFdv": 0.72,
+    "floatToFdv": 0.7199999999999999,
     "missing": [
      "realYield"
     ]
    },
    "symbol": "STRIKE",
-   "priceUsd": 0.358323,
+   "priceUsd": 0.403809,
    "tx30d": 8,
-   "tvlUsd": 1485593,
-   "holdersRevenue90dUsd": 256302,
+   "tvlUsd": 1448606,
+   "holdersRevenue90dUsd": 257541,
    "newTokens90d": null,
    "sources": {}
   },
@@ -567,7 +567,7 @@
    "symbol": "VYFI",
    "priceUsd": 0.00245334,
    "tx30d": 4644,
-   "tvlUsd": 341795,
+   "tvlUsd": 356188,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -576,7 +576,7 @@
    "id": "cswap",
    "name": "CSWAP",
    "freeFloatUsd": 0,
-   "fdvUsd": 352500.00000000006,
+   "fdvUsd": 390775,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -616,7 +616,7 @@
     ]
    },
    "symbol": "CSWAP",
-   "priceUsd": 0.000141,
+   "priceUsd": 0.00015631,
    "tx30d": null,
    "tvlUsd": null,
    "holdersRevenue90dUsd": null,
@@ -668,7 +668,7 @@
     ]
    },
    "symbol": "HUNT",
-   "priceUsd": 0.0020749,
+   "priceUsd": 0.00206894,
    "tx30d": 1190,
    "tvlUsd": null,
    "holdersRevenue90dUsd": null,

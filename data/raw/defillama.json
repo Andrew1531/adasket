@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-05T15:42:15.055Z",
+ "fetchedAt": "2026-12-06T15:46:48.030Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 6814575
+    "tvlUsd": 7241018
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 84082
+    "tvlUsd": 89399
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 36
+    "tvlUsd": 37
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9871301
+    "tvlUsd": 10195279
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4993831
+    "tvlUsd": 5103585
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4089090
+    "tvlUsd": 4190515
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 575780
+    "tvlUsd": 586472
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3131088
+    "tvlUsd": 3127500
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1485593
+    "tvlUsd": 1448606
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2925365
+    "tvlUsd": 2973503
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2499797
+    "tvlUsd": 2628534
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1963399
+    "tvlUsd": 2204819
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1788867
+    "tvlUsd": 1985038
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1713192
+    "tvlUsd": 1710766
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1187038
+    "tvlUsd": 1227550
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 166852
+    "tvlUsd": 170396
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 588206
+    "tvlUsd": 621099
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 341795
+    "tvlUsd": 356188
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 327089
+    "tvlUsd": 344762
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 293101
+    "tvlUsd": 309342
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 69443
+    "tvlUsd": 78610
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 209315
+    "tvlUsd": 227350
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 195522
+    "tvlUsd": 192567
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 92733
+    "tvlUsd": 95297
    }
   },
   {
@@ -419,7 +419,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 82169
+    "tvlUsd": 84501
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com",
+   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/muesliswap",
+   "github": "https://github.com/MuesliSwapTeam",
+   "twitter": "https://x.com/MuesliSwapTeam",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 69503
    }
   },
   {
@@ -439,21 +454,6 @@
   },
   {
    "source": "defillama",
-   "name": "MuesliSwap",
-   "website": "https://muesliswap.com",
-   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/muesliswap",
-   "github": "https://github.com/MuesliSwapTeam",
-   "twitter": "https://x.com/MuesliSwapTeam",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 64194
-   }
-  },
-  {
-   "source": "defillama",
    "name": "Yamfore",
    "website": "https://www.yamfore.com",
    "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 31825
+    "tvlUsd": 33305
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 30085
+    "tvlUsd": 32533
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 25678
+    "tvlUsd": 26590
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 19326
+    "tvlUsd": 20786
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18258
+    "tvlUsd": 19201
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 8892
+    "tvlUsd": 9283
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4645
+    "tvlUsd": 4967
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4512
+    "tvlUsd": 4707
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2748
+    "tvlUsd": 2980
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1664
+    "tvlUsd": 1784
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1152
+    "tvlUsd": 1225
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 752
+    "tvlUsd": 804
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 637
+    "tvlUsd": 686
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 177
+    "tvlUsd": 194
    }
   },
   {

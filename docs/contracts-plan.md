@@ -31,8 +31,8 @@ Later: milestone escrow and the ISPO option for Go Public (§8).
 | # | Milestone | Status |
 |---|---|---|
 | 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, ADASKET multisig approval, tests | Done (32 tests passing) |
-| 2 | Basket assets in the vault: in-kind deposits and redemptions, weight limits, approved-token list with a 7-day delay, service fee (0.25%/yr, capped at 0.50% in the contract) | Next |
-| 3 | Price safety: DEX + oracle prices, automatic pause | |
+| 2 | Basket assets in the vault: in-kind deposits and redemptions, approved-token list with a 7-day delay, service fee (0.25%/yr, capped at 0.50% in the contract) | Done (56 tests passing) |
+| 3 | Price safety: DEX + oracle prices, automatic pause, rebalancing trades with weight limits (these need prices) | Next |
 | 4 | Staking: vault ADA delegated to independent pools, rewards counted in the share price | |
 | 5 | Off-chain code (Lucid Evolution or MeshJS), batcher bot, Preprod deployment | |
 | 6 | Independent audit, then mainnet | |

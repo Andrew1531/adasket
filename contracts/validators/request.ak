@@ -6,14 +6,15 @@
 //// (batching) instead of all fighting over the single vault UTxO.
 ////
 //// - Fill: anyone (a batcher) may fill a request, but only in a transaction that also
-////   spends the vault, and only by paying the owner at least `min_out`. The payment
+////   spends the vault, and only by paying the owner at least `min_out`, plus at least
+////   `min_tokens` of each basket token (a redemption pays out in kind). The payment
 ////   carries the request's own reference as its datum, so one payment can never count
 ////   for two requests.
 //// - Cancel: the owner can always take the request back, with no one's permission.
 
 use adasket/types.{
-  Cancel, Deposit, Fill, Redeem, RequestDatum, RequestRedeemer, share_name,
-  vault_name,
+  Amount, Cancel, Deposit, Fill, Redeem, RequestDatum, RequestRedeemer,
+  share_name, vault_name,
 }
 use aiken/collection/list
 use cardano/address.{Script, VerificationKey}
@@ -29,7 +30,7 @@ validator request(vault_policy: PolicyId) {
     own_ref: OutputReference,
     self: Transaction,
   ) {
-    expect Some(RequestDatum { owner, kind, min_out }) = datum
+    expect Some(RequestDatum { owner, kind, min_out, min_tokens }) = datum
     when redeemer is {
       Cancel -> list.has(self.extra_signatories, owner)
       Fill -> {
@@ -56,6 +57,12 @@ validator request(vault_policy: PolicyId) {
                   assets.quantity_of(o.value, vault_policy, share_name) >= min_out
                 Redeem -> assets.lovelace_of(o.value) >= min_out
               },
+              list.all(
+                min_tokens,
+                fn(m) {
+                  assets.quantity_of(o.value, m.policy_id, m.asset_name) >= m.quantity
+                },
+              ),
             }
           },
         )
@@ -103,7 +110,9 @@ fn pay_owner(shares: Int, lovelace: Int, tag: OutputReference) -> Output {
 }
 
 fn deposit_datum(min_out: Int) -> Option<RequestDatum> {
-  Some(RequestDatum { owner: owner_key, kind: Deposit, min_out })
+  Some(
+    RequestDatum { owner: owner_key, kind: Deposit, min_out, min_tokens: [] },
+  )
 }
 
 test owner_can_cancel() {
@@ -156,17 +165,38 @@ test one_payment_cannot_fill_two_requests() fail {
   request.spend(policy, deposit_datum(50_000_000), Fill, req_ref, tx)
 }
 
-test fill_redeem_ok() {
-  let tx = Transaction {
+const min_policy: PolicyId =
+  #"00000000000000000000000000000000000000000000000000000002"
+
+fn redeem_datum() -> Option<RequestDatum> {
+  Some(
+    RequestDatum {
+      owner: owner_key,
+      kind: Redeem,
+      min_out: 40_000_000,
+      min_tokens: [
+        Amount { policy_id: min_policy, asset_name: "MIN", quantity: 400 },
+      ],
+    },
+  )
+}
+
+fn redeem_tx(min: Int) -> Transaction {
+  let o = pay_owner(0, 40_000_000, req_ref)
+  Transaction {
     ..transaction.placeholder,
     inputs: [vault_input()],
-    outputs: [pay_owner(0, 40_000_000, req_ref)],
+    outputs: [
+      Output { ..o, value: assets.add(o.value, min_policy, "MIN", min) },
+    ],
   }
-  request.spend(
-    policy,
-    Some(RequestDatum { owner: owner_key, kind: Redeem, min_out: 40_000_000 }),
-    Fill,
-    req_ref,
-    tx,
-  )
+}
+
+test fill_redeem_in_kind_ok() {
+  request.spend(policy, redeem_datum(), Fill, req_ref, redeem_tx(400))
+}
+
+test batcher_cannot_keep_the_tokens() fail {
+  // The owner gets the ADA but the batcher keeps some MIN.
+  request.spend(policy, redeem_datum(), Fill, req_ref, redeem_tx(399))
 }

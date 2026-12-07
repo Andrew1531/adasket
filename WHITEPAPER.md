@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.8, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence)
+> **Status:** Draft v0.9, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12)
 > **Network:** Cardano mainnet (Layer 1)
 > **License:** Apache-2.0 (open source). See LICENSE and NOTICE in the repository.
 > **Website:** [adasket.net](https://adasket.net)
@@ -155,10 +155,14 @@ The Index holds **working Cardano platforms with real utility**, through their t
 | 7 | **Liquidity** | 30-day average daily DEX volume of at least **₳50,000**, and a ₳10,000 trade moves the price by **2% or less** |
 | 8 | **Insider transparency** | Team and treasury wallets are disclosed, and team/investor tokens follow a public vesting schedule, enforced on-chain where possible |
 | 9 | **No unlock cliff ahead** | Scheduled unlocks over the next 90 days are below **5%** of circulating supply |
+| 10 | **Token track record** | The token itself has traded on Cardano DEXes for at least **12 months**, so its price history, holder base and unlocks can be judged. A young token from an older platform waits. |
+| 11 | **No conflict of interest** | No token issued, advised or materially held by ADASKET's founders, team or multisig signers, or by a project they are part of. These tokens are never eligible, whatever their data shows. Signers disclose their holdings. |
 
 Among the platforms that pass every rule, the five with the highest **free-float market value** (circulating supply × price) are selected. A newcomer replaces a current member only if its free-float value is at least **20% higher**, so the Index doesn't churn on small moves.
 
 Stablecoins are held separately as a defensive reserve, not as Index members.
+
+**Approved-token list.** The vault contract only accepts tokens on an on-chain approved list. Adding or removing a token needs ADASKET's multisig and takes effect only after a **7-day delay**, published on GitHub and the official channels, so holders can review the change and withdraw first if they disagree. Withdrawals are never affected by the list.
 
 #### 5.3.2 Token health checks (weighting)
 
@@ -194,7 +198,7 @@ All of these are read from public on-chain data and published with each rebalanc
 
 #### 5.3.6 Choosing the first five
 
-The first members will be selected in public. ADASKET's indexer (Section 9.5) screens every Cardano platform against rules 1, 2 and 7 automatically. The shortlist is posted on GitHub for the community to check the remaining rules, such as audits, utility and vesting, before the Preprod test Index is built. The shortlist is a data screen, not a recommendation.
+The first members will be selected in public. ADASKET's indexer (Section 9.5) screens every Cardano platform against rules 1, 2, 7 and 10 automatically. The shortlist is posted on GitHub for the community to check the remaining rules, such as audits, utility and vesting, before the Preprod test Index is built. The shortlist is a data screen, not a recommendation.
 
 ### 5.4 Pricing and NAV
 
@@ -456,10 +460,14 @@ Sustainability is a design requirement, not an afterthought.
 
 | Fee | Draft | Notes |
 |---|---|---|
-| Index management fee | **[TBD]**, e.g. 0.5–1% per year | Accrued on-chain from vault assets |
-| Deposit and withdrawal fee | **[TBD]**, possibly 0% | |
+| Index service fee | **0.25% per year** | Taken from the vault a little at a time, on-chain. The contract caps it at **0.50% per year**; no signature can raise it above that. |
+| Deposit and withdrawal fee | **0%** | Joining and leaving are free (Section 11.2) |
 | Go Public success fee | **[TBD]** | Charged only on funds actually released to builders |
 
+- **Where the fee goes:** to one public ADASKET treasury address, so anyone can see on-chain how much has been collected.
+- **What it pays for:** audits, servers, the batcher, data and development. A yearly public report shows income and spending.
+- **For scale:** with ₳1 million in the Index, 0.25% is about ₳2,500 a year; with ₳10 million, about ₳25,000.
+- **Changes:** the fee can only change within the cap, with ADASKET's multisig, and after a 7-day on-chain delay (Section 12).
 - Part of the fee may be collected in stablecoins, so platform operations don't depend on ADA's price. **[TBD]**
 - The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need. The ADASKET5 receipt (Section 9.1) is not a platform token: it only records a holder's share of a vault, is created and destroyed at the vault's fair value, and earns ADASKET nothing.
 - Funding sources: a modest, milestone-based Catalyst proposal, plus at least one non-treasury source, plus protocol fees from launch.
@@ -484,7 +492,7 @@ Making money is what keeps the platform running. Free shared infrastructure with
 4. **Leaving stays free or close to free.** No fee is designed to keep users from withdrawing. Withdrawing in kind is always available (Section 9.3).
 5. **Our own stake pool is capped and disclosed.** ADASKET never moves all of the Index's stake to its own pool. The share and the rewards it earns are public.
 6. **No platform token to pump.** ADASKET earns in ADA or stablecoins, not by selling a token of its own. This keeps "price is never part of the score" credible.
-7. **Fee changes are announced in advance.** Any change to a fee is published on GitHub and the official channels before it takes effect, and never applies to funds already in escrow.
+7. **Fee changes are announced in advance.** Any change to a fee is published on GitHub and the official channels, takes effect only after a 7-day on-chain delay, can never exceed the cap set in the contract, and never applies to funds already in escrow.
 
 ---
 
@@ -493,7 +501,7 @@ Making money is what keeps the platform running. Free shared infrastructure with
 Draft direction (the control model is built into the testnet contracts):
 
 - **ADASKET's keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed. The contracts check these signatures on-chain.
-- **Timelock:** any parameter change takes effect only after a public delay, so users can exit first.
+- **Timelock:** any parameter change takes effect only after a public delay, so users can exit first. Draft: **7 days** for the service fee and the approved-token list, enforced by the contract.
 - **What needs ADASKET's approval:** creating a vault, every deposit, every rebalance trade, changes to the basket and its weights, stake pool choices, deposit caps, pausing deposits and rebalancing, and changes to ADASKET's own signing keys. Nothing in a basket moves without it.
 - **What ADASKET can never do:** take a holder's share, move ADA out of a vault without burning matching shares, or block or delay a withdrawal. Withdrawals need no one's approval, so they keep working even if ADASKET is offline.
 - **Long term:** move index decisions toward published rules and community oversight.
@@ -578,12 +586,13 @@ Feedback is especially welcome on these:
 4. Rebalancing frequency (draft: weights every 6 epochs, members every 18 epochs)
 5. Stake pool selection policy
 6. Milestone verification model for Go Public
-7. Fee levels and the stablecoin share of fees
+7. The service fee (draft: 0.25% per year, capped at 0.50%) and the stablecoin share of fees
 8. Governance structure and multisig signers
 9. Choice of risk-rating provider for the Marketplace
 10. Builder Score weights, penalties and anti-gaming filters
 11. A separate score for mature, live projects, including the Value Accrual pillar
 12. Which platforms should be on the first Index shortlist (Section 5.3.6)
+13. The token track record length (draft: 12 months) and the 7-day delay for approved-token list changes
 
 Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/adasket_).
 
@@ -594,6 +603,8 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | Term | Meaning |
 |---|---|
 | **ADA** | Cardano's native cryptocurrency |
+| **Approved-token list** | The on-chain list of tokens a vault may hold; changes wait 7 days |
+| **Conflict of interest** | When ADASKET's own people hold or are part of a token, which bars it from every basket |
 | **Aiken** | A smart-contract language for Cardano |
 | **Builder Score** | ADASKET's 0–100 ranking of early-stage projects by progress, traction, delivery, capital efficiency and transparency |
 | **Batcher** | An off-chain service that groups user requests into on-chain transactions |
@@ -614,6 +625,9 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
 | **Mainnet ADA** | ADA and tokens on Cardano mainnet |
 | **Real yield** | Rewards paid from a platform's actual revenue, as opposed to newly printed tokens |
+| **Service fee** | ADASKET's yearly fee on a vault, capped in the contract |
+| **Timelock** | A built-in delay before a change takes effect, so users can react first |
+| **Treasury address** | ADASKET's public wallet that receives fees |
 | **Testnet ADA** | Worthless test ADA and tokens used for development |
 | **TVL** | Total Value Locked: the value held in a protocol |
 | **Unlock overhang** | Locked tokens due to be released soon, which can push the price down when they reach the market |

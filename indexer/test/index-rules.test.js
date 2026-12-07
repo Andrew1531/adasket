@@ -12,11 +12,11 @@ const full = (over = {}) => ({
   id: 'x', name: 'X', launchedAt: '2023-01-01', tx30d: 5000, tvlUsd: 2e6, nativeToken: true, stablecoin: false,
   tokenUtility: true, auditUrl: 'https://audit', lastCommitAt: '2026-11-20', dailyVolumeAda: 80_000, impact10kPct: 1,
   insidersDisclosed: true, vestingPublic: true, unlock90dPct: 1, circulatingSupply: 1e8, totalSupply: 1.5e8, priceUsd: 0.1,
-  holdersRevenue90dUsd: 50_000, newTokens90d: 100_000, ...over,
+  holdersRevenue90dUsd: 50_000, newTokens90d: 100_000, tokenFirstTradedAt: '2023-06-01', conflictOfInterest: false, ...over,
 });
 const close = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) < eps, `${a} != ${b}`);
 
-test('a platform that meets all nine rules is eligible', () => {
+test('a platform that meets all eleven rules is eligible', () => {
   assert.equal(checkRules(full(), now).status, 'eligible');
 });
 
@@ -31,6 +31,8 @@ test('each rule can fail on its own', () => {
     7: { impact10kPct: 3 },
     8: { vestingPublic: false },
     9: { unlock90dPct: 6 },
+    10: { tokenFirstTradedAt: '2026-03-01' },
+    11: { conflictOfInterest: true },
   };
   for (const [rule, over] of Object.entries(cases)) {
     const r = checkRules(full(over), now);
@@ -44,6 +46,13 @@ test('rule 2 passes on TVL alone, and missing data means pending, not pass', () 
   const r = checkRules(full({ auditUrl: undefined, unlock90dPct: null }), now);
   assert.equal(r.status, 'pending');
   assert.deepEqual(r.missing, [5, 9]);
+});
+
+test('a conflicted token like BEEP always fails rule 11, whatever its data says', () => {
+  const r = checkRules(full({ symbol: 'beep', conflictOfInterest: false }), now);
+  assert.equal(r.rules[11], false);
+  assert.equal(r.status, 'fails');
+  assert.equal(checkRules(full({ conflictOfInterest: undefined }), now).status, 'pending');
 });
 
 test('free float, FDV and float-to-FDV', () => {

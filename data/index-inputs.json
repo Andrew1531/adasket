@@ -12,6 +12,8 @@
   "insidersDisclosed": "rule 8, team and treasury wallets published",
   "vestingPublic": "rule 8, public vesting schedule",
   "unlock90dPct": "rule 9, % of circulating supply unlocking in the next 90 days",
+  "tokenFirstTradedAt": "rule 10, date the token first traded on a Cardano DEX (YYYY-MM-DD); it must be 12+ months ago",
+  "conflictOfInterest": "rule 11, true if the token is issued, advised or held by ADASKET's founders, team or signers (BEEP is always excluded)",
   "newTokens90d": "real yield, tokens issued in the last 90 days (filled automatically once 80+ days of supply history exist)",
   "geckoId": "optional override of the CoinGecko id",
   "llamaSlug": "optional override of the DefiLlama slug"
@@ -38,7 +40,9 @@
    "unlock90dPct": null,
    "newTokens90d": null,
    "sources": {},
-   "geckoId": "minswap"
+   "geckoId": "minswap",
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "liqwid",
@@ -59,7 +63,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "sundaeswap",
@@ -81,7 +87,9 @@
    "unlock90dPct": null,
    "newTokens90d": null,
    "sources": {},
-   "geckoId": "sundaeswap"
+   "geckoId": "sundaeswap",
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "indigo",
@@ -102,7 +110,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "wingriders",
@@ -123,7 +133,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "splash",
@@ -144,7 +156,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "dano-finance",
@@ -165,7 +179,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "surf-lending",
@@ -186,7 +202,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "fluidtokens",
@@ -207,7 +225,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "strike-finance",
@@ -228,7 +248,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "vyfinance",
@@ -250,7 +272,9 @@
    "unlock90dPct": null,
    "newTokens90d": null,
    "sources": {},
-   "geckoId": "vyfinance"
+   "geckoId": "vyfinance",
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "cswap",
@@ -271,7 +295,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "dexhunter",
@@ -290,7 +316,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "snek-fun",
@@ -309,7 +337,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   },
   {
    "id": "wayup",
@@ -328,7 +358,9 @@
    "vestingPublic": null,
    "unlock90dPct": null,
    "newTokens90d": null,
-   "sources": {}
+   "sources": {},
+   "tokenFirstTradedAt": null,
+   "conflictOfInterest": null
   }
  ]
 }

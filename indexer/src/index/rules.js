@@ -11,6 +11,10 @@ export const PARAMS = {
   minDailyVolumeAda: 50_000, // rule 7
   maxImpactPct: 2, // rule 7: a 10,000 ADA trade moves the price by at most this
   maxUnlock90dPct: 5, // rule 9
+  minTokenAgeMonths: 12, // rule 10: the token itself has traded this long
+  conflictTokens: ['BEEP'], // rule 11: tokens tied to ADASKET's own people, never eligible
+  serviceFeePerYear: 0.0025, // section 11: 0.25% a year; deposits and withdrawals are free
+  serviceFeeCapPerYear: 0.005, // hard cap written into the contract
   members: 5,
   replaceBuffer: 0.2, // a newcomer must be 20% bigger than the member it replaces
   adaWeight: 0.4, // ADA staking base
@@ -27,7 +31,9 @@ export const PARAMS = {
 // Each rule answers true (pass), false (fail) or null (no data yet: must be checked).
 export function checkRules(p, now = new Date(), P = PARAMS) {
   const months = p.launchedAt ? (now - new Date(p.launchedAt)) / (30.44 * 864e5) : null;
+  const tokenMonths = p.tokenFirstTradedAt ? (now - new Date(p.tokenFirstTradedAt)) / (30.44 * 864e5) : null;
   const known = (v) => v !== undefined && v !== null;
+  const listedConflict = P.conflictTokens.includes(String(p.symbol ?? '').toUpperCase());
   const rules = {
     1: known(months) ? months >= P.minAgeMonths : null,
     2: known(p.tx30d) || known(p.tvlUsd) ? (p.tx30d ?? 0) >= P.minTx30d || (p.tvlUsd ?? 0) >= P.minTvlUsd : null,
@@ -40,6 +46,8 @@ export function checkRules(p, now = new Date(), P = PARAMS) {
       : null,
     8: known(p.insidersDisclosed) && known(p.vestingPublic) ? p.insidersDisclosed && p.vestingPublic : null,
     9: known(p.unlock90dPct) ? p.unlock90dPct < P.maxUnlock90dPct : null,
+    10: known(tokenMonths) ? tokenMonths >= P.minTokenAgeMonths : null,
+    11: listedConflict ? false : known(p.conflictOfInterest) ? p.conflictOfInterest !== true : null,
   };
   const values = Object.values(rules);
   const status = values.includes(false) ? 'fails' : values.includes(null) ? 'pending' : 'eligible';

@@ -1,5 +1,5 @@
 // ADASKET · The Cardano Market · https://adasket.net
-// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. https://github.com/Andrew1531/adasket
 // SPDX-License-Identifier: Apache-2.0
 // Top 5 Index calculations, exactly as written in whitepaper section 5.3.
 // Pure functions: no network, no files. Every number here is a draft parameter.

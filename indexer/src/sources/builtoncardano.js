@@ -1,5 +1,5 @@
 // ADASKET · The Cardano Market · https://adasket.net
-// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. https://github.com/Andrew1531/adasket
 // SPDX-License-Identifier: Apache-2.0
 // Built on Cardano: directory grouped by vertical (DeFi, gaming, developer tools...).
 // No public API, so we read its public pages politely, like CardanoCube.

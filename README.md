@@ -8,6 +8,8 @@
 
 ADASKET is a crypto-only, non-custodial investment platform built directly on Cardano. Users keep control of their funds at all times, and everything runs on Cardano Layer 1. There is no fiat anywhere in the platform.
 
+ADASKET is a project of **LAD MEDIA** ([ladmedia.co](https://ladmedia.co)). LAD MEDIA builds the platform; ADASKET is its architecture, design, engineering and brand.
+
 > **Status:** Early design stage. Whitepaper draft v0.9 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
 
 ---
@@ -75,4 +77,4 @@ ADASKET is in development. Nothing in this repository is financial advice or an 
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Copyright 2026 ADASKET.
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Copyright 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA.

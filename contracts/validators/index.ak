@@ -1,5 +1,5 @@
 //// ADASKET · The Cardano Market · https://adasket.net
-//// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+//// Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. https://github.com/Andrew1531/adasket
 //// SPDX-License-Identifier: Apache-2.0
 ////
 //// Index vault and share token, one script: the share token's policy ID is the vault's

@@ -3,7 +3,7 @@ version = "0.0.0"
 compiler = "v1.1.24"
 plutus = "v3"
 license = "Apache-2.0"
-description = "ADASKET Top 5 Index contracts · https://adasket.net"
+description = "ADASKET Top 5 Index contracts · a project of LAD MEDIA · https://adasket.net"
 
 [repository]
 user = "Andrew1531"

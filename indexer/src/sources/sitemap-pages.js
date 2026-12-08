@@ -1,5 +1,5 @@
 // ADASKET · The Cardano Market · https://adasket.net
-// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. https://github.com/Andrew1531/adasket
 // SPDX-License-Identifier: Apache-2.0
 // Generic, polite page reader for directory sites that have no API.
 // 1. Read robots.txt and obey it (Disallow rules and Crawl-delay).

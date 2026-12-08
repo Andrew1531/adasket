@@ -1,5 +1,5 @@
 // ADASKET · The Cardano Market · https://adasket.net
-// Copyright (c) 2026 ADASKET. https://github.com/Andrew1531/adasket
+// Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. https://github.com/Andrew1531/adasket
 // SPDX-License-Identifier: Apache-2.0
 // Stage and Builder Score (whitepaper §8.4, draft).
 //   Builder Score = 35% Build progress + 25% Traction + 20% Delivery record

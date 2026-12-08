@@ -1,7 +1,7 @@
 {
   "preamble": {
     "title": "adasket/contracts",
-    "description": "ADASKET Top 5 Index contracts · https://adasket.net",
+    "description": "ADASKET Top 5 Index contracts · a project of LAD MEDIA · https://adasket.net",
     "version": "0.0.0",
     "plutusVersion": "v3",
     "compiler": {

@@ -7,9 +7,10 @@
 **The Cardano Market: invest in Cardano projects and get things built**
 
 > **Status:** Draft v0.9, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12)
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12, and names LAD MEDIA as the company behind ADASKET, Section 12)
 > **Network:** Cardano mainnet (Layer 1)
-> **License:** Apache-2.0 (open source). See LICENSE and NOTICE in the repository.
+> **A project of:** LAD MEDIA ([ladmedia.co](https://ladmedia.co))
+> **License:** Apache-2.0 (open source), copyright LAD MEDIA. See LICENSE and NOTICE in the repository.
 > **Website:** [adasket.net](https://adasket.net)
 > **Official X account:** [@adasket_](https://x.com/adasket_)
 
@@ -499,6 +500,8 @@ Making money is what keeps the platform running. Free shared infrastructure with
 ## 12. Governance and Upgrades
 
 Draft direction (the control model is built into the testnet contracts):
+
+- **Who is behind ADASKET:** ADASKET is a project of **LAD MEDIA** ([ladmedia.co](https://ladmedia.co)). LAD MEDIA builds the platform; ADASKET is the platform's architecture, design, engineering and brand. LAD MEDIA holds the copyright to the open-source code. Before mainnet, ADASKET is planned to become its own legal entity (for example a Wyoming DAO LLC) that holds the treasury, the multisig keys and the code, with LAD MEDIA as its builder. **[TBD]**
 
 - **ADASKET's keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed. The contracts check these signatures on-chain.
 - **Timelock:** any parameter change takes effect only after a public delay, so users can exit first. Draft: **7 days** for the service fee and the approved-token list, enforced by the contract.

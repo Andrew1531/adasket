@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-06T15:46:45.583Z",
+ "fetchedAt": "2026-12-08T18:26:35.879Z",
  "records": [
   {
    "source": "cardano-org",
@@ -227,10 +227,10 @@
    "source": "cardano-org",
    "name": "cardano-tools.io",
    "website": "https://cardano-tools.io",
-   "description": "Open-source CNFT minting toolkit. Configure metadata, royalties, and minting policies entirely client-side; you only pay network fees.",
+   "description": "Open-source toolkit for ada holders and creators: check a staking setup, follow governance votes, export staking rewards for a tax return, and mint or burn tokens.",
    "category": "minting",
    "url": "https://cardano.org/apps",
-   "github": "https://github.com/wutzebaer/cardano-tools",
+   "github": "https://github.com/wutzebaer/cardano-tools2",
    "openSource": true,
    "onMainnet": true,
    "maintainerPick": false,
@@ -261,10 +261,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 656,
+    "txCount30d": 659,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -280,10 +280,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 30655,
+    "txCount30d": 40848,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -299,10 +299,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 495,
+    "txCount30d": 523,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -318,10 +318,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 159139,
+    "txCount30d": 167856,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -389,10 +389,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 20317,
+    "txCount30d": 22256,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -449,8 +449,8 @@
    "metrics": {
     "txCount30d": 6,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -609,10 +609,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1190,
+    "txCount30d": 1317,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -628,10 +628,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 3584,
+    "txCount30d": 3994,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -712,10 +712,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 36552,
+    "txCount30d": 43255,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -874,10 +874,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 13172,
+    "txCount30d": 13110,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -893,10 +893,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1453,
+    "txCount30d": 1771,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -912,10 +912,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 399,
+    "txCount30d": 291,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -931,10 +931,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 4644,
+    "txCount30d": 5435,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -950,10 +950,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 12623,
+    "txCount30d": 11099,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1021,10 +1021,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 8,
+    "txCount30d": 10,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1040,10 +1040,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 849,
+    "txCount30d": 864,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1072,10 +1072,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 98,
+    "txCount30d": 73,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1208,10 +1208,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 2253,
+    "txCount30d": 3136,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1292,10 +1292,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 400,
+    "txCount30d": 181,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1363,10 +1363,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 7034,
+    "txCount30d": 7686,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },
@@ -1434,10 +1434,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 105,
+    "txCount30d": 107,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    }
   },

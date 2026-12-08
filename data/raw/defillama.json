@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-06T15:46:48.030Z",
+ "fetchedAt": "2026-12-08T18:26:38.159Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7241018
+    "tvlUsd": 7361625
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 89399
+    "tvlUsd": 93680
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 38
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10195279
+    "tvlUsd": 10326697
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5103585
+    "tvlUsd": 4444791
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4190515
+    "tvlUsd": 4232422
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 586472
+    "tvlUsd": 568386
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3127500
+    "tvlUsd": 3138293
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1448606
+    "tvlUsd": 1437286
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2973503
+    "tvlUsd": 3031309
    }
   },
   {
@@ -209,37 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2628534
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Surf Lending",
-   "website": "https://surflending.org/",
-   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/surf-lending",
-   "github": "https://github.com/flow-lending",
-   "twitter": "https://x.com/surfcardano",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2204819
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "FluidTokens",
-   "website": "https://app.fluidtokens.com",
-   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/fluidtokens",
-   "github": "https://github.com/FluidTokens",
-   "twitter": "https://x.com/FluidTokens",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 1985038
+    "tvlUsd": 2689505
    }
   },
   {
@@ -254,7 +224,37 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1710766
+    "tvlUsd": 2451343
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Surf Lending",
+   "website": "https://surflending.org/",
+   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/surf-lending",
+   "github": "https://github.com/flow-lending",
+   "twitter": "https://x.com/surfcardano",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2411536
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "FluidTokens",
+   "website": "https://app.fluidtokens.com",
+   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/fluidtokens",
+   "github": "https://github.com/FluidTokens",
+   "twitter": "https://x.com/FluidTokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2175179
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1227550
+    "tvlUsd": 1252520
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 170396
+    "tvlUsd": 167386
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 621099
+    "tvlUsd": 628789
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 356188
+    "tvlUsd": 362291
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 344762
+    "tvlUsd": 362020
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 309342
+    "tvlUsd": 314052
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 78610
+    "tvlUsd": 76038
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 227350
+    "tvlUsd": 234311
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 192567
+    "tvlUsd": 195621
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 95297
+    "tvlUsd": 99217
    }
   },
   {
@@ -419,22 +419,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 84501
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "MuesliSwap",
-   "website": "https://muesliswap.com",
-   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/muesliswap",
-   "github": "https://github.com/MuesliSwapTeam",
-   "twitter": "https://x.com/MuesliSwapTeam",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 69503
+    "tvlUsd": 88475
    }
   },
   {
@@ -454,6 +439,21 @@
   },
   {
    "source": "defillama",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com",
+   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/muesliswap",
+   "github": "https://github.com/MuesliSwapTeam",
+   "twitter": "https://x.com/MuesliSwapTeam",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 70408
+   }
+  },
+  {
+   "source": "defillama",
    "name": "Yamfore",
    "website": "https://www.yamfore.com",
    "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33305
+    "tvlUsd": 34396
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32533
+    "tvlUsd": 34301
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26590
+    "tvlUsd": 27461
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 20786
+    "tvlUsd": 21799
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19201
+    "tvlUsd": 19454
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9283
+    "tvlUsd": 10640
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4967
+    "tvlUsd": 5170
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4707
+    "tvlUsd": 4693
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2980
+    "tvlUsd": 3077
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1784
+    "tvlUsd": 1874
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1225
+    "tvlUsd": 1246
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 804
+    "tvlUsd": 845
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 686
+    "tvlUsd": 713
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 194
+    "tvlUsd": 197
    }
   },
   {

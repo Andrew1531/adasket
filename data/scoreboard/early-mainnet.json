@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:46:48.296Z",
+ "generatedAt": "2026-12-08T18:26:38.435Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Early Mainnet",
@@ -27,12 +27,12 @@
     "twitter": "https://x.com/liqwidfinance"
    },
    "metrics": {
-    "txCount30d": 3584,
+    "txCount30d": 3994,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 5103585
+    "tvlUsd": 4444791
    },
    "builderScore": {
     "provisional": true,
@@ -106,72 +106,6 @@
   },
   {
    "rankInStage": 2,
-   "id": "surf-lending",
-   "name": "Surf Lending",
-   "description": "Pooled lending protocol with isolated markets, each with its own risk profile, for earning interest and borrowing against Cardano native tokens.",
-   "category": "Lending",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://surflending.org/",
-    "github": "https://github.com/flow-lending",
-    "twitter": "https://x.com/surfcardano"
-   },
-   "metrics": {
-    "tvlUsd": 2204819
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 93,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 90,
-     "delivery": null,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 1,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 200000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    },
-    "recentProposals": [
-     {
-      "title": "Surf V2 - Open Source Lending Pools",
-      "fund": "Fund 15",
-      "status": "pending",
-      "requested": 200000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/surf-v2-open-source-lending-pools-f15"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "cardano-org",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 3,
    "id": "adahandle",
    "name": "adahandle",
    "description": "Standardized NFT that maps a Cardano wallet address to a human-readable handle. Used by wallets and dApps as the network's de facto naming layer.",
@@ -244,7 +178,7 @@
    ]
   },
   {
-   "rankInStage": 4,
+   "rankInStage": 3,
    "id": "empowa",
    "name": "Empowa",
    "description": "Join a RWA project looking to enable 1 million African families to become owners of a climate-smart home across Africa by 2030.",
@@ -308,7 +242,7 @@
    ]
   },
   {
-   "rankInStage": 5,
+   "rankInStage": 4,
    "id": "pooltool",
    "name": "PoolTool",
    "description": "Feature-rich, unbiased Cardano pool tool with delegation analytics, missed-block detection, and a companion native mobile app.",
@@ -382,6 +316,72 @@
    ]
   },
   {
+   "rankInStage": 5,
+   "id": "surf-lending",
+   "name": "Surf Lending",
+   "description": "Pooled lending protocol with isolated markets, each with its own risk profile, for earning interest and borrowing against Cardano native tokens.",
+   "category": "Lending",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://surflending.org/",
+    "github": "https://github.com/flow-lending",
+    "twitter": "https://x.com/surfcardano"
+   },
+   "metrics": {
+    "tvlUsd": 2411536
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 91,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 88,
+     "delivery": null,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 1,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 200000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    },
+    "recentProposals": [
+     {
+      "title": "Surf V2 - Open Source Lending Pools",
+      "fund": "Fund 15",
+      "status": "pending",
+      "requested": 200000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/surf-v2-open-source-lending-pools-f15"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "cardano-org",
+    "defillama"
+   ]
+  },
+  {
    "rankInStage": 6,
    "id": "splash",
    "name": "Splash",
@@ -396,12 +396,12 @@
     "twitter": "https://x.com/splashprotocol"
    },
    "metrics": {
-    "txCount30d": 12623,
+    "txCount30d": 11099,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 1227550
+    "tvlUsd": 1252520
    },
    "builderScore": {
     "provisional": true,
@@ -478,12 +478,12 @@
     "twitter": "https://x.com/VyFiOfficial"
    },
    "metrics": {
-    "txCount30d": 4644,
+    "txCount30d": 5435,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 356188
+    "tvlUsd": 362291
    },
    "builderScore": {
     "provisional": true,
@@ -646,7 +646,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 95297
+    "tvlUsd": 99217
    },
    "builderScore": {
     "provisional": true,
@@ -730,12 +730,12 @@
     "twitter": "https://x.com/MuesliSwapTeam"
    },
    "metrics": {
-    "txCount30d": 656,
+    "txCount30d": 659,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 69503
+    "tvlUsd": 70408
    },
    "builderScore": {
     "provisional": true,
@@ -822,12 +822,12 @@
     "twitter": "https://x.com/MinswapDEX"
    },
    "metrics": {
-    "txCount30d": 159139,
+    "txCount30d": 167856,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 10195279
+    "tvlUsd": 10326697
    },
    "builderScore": {
     "provisional": true,
@@ -918,7 +918,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 192567
+    "tvlUsd": 195621
    },
    "builderScore": {
     "provisional": true,
@@ -989,6 +989,100 @@
   },
   {
    "rankInStage": 13,
+   "id": "indigo",
+   "name": "Indigo",
+   "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
+   "category": "Lending",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://indigoprotocol.io/",
+    "github": "https://github.com/IndigoProtocol/indigo-upgrade-details-v2",
+    "twitter": "https://x.com/Indigo_protocol"
+   },
+   "metrics": {
+    "txCount30d": 3136,
+    "txWindow": {
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
+    },
+    "tvlUsd": 2451343
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 67,
+    "coverage": 90,
+    "parts": {
+     "build": 23,
+     "traction": 90,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 7,
+     "funded": 7,
+     "completed": 5,
+     "requestedAda": 1400000,
+     "receivedAda": 876000,
+     "requestedUsd": 125000,
+     "receivedUsd": 111154,
+     "milestonesDone": 5,
+     "milestonesTotal": 22
+    },
+    "recentProposals": [
+     {
+      "title": "Indigo V3 – CNT-Backed Collateral for Indigo CDPs",
+      "fund": "Fund 14",
+      "status": "in_progress",
+      "requested": 550000,
+      "received": 60000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-v3-cnt-backed-collateral-for-indigo-cdps-f14"
+     },
+     {
+      "title": "Indigo Iris: DEX API & Indexer",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 200000,
+      "received": 200000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-iris-dex-api-indexer-f11"
+     },
+     {
+      "title": "Indigo Protocol V2 Audit",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 450000,
+      "received": 450000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/indigo-protocol-v2-audit-f11"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 14,
    "id": "sundaeswap",
    "name": "SundaeSwap",
    "description": "Native, scalable Cardano AMM DEX with automated liquidity provision, yield farming, and an order-book overlay built on Plutus.",
@@ -1002,12 +1096,12 @@
     "twitter": "https://x.com/SundaeSwap"
    },
    "metrics": {
-    "txCount30d": 30655,
+    "txCount30d": 40848,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 3127500
+    "tvlUsd": 3138293
    },
    "builderScore": {
     "provisional": true,
@@ -1071,7 +1165,7 @@
    ]
   },
   {
-   "rankInStage": 14,
+   "rankInStage": 15,
    "id": "clarity-protocol",
    "name": "Clarity Protocol",
    "description": "Community governance and management toolkit usable by any Cardano project. Provides proposal flows, voting, treasury controls, and member registries.",
@@ -1085,7 +1179,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 227350
+    "tvlUsd": 234311
    },
    "builderScore": {
     "provisional": true,
@@ -1163,100 +1257,6 @@
    ]
   },
   {
-   "rankInStage": 15,
-   "id": "indigo",
-   "name": "Indigo",
-   "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
-   "category": "Lending",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://indigoprotocol.io/",
-    "github": "https://github.com/IndigoProtocol/indigo-upgrade-details-v2",
-    "twitter": "https://x.com/Indigo_protocol"
-   },
-   "metrics": {
-    "txCount30d": 2253,
-    "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
-    },
-    "tvlUsd": 1710766
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 66,
-    "coverage": 90,
-    "parts": {
-     "build": 23,
-     "traction": 86,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 7,
-     "funded": 7,
-     "completed": 5,
-     "requestedAda": 1400000,
-     "receivedAda": 876000,
-     "requestedUsd": 125000,
-     "receivedUsd": 111154,
-     "milestonesDone": 5,
-     "milestonesTotal": 22
-    },
-    "recentProposals": [
-     {
-      "title": "Indigo V3 – CNT-Backed Collateral for Indigo CDPs",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 550000,
-      "received": 60000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-v3-cnt-backed-collateral-for-indigo-cdps-f14"
-     },
-     {
-      "title": "Indigo Iris: DEX API & Indexer",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 200000,
-      "received": 200000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-iris-dex-api-indexer-f11"
-     },
-     {
-      "title": "Indigo Protocol V2 Audit",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 450000,
-      "received": 450000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/indigo-protocol-v2-audit-f11"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "defillama"
-   ]
-  },
-  {
    "rankInStage": 16,
    "id": "wingriders",
    "name": "WingRiders",
@@ -1271,12 +1271,12 @@
     "twitter": "https://x.com/wingriderscom"
    },
    "metrics": {
-    "txCount30d": 20317,
+    "txCount30d": 22256,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 621099
+    "tvlUsd": 628789
    },
    "builderScore": {
     "provisional": true,
@@ -1361,7 +1361,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 170396
+    "tvlUsd": 167386
    },
    "builderScore": {
     "provisional": true,
@@ -1508,12 +1508,12 @@
     "twitter": "https://x.com/FluidTokens"
    },
    "metrics": {
-    "txCount30d": 1453,
+    "txCount30d": 1771,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 1985038
+    "tvlUsd": 2175179
    },
    "builderScore": {
     "provisional": true,
@@ -1521,7 +1521,7 @@
     "coverage": 90,
     "parts": {
      "build": 17,
-     "traction": 88,
+     "traction": 86,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -2170,7 +2170,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 686
+    "tvlUsd": 713
    },
    "builderScore": {
     "provisional": true,
@@ -2600,7 +2600,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 2980
+    "tvlUsd": 3077
    },
    "builderScore": {
     "provisional": true,
@@ -2686,7 +2686,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4707
+    "tvlUsd": 4693
    },
    "builderScore": {
     "provisional": true,
@@ -2770,10 +2770,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 1190,
+    "txCount30d": 1317,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    },
    "builderScore": {
@@ -2861,7 +2861,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1784
+    "tvlUsd": 1874
    },
    "builderScore": {
     "provisional": true,
@@ -3029,10 +3029,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 495,
+    "txCount30d": 523,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    },
    "builderScore": {
@@ -3084,13 +3084,13 @@
       "link": "https://www.catalystexplorer.com/en/proposals/dripdropz-mainstreet-suite-licensing-f11"
      },
      {
-      "title": "DripDropz Open Source Voting Petition Management",
+      "title": "DripDropz Open Source Voting Gated Polling",
       "fund": "Fund 10",
       "status": "in_progress",
       "requested": 153500,
       "received": 114100,
       "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/dripdropz-open-source-voting-petition-management-f10"
+      "link": "https://www.catalystexplorer.com/en/proposals/dripdropz-open-source-voting-gated-polling-f10"
      }
     ]
    },
@@ -3193,6 +3193,97 @@
   },
   {
    "rankInStage": 39,
+   "id": "iagon",
+   "name": "Iagon",
+   "description": "Iagon is an AI-driven shared storage and compute economy. Bridging decentralization with compliance to revolutionize cloud services.",
+   "category": "NFT",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://iagon.com/",
+    "github": "https://github.com/Iagonorg",
+    "twitter": "https://x.com/IagonOfficial"
+   },
+   "metrics": {
+    "txCount30d": 291,
+    "txWindow": {
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
+    },
+    "tvlUsd": 0
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 47,
+    "coverage": 90,
+    "parts": {
+     "build": 17,
+     "traction": 25,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 7,
+     "funded": 2,
+     "completed": 1,
+     "requestedAda": 2553168,
+     "receivedAda": 560000,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 2,
+     "milestonesTotal": 12
+    },
+    "recentProposals": [
+     {
+      "title": "Iagon: Statur - Reputation Model for Cardano Ecosystem that encourages positive behavior",
+      "fund": "Fund 12",
+      "status": "in_progress",
+      "requested": 435511,
+      "received": 60000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/iagon-statur-reputation-model-for-cardano-ecosystem-that-encourages-positive-behavior-f12"
+     },
+     {
+      "title": "Iagon: Architecture and Security Audit for Enterprise Adoption",
+      "fund": "Fund 13",
+      "status": "complete",
+      "requested": 500000,
+      "received": 500000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/iagon-architecture-and-security-audit-for-enterprise-adoption-f13"
+     },
+     {
+      "title": "Sutra : Plutus blueprint Integration & Testing framework",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 42000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/sutra-plutus-blueprint-integration-testing-framework-f14"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 40,
    "id": "deltadefi",
    "name": "DeltaDeFi",
    "description": "Hydra-based order book DEX on Cardano.",
@@ -3275,186 +3366,7 @@
    ]
   },
   {
-   "rankInStage": 40,
-   "id": "iagon",
-   "name": "Iagon",
-   "description": "Iagon is an AI-driven shared storage and compute economy. Bridging decentralization with compliance to revolutionize cloud services.",
-   "category": "NFT",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://iagon.com/",
-    "github": "https://github.com/Iagonorg",
-    "twitter": "https://x.com/IagonOfficial"
-   },
-   "metrics": {
-    "txCount30d": 399,
-    "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
-    },
-    "tvlUsd": 0
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 46,
-    "coverage": 90,
-    "parts": {
-     "build": 17,
-     "traction": 22,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 7,
-     "funded": 2,
-     "completed": 1,
-     "requestedAda": 2553168,
-     "receivedAda": 560000,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 2,
-     "milestonesTotal": 12
-    },
-    "recentProposals": [
-     {
-      "title": "Iagon: Statur - Reputation Model for Cardano Ecosystem that encourages positive behavior",
-      "fund": "Fund 12",
-      "status": "in_progress",
-      "requested": 435511,
-      "received": 60000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/iagon-statur-reputation-model-for-cardano-ecosystem-that-encourages-positive-behavior-f12"
-     },
-     {
-      "title": "Iagon: Architecture and Security Audit for Enterprise Adoption",
-      "fund": "Fund 13",
-      "status": "complete",
-      "requested": 500000,
-      "received": 500000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/iagon-architecture-and-security-audit-for-enterprise-adoption-f13"
-     },
-     {
-      "title": "Sutra : Plutus blueprint Integration & Testing framework",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 42000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/sutra-plutus-blueprint-integration-testing-framework-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "defillama"
-   ]
-  },
-  {
    "rankInStage": 41,
-   "id": "uverify",
-   "name": "UVerify",
-   "description": "Every fingerprint is a fully interactive decentralized app: customziable, shareable, instantly verifiable, and permanent. No blockchain experience required.",
-   "category": "Other",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://uverify.io/",
-    "github": "https://github.com/UVerify-io",
-    "twitter": null
-   },
-   "metrics": {
-    "txCount30d": 400,
-    "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
-    }
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 46,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 25,
-     "delivery": null,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 5,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 554000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    },
-    "recentProposals": [
-     {
-      "title": "On-Chain Certificates for Training and Education Programmes",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 51000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/on-chain-certificates-for-training-and-education-programmes-f14"
-     },
-     {
-      "title": "Semoto Verifiable Professional Credentials",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 79000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/semoto-verifiable-professional-credentials-f14"
-     },
-     {
-      "title": "UVerify Template Library for Cardano Certificates",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 74000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/uverify-template-library-for-cardano-certificates-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "cardano-org"
-   ]
-  },
-  {
-   "rankInStage": 42,
    "id": "gerowallet",
    "name": "GeroWallet",
    "description": "Open-source, non-custodial wallet for Cardano and Midnight. Stake, delegate to a DRep, hold NFTs, swap through a built-in aggregator, and generate DUST in-wallet.",
@@ -3541,7 +3453,7 @@
    ]
   },
   {
-   "rankInStage": 43,
+   "rankInStage": 42,
    "id": "vespr",
    "name": "VESPR",
    "description": "Non-custodial Cardano wallet for iOS, Android and Chromium browsers. Built for newcomers with simple onboarding, friendly defaults, and security that keeps private keys on-device.",
@@ -3624,7 +3536,7 @@
    ]
   },
   {
-   "rankInStage": 44,
+   "rankInStage": 43,
    "id": "cswap",
    "name": "CSWAP",
    "description": "CSWAP Systems is a next-gen decentralized exchange (DEX) that bridges tokens, NFTs, and real-world assets in one seamless trading ecosystem.",
@@ -3638,12 +3550,12 @@
     "twitter": "https://x.com/CswapDEX"
    },
    "metrics": {
-    "txCount30d": 13172,
+    "txCount30d": 13110,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 344762
+    "tvlUsd": 362020
    },
    "builderScore": {
     "provisional": true,
@@ -3705,7 +3617,7 @@
    ]
   },
   {
-   "rankInStage": 45,
+   "rankInStage": 44,
    "id": "optim-finance",
    "name": "Optim Finance",
    "description": "Decentralized yield optimization on Cardano with a suite of vaults that auto-compound staking, lending, and DEX-LP positions to maximize yield.",
@@ -3719,7 +3631,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 32533
+    "tvlUsd": 34301
    },
    "builderScore": {
     "provisional": true,
@@ -3782,7 +3694,7 @@
    ]
   },
   {
-   "rankInStage": 46,
+   "rankInStage": 45,
    "id": "masumi",
    "name": "Masumi",
    "description": "Masumi is a decentralized protocol empowering AI agents to collaborate seamlessly and monetize their services efficiently.",
@@ -3796,10 +3708,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 98,
+    "txCount30d": 73,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    },
    "builderScore": {
@@ -3860,7 +3772,7 @@
    ]
   },
   {
-   "rankInStage": 47,
+   "rankInStage": 46,
    "id": "snek-fun",
    "name": "Snek.fun",
    "description": "Fair-launch memecoin launchpad on Cardano. Tokens launch in seconds for a flat fee with built-in liquidity protection and no team allocations.",
@@ -3874,10 +3786,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 849,
+    "txCount30d": 864,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    },
    "builderScore": {
@@ -3942,6 +3854,94 @@
     ]
    },
    "sources": [
+    "catalyst",
+    "cardano-org"
+   ]
+  },
+  {
+   "rankInStage": 47,
+   "id": "uverify",
+   "name": "UVerify",
+   "description": "Every fingerprint is a fully interactive decentralized app: customziable, shareable, instantly verifiable, and permanent. No blockchain experience required.",
+   "category": "Other",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://uverify.io/",
+    "github": "https://github.com/UVerify-io",
+    "twitter": null
+   },
+   "metrics": {
+    "txCount30d": 181,
+    "txWindow": {
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
+    }
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 43,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 20,
+     "delivery": null,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 5,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 554000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    },
+    "recentProposals": [
+     {
+      "title": "On-Chain Certificates for Training and Education Programmes",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 51000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/on-chain-certificates-for-training-and-education-programmes-f14"
+     },
+     {
+      "title": "Semoto Verifiable Professional Credentials",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 79000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/semoto-verifiable-professional-credentials-f14"
+     },
+     {
+      "title": "UVerify Template Library for Cardano Certificates",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 74000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/uverify-template-library-for-cardano-certificates-f14"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
     "catalyst",
     "cardano-org"
    ]
@@ -4536,8 +4536,8 @@
    "metrics": {
     "txCount30d": 6,
     "txWindow": {
-     "start": "2026-10-31T21:44:54",
-     "end": "2026-11-30T21:44:39"
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
     }
    },
    "builderScore": {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:26:38.435Z",
+ "generatedAt": "2026-12-09T21:04:29.161Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Early Mainnet",
@@ -32,7 +32,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 4444791
+    "tvlUsd": 3413032
    },
    "builderScore": {
     "provisional": true,
@@ -40,7 +40,7 @@
     "coverage": 90,
     "parts": {
      "build": 100,
-     "traction": 97,
+     "traction": 95,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -330,7 +330,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2411536
+    "tvlUsd": 2434386
    },
    "builderScore": {
     "provisional": true,
@@ -401,7 +401,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 1252520
+    "tvlUsd": 1232514
    },
    "builderScore": {
     "provisional": true,
@@ -483,15 +483,15 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 362291
+    "tvlUsd": 358416
    },
    "builderScore": {
     "provisional": true,
-    "score": 84,
+    "score": 83,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 78,
+     "traction": 76,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -646,7 +646,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 99217
+    "tvlUsd": 100482
    },
    "builderScore": {
     "provisional": true,
@@ -735,7 +735,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 70408
+    "tvlUsd": 71910
    },
    "builderScore": {
     "provisional": true,
@@ -827,7 +827,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 10326697
+    "tvlUsd": 10381970
    },
    "builderScore": {
     "provisional": true,
@@ -918,7 +918,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 195621
+    "tvlUsd": 195902
    },
    "builderScore": {
     "provisional": true,
@@ -1007,7 +1007,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 2451343
+    "tvlUsd": 2460196
    },
    "builderScore": {
     "provisional": true,
@@ -1101,7 +1101,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 3138293
+    "tvlUsd": 3131512
    },
    "builderScore": {
     "provisional": true,
@@ -1179,7 +1179,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 234311
+    "tvlUsd": 233299
    },
    "builderScore": {
     "provisional": true,
@@ -1276,7 +1276,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 628789
+    "tvlUsd": 631272
    },
    "builderScore": {
     "provisional": true,
@@ -1361,7 +1361,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 167386
+    "tvlUsd": 163159
    },
    "builderScore": {
     "provisional": true,
@@ -1513,7 +1513,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 2175179
+    "tvlUsd": 2212297
    },
    "builderScore": {
     "provisional": true,
@@ -2074,6 +2074,92 @@
   },
   {
    "rankInStage": 26,
+   "id": "bodega-market",
+   "name": "Bodega Market",
+   "description": "Prediction market on Cardano for speculating on real-world event outcomes. Settles outcomes on-chain using oracle data and Plutus smart contracts.",
+   "category": "NFT",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://v3.bodegamarket.io/",
+    "github": "https://github.com/bodega-market/bodega-market-smart-contracts",
+    "twitter": "https://x.com/BodegaCardano"
+   },
+   "metrics": {
+    "tvlUsd": 716
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 58,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 41,
+     "delivery": null,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 3,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 1076000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    },
+    "recentProposals": [
+     {
+      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
+      "fund": "Fund 15",
+      "status": "pending",
+      "requested": 200000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f15"
+     },
+     {
+      "title": "Strike Finance Bodega Market: Predection Market Perps",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 506000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/strike-finance-bodega-market-predection-market-perps-f14"
+     },
+     {
+      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 370000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f14"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 27,
    "id": "cexplorer",
    "name": "CExplorer",
    "description": "Independent Cardano explorer with all-in-one dashboards covering blocks, transactions, stake pools, governance, and asset statistics.",
@@ -2153,92 +2239,6 @@
     "catalyst",
     "cardano-org",
     "adastack"
-   ]
-  },
-  {
-   "rankInStage": 27,
-   "id": "bodega-market",
-   "name": "Bodega Market",
-   "description": "Prediction market on Cardano for speculating on real-world event outcomes. Settles outcomes on-chain using oracle data and Plutus smart contracts.",
-   "category": "NFT",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://v3.bodegamarket.io/",
-    "github": "https://github.com/bodega-market/bodega-market-smart-contracts",
-    "twitter": "https://x.com/BodegaCardano"
-   },
-   "metrics": {
-    "tvlUsd": 713
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 57,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 40,
-     "delivery": null,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 3,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 1076000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    },
-    "recentProposals": [
-     {
-      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
-      "fund": "Fund 15",
-      "status": "pending",
-      "requested": 200000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f15"
-     },
-     {
-      "title": "Strike Finance Bodega Market: Predection Market Perps",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 506000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/strike-finance-bodega-market-predection-market-perps-f14"
-     },
-     {
-      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 370000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "defillama"
    ]
   },
   {
@@ -2587,6 +2587,90 @@
   },
   {
    "rankInStage": 32,
+   "id": "genius-yield",
+   "name": "Genius Yield",
+   "description": "Bringing the power of yield optimization to your fingertips. Less hassle, minimize risk, maximize profits.",
+   "category": "DEX",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://www.geniusyield.co/",
+    "github": "https://github.com/geniusyield",
+    "twitter": "https://x.com/GeniusyieldO"
+   },
+   "metrics": {
+    "tvlUsd": 4700
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 56,
+    "coverage": 90,
+    "parts": {
+     "build": 22,
+     "traction": 50,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 6,
+     "funded": 4,
+     "completed": 2,
+     "requestedAda": 1291109,
+     "receivedAda": 576886,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 4,
+     "milestonesTotal": 18
+    },
+    "recentProposals": [
+     {
+      "title": "GY Options trading",
+      "fund": "Fund 14",
+      "status": "in_progress",
+      "requested": 100000,
+      "received": 16000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/gy-options-trading-f14"
+     },
+     {
+      "title": "Genius Yield | Regulatory-compliant RWA swaps",
+      "fund": "Fund 12",
+      "status": "in_progress",
+      "requested": 462222,
+      "received": 280887,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/genius-yield-regulatory-compliant-rwa-swaps-f12"
+     },
+     {
+      "title": "Genius Yield | Atlas 2.0: PAB improvements and advanced UTxO features",
+      "fund": "Fund 12",
+      "status": "complete",
+      "requested": 257777,
+      "received": 257777,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/genius-yield-atlas-20-pab-improvements-and-advanced-utxo-features-f12"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "adastack",
+    "essential-cardano",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 33,
    "id": "metera-protocol",
    "name": "Metera Protocol",
    "description": "Auto-rebalanced token indexes on the Cardano blockchain.",
@@ -2600,7 +2684,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3077
+    "tvlUsd": 3461
    },
    "builderScore": {
     "provisional": true,
@@ -2608,7 +2692,7 @@
     "coverage": 90,
     "parts": {
      "build": 25,
-     "traction": 47,
+     "traction": 48,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -2668,90 +2752,6 @@
     "catalyst",
     "catalyst",
     "adastack",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 33,
-   "id": "genius-yield",
-   "name": "Genius Yield",
-   "description": "Bringing the power of yield optimization to your fingertips. Less hassle, minimize risk, maximize profits.",
-   "category": "DEX",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://www.geniusyield.co/",
-    "github": "https://github.com/geniusyield",
-    "twitter": "https://x.com/GeniusyieldO"
-   },
-   "metrics": {
-    "tvlUsd": 4693
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 55,
-    "coverage": 90,
-    "parts": {
-     "build": 22,
-     "traction": 48,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 6,
-     "funded": 4,
-     "completed": 2,
-     "requestedAda": 1291109,
-     "receivedAda": 576886,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 4,
-     "milestonesTotal": 18
-    },
-    "recentProposals": [
-     {
-      "title": "GY Options trading",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 100000,
-      "received": 16000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/gy-options-trading-f14"
-     },
-     {
-      "title": "Genius Yield | Regulatory-compliant RWA swaps",
-      "fund": "Fund 12",
-      "status": "in_progress",
-      "requested": 462222,
-      "received": 280887,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/genius-yield-regulatory-compliant-rwa-swaps-f12"
-     },
-     {
-      "title": "Genius Yield | Atlas 2.0: PAB improvements and advanced UTxO features",
-      "fund": "Fund 12",
-      "status": "complete",
-      "requested": 257777,
-      "received": 257777,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/genius-yield-atlas-20-pab-improvements-and-advanced-utxo-features-f12"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "adastack",
-    "essential-cardano",
     "defillama"
    ]
   },
@@ -2848,89 +2848,6 @@
   },
   {
    "rankInStage": 35,
-   "id": "encoins",
-   "name": "Encoins",
-   "description": "ENCOINS is a decentralized private accounts and payments protocol on the Cardano blockchain.",
-   "category": "Other",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://www.encoins.io/",
-    "github": "https://github.com/encryptedcoins",
-    "twitter": "https://x.com/ENCOINS1"
-   },
-   "metrics": {
-    "tvlUsd": 1874
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 53,
-    "coverage": 90,
-    "parts": {
-     "build": 18,
-     "traction": 45,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 4,
-     "funded": 2,
-     "completed": 1,
-     "requestedAda": 1235000,
-     "receivedAda": 670000,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 2,
-     "milestonesTotal": 11
-    },
-    "recentProposals": [
-     {
-      "title": "ENCOINS v2",
-      "fund": "Fund 11",
-      "status": "in_progress",
-      "requested": 200000,
-      "received": 170000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/encoins-v2-f11"
-     },
-     {
-      "title": "ENCOINS x Anastasia Labs: Zero-Knowledge Proof Trustless P2P Fiat-to-Crypto On-Ramp for Cardano",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 500000,
-      "received": 500000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/encoins-x-anastasia-labs-zero-knowledge-proof-trustless-p2p-fiat-to-crypto-on-ramp-for-cardano-f11"
-     },
-     {
-      "title": "ENCOINS v2: privacy protocol on Cardano. Smart contract and backend development",
-      "fund": "Fund 10",
-      "status": "complete",
-      "requested": 301000,
-      "received": 170000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/encoins-v2-privacy-protocol-on-cardano-smart-contract-and-backend-development-f10"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "adastack",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 36,
    "id": "mayz-protocol",
    "name": "MAYZ Protocol",
    "description": "MAYZ is a decentralized, permissionless, and non-custodial protocol that allows the creation of Cardano native token funds managed by its community members using the $MAYZ utility token.",
@@ -2948,11 +2865,11 @@
    },
    "builderScore": {
     "provisional": true,
-    "score": 53,
+    "score": 54,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 34,
+     "traction": 36,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -3004,6 +2921,89 @@
       "received": 0,
       "currency": "USD",
       "link": "https://www.catalystexplorer.com/en/proposals/mayz-cardano-cross-chain-index-f9"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 36,
+   "id": "encoins",
+   "name": "Encoins",
+   "description": "ENCOINS is a decentralized private accounts and payments protocol on the Cardano blockchain.",
+   "category": "Other",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://www.encoins.io/",
+    "github": "https://github.com/encryptedcoins",
+    "twitter": "https://x.com/ENCOINS1"
+   },
+   "metrics": {
+    "tvlUsd": 1882
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 53,
+    "coverage": 90,
+    "parts": {
+     "build": 18,
+     "traction": 47,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 4,
+     "funded": 2,
+     "completed": 1,
+     "requestedAda": 1235000,
+     "receivedAda": 670000,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 2,
+     "milestonesTotal": 11
+    },
+    "recentProposals": [
+     {
+      "title": "ENCOINS v2",
+      "fund": "Fund 11",
+      "status": "in_progress",
+      "requested": 200000,
+      "received": 170000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/encoins-v2-f11"
+     },
+     {
+      "title": "ENCOINS x Anastasia Labs: Zero-Knowledge Proof Trustless P2P Fiat-to-Crypto On-Ramp for Cardano",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 500000,
+      "received": 500000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/encoins-x-anastasia-labs-zero-knowledge-proof-trustless-p2p-fiat-to-crypto-on-ramp-for-cardano-f11"
+     },
+     {
+      "title": "ENCOINS v2: privacy protocol on Cardano. Smart contract and backend development",
+      "fund": "Fund 10",
+      "status": "complete",
+      "requested": 301000,
+      "received": 170000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/encoins-v2-privacy-protocol-on-cardano-smart-contract-and-backend-development-f10"
      }
     ]
    },
@@ -3555,7 +3555,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 362020
+    "tvlUsd": 360709
    },
    "builderScore": {
     "provisional": true,
@@ -3631,7 +3631,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 34301
+    "tvlUsd": 34449
    },
    "builderScore": {
     "provisional": true,

@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-08T18:26:38.159Z",
+ "fetchedAt": "2026-12-09T21:04:28.931Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7361625
+    "tvlUsd": 7304266
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 93680
+    "tvlUsd": 93736
    }
   },
   {
@@ -104,22 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10326697
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 4444791
+    "tvlUsd": 10381970
    }
   },
   {
@@ -134,7 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4232422
+    "tvlUsd": 4247724
    }
   },
   {
@@ -149,22 +134,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 568386
+    "tvlUsd": 572900
    }
   },
   {
    "source": "defillama",
-   "name": "SundaeSwap V4",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v4",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
    "github": null,
-   "twitter": "https://x.com/SundaeSwap",
+   "twitter": "https://x.com/liqwidfinance",
    "onMainnet": true,
-   "audits": 0,
+   "audits": 2,
    "metrics": {
-    "tvlUsd": 3138293
+    "tvlUsd": 3413032
    }
   },
   {
@@ -179,7 +164,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1437286
+    "tvlUsd": 1440559
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V4",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v4",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 3131512
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3031309
+    "tvlUsd": 3047539
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2689505
+    "tvlUsd": 2655110
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2451343
+    "tvlUsd": 2460196
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2411536
+    "tvlUsd": 2434386
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2175179
+    "tvlUsd": 2212297
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1252520
+    "tvlUsd": 1232514
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 167386
+    "tvlUsd": 163159
    }
   },
   {
@@ -299,22 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 628789
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "VyFinance Dex",
-   "website": "https://vyfi.io",
-   "description": "Decentralized Exchange(DEx) Engage with liquidity pools and swap between multiple Cardano assets",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/vyfinance-dex",
-   "github": null,
-   "twitter": "https://x.com/VyFiOfficial",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 362291
+    "tvlUsd": 631272
    }
   },
   {
@@ -329,7 +314,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 362020
+    "tvlUsd": 360709
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "VyFinance Dex",
+   "website": "https://vyfi.io",
+   "description": "Decentralized Exchange(DEx) Engage with liquidity pools and swap between multiple Cardano assets",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/vyfinance-dex",
+   "github": null,
+   "twitter": "https://x.com/VyFiOfficial",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 358416
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 314052
+    "tvlUsd": 316480
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 76038
+    "tvlUsd": 80296
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 234311
+    "tvlUsd": 233299
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 195621
+    "tvlUsd": 195902
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 99217
+    "tvlUsd": 100482
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 88475
+    "tvlUsd": 89678
    }
   },
   {
@@ -449,7 +449,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 70408
+    "tvlUsd": 71910
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34396
+    "tvlUsd": 35108
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34301
+    "tvlUsd": 34449
    }
   },
   {
@@ -494,22 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27461
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "PBG",
-   "website": "https://www.pbg.io/",
-   "description": "A DeFi platform on Cardano offering Decentralized Vault Portfolios (DVPs) for digital asset management, where the native PBG token represents fully backed shares of the reserve assets locked in the vault.",
-   "category": "Onchain Capital Allocator",
-   "url": "https://defillama.com/protocol/pbg",
-   "github": "https://github.com/PBGToken",
-   "twitter": "https://x.com/PBGtoken",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 21799
+    "tvlUsd": 27354
    }
   },
   {
@@ -524,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19454
+    "tvlUsd": 20140
    }
   },
   {
@@ -539,7 +524,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10640
+    "tvlUsd": 10680
    }
   },
   {
@@ -554,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5170
+    "tvlUsd": 5246
    }
   },
   {
@@ -569,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4693
+    "tvlUsd": 4700
    }
   },
   {
@@ -584,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3077
+    "tvlUsd": 3461
    }
   },
   {
@@ -599,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1874
+    "tvlUsd": 1882
    }
   },
   {
@@ -614,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1246
+    "tvlUsd": 1247
    }
   },
   {
@@ -629,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 845
+    "tvlUsd": 849
    }
   },
   {
@@ -644,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 713
+    "tvlUsd": 716
    }
   },
   {
@@ -659,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 197
+    "tvlUsd": 200
    }
   },
   {
@@ -690,6 +675,21 @@
    "audits": 2,
    "metrics": {
     "tvlUsd": 0
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "PBG",
+   "website": "https://www.pbg.io/",
+   "description": "A DeFi platform on Cardano offering Decentralized Vault Portfolios (DVPs) for digital asset management, where the native PBG token represents fully backed shares of the reserve assets locked in the vault.",
+   "category": "Onchain Capital Allocator",
+   "url": "https://defillama.com/protocol/pbg",
+   "github": "https://github.com/PBGToken",
+   "twitter": "https://x.com/PBGtoken",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1
    }
   },
   {

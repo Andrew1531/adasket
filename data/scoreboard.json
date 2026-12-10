@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:04:29.161Z",
+ "generatedAt": "2026-12-10T22:51:28.183Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "rule": "Every Cardano project that has publicly applied for community funding (Project Catalyst), ranked within its stage.",
@@ -37,15 +37,15 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 3413032
+    "tvlUsd": 2921956
    },
    "builderScore": {
     "provisional": true,
-    "score": 99,
+    "score": 98,
     "coverage": 90,
     "parts": {
      "build": 100,
-     "traction": 95,
+     "traction": 93,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -335,7 +335,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2434386
+    "tvlUsd": 2383639
    },
    "builderScore": {
     "provisional": true,
@@ -406,7 +406,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 1232514
+    "tvlUsd": 1213964
    },
    "builderScore": {
     "provisional": true,
@@ -488,7 +488,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 358416
+    "tvlUsd": 345581
    },
    "builderScore": {
     "provisional": true,
@@ -651,7 +651,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 100482
+    "tvlUsd": 96848
    },
    "builderScore": {
     "provisional": true,
@@ -740,15 +740,15 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 71910
+    "tvlUsd": 70633
    },
    "builderScore": {
     "provisional": true,
-    "score": 73,
+    "score": 74,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 62,
+     "traction": 64,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -832,7 +832,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 10381970
+    "tvlUsd": 10062158
    },
    "builderScore": {
     "provisional": true,
@@ -923,7 +923,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 195902
+    "tvlUsd": 191214
    },
    "builderScore": {
     "provisional": true,
@@ -994,6 +994,89 @@
   },
   {
    "rankInStage": 13,
+   "id": "sundaeswap",
+   "name": "SundaeSwap",
+   "description": "Native, scalable Cardano AMM DEX with automated liquidity provision, yield farming, and an order-book overlay built on Plutus.",
+   "category": "DEX",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://app.sundae.fi/",
+    "github": "https://github.com/SundaeSwap-finance/treasury-contracts",
+    "twitter": "https://x.com/SundaeSwap"
+   },
+   "metrics": {
+    "txCount30d": 40848,
+    "txWindow": {
+     "start": "2026-11-05T21:44:58",
+     "end": "2026-12-05T21:44:06"
+    },
+    "tvlUsd": 3131800
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 68,
+    "coverage": 90,
+    "parts": {
+     "build": 20,
+     "traction": 95,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 2,
+     "funded": 2,
+     "completed": 2,
+     "requestedAda": 443000,
+     "receivedAda": 443000,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 2,
+     "milestonesTotal": 10
+    },
+    "recentProposals": [
+     {
+      "title": "SundaeSwap Smart Contract Audit",
+      "fund": "Fund 10",
+      "status": "complete",
+      "requested": 167000,
+      "received": 167000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/sundaeswap-smart-contract-audit-f10"
+     },
+     {
+      "title": "SundaeSwap Aiken Smart Contracts",
+      "fund": "Fund 10",
+      "status": "complete",
+      "requested": 276000,
+      "received": 276000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/sundaeswap-aiken-smart-contracts-f10"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "essential-cardano",
+    "defillama",
+    "defillama",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 14,
    "id": "indigo",
    "name": "Indigo",
    "description": "Autonomous synthetics protocol on Cardano for on-chain price exposure to real-world assets. Mints iAssets backed by collateralized debt positions.",
@@ -1012,7 +1095,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 2460196
+    "tvlUsd": 2415001
    },
    "builderScore": {
     "provisional": true,
@@ -1087,89 +1170,6 @@
    ]
   },
   {
-   "rankInStage": 14,
-   "id": "sundaeswap",
-   "name": "SundaeSwap",
-   "description": "Native, scalable Cardano AMM DEX with automated liquidity provision, yield farming, and an order-book overlay built on Plutus.",
-   "category": "DEX",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://app.sundae.fi/",
-    "github": "https://github.com/SundaeSwap-finance/treasury-contracts",
-    "twitter": "https://x.com/SundaeSwap"
-   },
-   "metrics": {
-    "txCount30d": 40848,
-    "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
-    },
-    "tvlUsd": 3131512
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 67,
-    "coverage": 90,
-    "parts": {
-     "build": 20,
-     "traction": 93,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 2,
-     "funded": 2,
-     "completed": 2,
-     "requestedAda": 443000,
-     "receivedAda": 443000,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 2,
-     "milestonesTotal": 10
-    },
-    "recentProposals": [
-     {
-      "title": "SundaeSwap Smart Contract Audit",
-      "fund": "Fund 10",
-      "status": "complete",
-      "requested": 167000,
-      "received": 167000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/sundaeswap-smart-contract-audit-f10"
-     },
-     {
-      "title": "SundaeSwap Aiken Smart Contracts",
-      "fund": "Fund 10",
-      "status": "complete",
-      "requested": 276000,
-      "received": 276000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/sundaeswap-aiken-smart-contracts-f10"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "essential-cardano",
-    "defillama",
-    "defillama",
-    "defillama"
-   ]
-  },
-  {
    "rankInStage": 15,
    "id": "clarity-protocol",
    "name": "Clarity Protocol",
@@ -1184,7 +1184,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 233299
+    "tvlUsd": 228316
    },
    "builderScore": {
     "provisional": true,
@@ -1281,7 +1281,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 631272
+    "tvlUsd": 618939
    },
    "builderScore": {
     "provisional": true,
@@ -1366,7 +1366,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 163159
+    "tvlUsd": 145388
    },
    "builderScore": {
     "provisional": true,
@@ -1518,7 +1518,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 2212297
+    "tvlUsd": 2211662
    },
    "builderScore": {
     "provisional": true,
@@ -2092,7 +2092,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 716
+    "tvlUsd": 686
    },
    "builderScore": {
     "provisional": true,
@@ -2605,7 +2605,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4700
+    "tvlUsd": 4691
    },
    "builderScore": {
     "provisional": true,
@@ -2689,7 +2689,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3461
+    "tvlUsd": 3101
    },
    "builderScore": {
     "provisional": true,
@@ -2951,7 +2951,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1882
+    "tvlUsd": 1835
    },
    "builderScore": {
     "provisional": true,
@@ -3560,7 +3560,7 @@
      "start": "2026-11-05T21:44:58",
      "end": "2026-12-05T21:44:06"
     },
-    "tvlUsd": 360709
+    "tvlUsd": 353750
    },
    "builderScore": {
     "provisional": true,
@@ -3636,7 +3636,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 34449
+    "tvlUsd": 33459
    },
    "builderScore": {
     "provisional": true,

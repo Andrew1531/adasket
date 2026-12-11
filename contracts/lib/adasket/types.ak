@@ -118,10 +118,13 @@ pub type Pending {
 pub type VaultDatum {
   /// Index shares in circulation.
   shares: Int,
-  /// ADASKET's signing keys (the company multisig).
-  admins: List<VerificationKeyHash>,
-  /// How many of those keys must sign to approve an action (for example 2 of 3).
-  threshold: Int,
+  /// ADASKET's signing key. ADASKET is the only signer: every admin action starts here.
+  signer: VerificationKeyHash,
+  /// The approvers: keys held by independent Cardano stake pool operators. They can't
+  /// act on their own; they approve what ADASKET signs.
+  approvers: List<VerificationKeyHash>,
+  /// How many approvers must also sign the bigger actions (for example 2 of 3).
+  approvals: Int,
   /// The settings in force.
   settings: Settings,
   /// POSIX time (ms) up to which the service fee has been taken.

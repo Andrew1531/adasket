@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.10, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12, and names LAD MEDIA as the company behind ADASKET, Section 12; v0.10 sets the price safety rules, with Orcfax and DEX prices, the safety pause and rebalancing limits, Section 5.4, and moves the testnet to Preview, Sections 10 and 15)
+> **Status:** Draft v0.11, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12, and names LAD MEDIA as the company behind ADASKET, Section 12; v0.10 sets the price safety rules, with Orcfax and DEX prices, the safety pause and rebalancing limits, Section 5.4, and moves the testnet to Preview, Sections 10 and 15; v0.11 sets who signs: ADASKET is the only signer and independent stake pool operators approve its bigger actions, Sections 5.3, 5.4, 10, 11.2 and 12)
 > **Network:** Cardano mainnet (Layer 1)
 > **A project of:** LAD MEDIA ([ladmedia.co](https://ladmedia.co))
 > **License:** Apache-2.0 (open source), copyright LAD MEDIA. See LICENSE and NOTICE in the repository.
@@ -157,13 +157,13 @@ The Index holds **working Cardano platforms with real utility**, through their t
 | 8 | **Insider transparency** | Team and treasury wallets are disclosed, and team/investor tokens follow a public vesting schedule, enforced on-chain where possible |
 | 9 | **No unlock cliff ahead** | Scheduled unlocks over the next 90 days are below **5%** of circulating supply |
 | 10 | **Token track record** | The token itself has traded on Cardano DEXes for at least **12 months**, so its price history, holder base and unlocks can be judged. A young token from an older platform waits. |
-| 11 | **No conflict of interest** | No token issued, advised or materially held by ADASKET's founders, team or multisig signers, or by a project they are part of. These tokens are never eligible, whatever their data shows. Signers disclose their holdings. |
+| 11 | **No conflict of interest** | No token issued, advised or materially held by ADASKET's founders or team, by the stake pool operators who approve ADASKET's actions, or by a project any of them is part of. These tokens are never eligible, whatever their data shows. The team and the approvers disclose their holdings. |
 
 Among the platforms that pass every rule, the five with the highest **free-float market value** (circulating supply × price) are selected. A newcomer replaces a current member only if its free-float value is at least **20% higher**, so the Index doesn't churn on small moves.
 
 Stablecoins are held separately as a defensive reserve, not as Index members.
 
-**Approved-token list.** The vault contract only accepts tokens on an on-chain approved list. Adding or removing a token needs ADASKET's multisig and takes effect only after a **7-day delay**, published on GitHub and the official channels, so holders can review the change and withdraw first if they disagree. Withdrawals are never affected by the list.
+**Approved-token list.** The vault contract only accepts tokens on an on-chain approved list. Adding or removing a token needs ADASKET's signature plus approval from independent stake pool operators (Section 12), and takes effect only after a **7-day delay**, published on GitHub and the official channels, so holders can review the change and withdraw first if they disagree. Withdrawals are never affected by the list.
 
 #### 5.3.2 Token health checks (weighting)
 
@@ -207,7 +207,7 @@ The value of one index token (its **Net Asset Value**, or NAV) is the total valu
 
 - Prices come from **at least two independent sources**: the **Orcfax** oracle and a **DEX pool** of the token against ADA. (Charli3, the other Cardano oracle, stopped running its feeds in 2026.) Which feed and pool price each token is part of the settings, so changing a price source waits 7 days like any other settings change.
 - The vault only trades when both prices are **fresh** (draft: oracle price under 1 hour old) and **agree** (draft: within 2%). A stale or missing price simply blocks trading until fresh prices return.
-- If the two sources disagree, **anyone** can pause the vault by showing the two prices on-chain, and ADASKET can pause it at any time. A pause stops **deposits and rebalancing** for a set period (draft: 24 hours). ADASKET can end it early.
+- If the two sources disagree, **anyone** can pause the vault by showing the two prices on-chain, and ADASKET can pause it at any time. A pause stops **deposits and rebalancing** for a set period (draft: 24 hours). Ending it early needs ADASKET's signature plus stake pool approvals.
 - A rebalance may lose at most a small trading cost (draft: 0.5% of the vault's value), and may not leave any token above its weight limit unless that token's weight went down.
 - Every one of these limits sits under a hard cap in the contract (for example, prices may never be allowed to differ by more than 10%), so no settings change can switch the protection off.
 - **Withdrawals in kind**, meaning the user receives their actual share of each token, remain available even while prices are paused.
@@ -442,7 +442,7 @@ Records are merged by website and name, then given a stage and a provisional Bui
 7. **Pause scope:** emergency pauses can stop deposits and rebalancing but can **never** block withdrawals.
 8. **Nothing to steal:** with no password or personal-data database, a breach of ADASKET's servers exposes no logins and no personal information. Funds sit in smart contracts and users' own wallets, not on servers.
 9. **Never your recovery phrase:** ADASKET will never ask for a recovery phrase or private key: not on the website, in support, or on social media. Anyone who asks is a scammer.
-10. **Enforced by the contracts:** every change to a basket needs ADASKET's multisig approval (Section 12). No ADA can leave a vault unless matching shares are burned, so not even ADASKET's keys can take holders' funds. Withdrawals need no approval and can't be blocked. Each of these rules has its own automated test, published with the code.
+10. **Enforced by the contracts:** every change to a basket needs ADASKET's signature, and the bigger ones also need approval from independent stake pool operators (Section 12). No ADA can leave a vault unless matching shares are burned, so not even ADASKET's keys can take holders' funds. Withdrawals need no approval and can't be blocked. Each of these rules has its own automated test, published with the code.
 11. **Post-quantum plan:** see Section 10.1.
 
 ### 10.1 Post-quantum plan
@@ -450,10 +450,10 @@ Records are merged by website and name, then given a stage and a provisional Bui
 Large quantum computers could one day weaken the signatures Cardano wallets use today (Ed25519), once a key's public half has been revealed by signing. Hashes, which identify addresses and contracts, are far less affected. ADASKET cannot change Cardano's cryptography, so it is built to have no single weak point and to move to stronger keys as soon as Cardano supports them:
 
 1. **Rotatable keys.** ADASKET's signing keys can be replaced through the contract without moving anyone's funds. When Cardano adds post-quantum signatures, ADASKET moves to them.
-2. **No single key.** Approvals need several of ADASKET's keys (for example 3 of 5). One broken key cannot approve anything, and the others can replace it.
+2. **No single key decides.** ADASKET signs, and independent stake pool operators must approve every bigger action (for example 2 of 3). A broken ADASKET key alone cannot change settings, rebalance or replace keys, and with the approvers' agreement it can be replaced.
 3. **Keys cannot take funds.** Even with every ADASKET key, no one can withdraw holders' funds without burning matching shares.
 4. **Exit is always open.** Withdrawals need no approval, so holders can leave or move to an upgraded vault at any time.
-5. **Keys kept out of sight.** ADASKET's keys live on hardware wallets, sign rarely and are rotated on a schedule. A key that has never signed has never revealed its public half.
+5. **Keys kept out of sight.** ADASKET's key and the approvers' keys live on hardware wallets, sign rarely and are rotated on a schedule. A key that has never signed has never revealed its public half.
 6. **Published response plan.** If Cardano announces a quantum threat or a post-quantum upgrade, ADASKET pauses new deposits (withdrawals stay open), rotates its keys, deploys a new vault version and lets holders move across.
 
 ---
@@ -471,7 +471,7 @@ Sustainability is a design requirement, not an afterthought.
 - **Where the fee goes:** to one public ADASKET treasury address, so anyone can see on-chain how much has been collected.
 - **What it pays for:** audits, servers, the batcher, data and development. A yearly public report shows income and spending.
 - **For scale:** with ₳1 million in the Index, 0.25% is about ₳2,500 a year; with ₳10 million, about ₳25,000.
-- **Changes:** the fee can only change within the cap, with ADASKET's multisig, and after a 7-day on-chain delay (Section 12).
+- **Changes:** the fee can only change within the cap, with ADASKET's signature and stake pool approvals, and after a 7-day on-chain delay (Section 12).
 - Part of the fee may be collected in stablecoins, so platform operations don't depend on ADA's price. **[TBD]**
 - The platform will **not** launch its own token at launch. Any future token would be considered only if there is a clear need. The ADASKET5 receipt (Section 9.1) is not a platform token: it only records a holder's share of a vault, is created and destroyed at the vault's fair value, and earns ADASKET nothing.
 - Funding sources: a modest, milestone-based Catalyst proposal, plus at least one non-treasury source, plus protocol fees from launch.
@@ -504,11 +504,28 @@ Making money is what keeps the platform running. Free shared infrastructure with
 
 Draft direction (the control model is built into the testnet contracts):
 
-- **Who is behind ADASKET:** ADASKET is a project of **LAD MEDIA** ([ladmedia.co](https://ladmedia.co)). LAD MEDIA builds the platform; ADASKET is the platform's architecture, design, engineering and brand. LAD MEDIA holds the copyright to the open-source code. Before mainnet, ADASKET is planned to become its own legal entity (for example a Wyoming DAO LLC) that holds the treasury, the multisig keys and the code, with LAD MEDIA as its builder. **[TBD]**
+- **Who is behind ADASKET:** ADASKET is a project of **LAD MEDIA** ([ladmedia.co](https://ladmedia.co)). LAD MEDIA builds the platform; ADASKET is the platform's architecture, design, engineering and brand. LAD MEDIA holds the copyright to the open-source code. Before mainnet, ADASKET is planned to become its own legal entity (for example a Wyoming DAO LLC) that holds the treasury, ADASKET's signing key and the code, with LAD MEDIA as its builder. **[TBD]**
 
-- **ADASKET's keys:** held in a multisignature wallet (e.g. 3-of-5), with signers disclosed. The contracts check these signatures on-chain.
+- **ADASKET is the only signer.** One ADASKET key, kept on a hardware wallet, signs every admin action. No one else can start an action.
+- **Stake pool operators approve.** Independent Cardano stake pool operators hold approver keys (draft: **3 approvers, 2 needed**). They can't start anything on their own; they approve or decline what ADASKET signs. The contracts check both on-chain, so ADASKET can't skip the approvers and the approvers can't act without ADASKET.
+
+| Action | ADASKET signs | Stake pool approvals |
+|---|---|---|
+| Withdraw | Not needed (no one's signature is) | Not needed |
+| Deposit (settled in batches) | Yes | Not needed |
+| Pause deposits and rebalancing | Yes, or anyone showing two prices that disagree | Not needed |
+| Cancel a waiting change | Yes | Not needed |
+| Create a vault | Yes | Yes |
+| Propose a change: approved-token list, fee, treasury, safety limits (then a 7-day wait) | Yes | Yes |
+| Apply a change after its 7 days | Anyone | Not needed |
+| Rebalance | Yes | Yes |
+| End a pause early | Yes | Yes |
+| Replace ADASKET's key or an approver | Yes | Yes |
+
+  The actions ADASKET can take alone only protect holders or let ADA in; everything that changes or trades the basket needs the approvers too.
+- **Approver rules (draft):** approvers are independent of ADASKET's team; the vault never stakes with an approver's own pool, so no approver has a say over who earns the vault's staking rewards; approvers disclose their holdings (Rule 11); their names, pools and keys are published on the Proof of Vault page; they agree to answer within 48 hours; and any approver can be replaced through the same approval rule. On the testnet, ADASKET holds stand-in approver keys; the stake pool operators join before mainnet. **[TBD]**: which operators, and whether approvers receive a disclosed fee.
 - **Timelock:** any parameter change takes effect only after a public delay, so users can exit first. Draft: **7 days** for the service fee and the approved-token list, enforced by the contract.
-- **What needs ADASKET's approval:** creating a vault, every deposit, every rebalance trade, changes to the basket and its weights, stake pool choices, deposit caps, pausing deposits and rebalancing, and changes to ADASKET's own signing keys. Nothing in a basket moves without it.
+- **Stake pool choices and deposit caps** are settings changes, so they follow the same rule: ADASKET signs, the approvers approve, and the change waits 7 days. Nothing in a basket moves without ADASKET.
 - **What ADASKET can never do:** take a holder's share, move ADA out of a vault without burning matching shares, or block or delay a withdrawal. Withdrawals need no one's approval, so they keep working even if ADASKET is offline.
 - **Long term:** move index decisions toward published rules and community oversight.
 
@@ -555,7 +572,7 @@ Several teams have pursued parts of this vision. We respect their work and desig
 |---|---|---|---|---|
 | **M1: Architecture and whitepaper** | Weeks 1–3 | This document, index rulebook, state flows (deposit, rebalance, redeem), fee and NAV maths, governance and escape-hatch design | Public GitHub repo plus walkthrough video | Mostly done: whitepaper, Index rulebook and calculator, control model, app screens |
 | **M2: Funding and setup** | Weeks 3–8 | Company formed in the chosen jurisdiction, legal review, funding secured (Catalyst plus a second source), auditor booked | Entity documents, funding confirmations, auditor engagement | Not started |
-| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on the Preview testnet | Open-source repo, live testnet demo, testnet transaction hashes | In progress: contracts stages 1–3 (78 tests passing: basket tokens, approved-token list, service fee, two-source price checks, safety pause, rebalancing limits), nightly data indexer and Builder Scoreboard data live |
+| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on the Preview testnet | Open-source repo, live testnet demo, testnet transaction hashes | In progress: contracts stages 1–3 (90 tests passing: ADASKET as signer with stake pool approvals, basket tokens, approved-token list, service fee, two-source price checks, safety pause, rebalancing limits), nightly data indexer and Builder Scoreboard data live |
 | **M4: Audit and fixes** | Months 4–5 | Independent audit, all critical and high findings fixed, parameters locked | Published audit report | Not started |
 | **M5: Guarded mainnet launch** | Months 5–6 | Cardano Top 5 Index live with low deposit caps and working redemptions | Live contract addresses and real mainnet transactions | Not started |
 | **M6: Growth** | Month 6+ | Caps raised against published criteria, wallet and DEX integrations, partner outreach | Targets: **[TBD]** active wallets and **[TBD]** TVL | Not started |
@@ -577,7 +594,7 @@ This is not financial advice. Using the platform involves real risk, including t
 - **Staking yield risk:** staking rewards vary and are paid in ADA, so their value moves with ADA's price.
 - **Regulatory risk:** rules for crypto products differ by country and can change.
 - **Operational risk:** batchers or infrastructure can fail. Mitigated by the guaranteed exit (Section 9.3).
-- **Cryptography risk (quantum computing):** Cardano signatures (Ed25519) could in future be weakened by large quantum computers. Vault funds are locked by contract rules rather than a single key, ADASKET's own keys are a multisig that can be rotated to post-quantum keys once Cardano supports them, no ADASKET key can withdraw holders' funds, and withdrawals never need approval, so holders can always move to an upgraded vault (Section 10.1). The security of each user's own wallet depends on Cardano's post-quantum roadmap.
+- **Cryptography risk (quantum computing):** Cardano signatures (Ed25519) could in future be weakened by large quantum computers. Vault funds are locked by contract rules rather than a single key, ADASKET's key and the approvers' keys can be rotated to post-quantum keys once Cardano supports them, no ADASKET key can withdraw holders' funds, and withdrawals never need approval, so holders can always move to an upgraded vault (Section 10.1). The security of each user's own wallet depends on Cardano's post-quantum roadmap.
 - **Key risk:** if ADASKET loses too many of its keys, new deposits and basket changes stop until keys are replaced. Holders' withdrawals are not affected.
 
 ---
@@ -593,7 +610,7 @@ Feedback is especially welcome on these:
 5. Stake pool selection policy
 6. Milestone verification model for Go Public
 7. The service fee (draft: 0.25% per year, capped at 0.50%) and the stablecoin share of fees
-8. Governance structure and multisig signers
+8. Which stake pool operators approve, how many approvals are needed, and whether approvers are paid
 9. Choice of risk-rating provider for the Marketplace
 10. Builder Score weights, penalties and anti-gaming filters
 11. A separate score for mature, live projects, including the Value Accrual pillar
@@ -610,6 +627,7 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 |---|---|
 | **ADA** | Cardano's native cryptocurrency |
 | **Approved-token list** | The on-chain list of tokens a vault may hold; changes wait 7 days |
+| **Approver** | A stake pool operator whose key must approve ADASKET's bigger actions on-chain, for example 2 of 3. Approvers can't act on their own |
 | **Conflict of interest** | When ADASKET's own people hold or are part of a token, which bars it from every basket |
 | **Aiken** | A smart-contract language for Cardano |
 | **Builder Score** | ADASKET's 0–100 ranking of early-stage projects by progress, traction, delivery, capital efficiency and transparency |
@@ -623,7 +641,6 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **eUTXO** | Cardano's transaction model, where state lives in discrete outputs |
 | **In-kind** | Paid or withdrawn as the actual tokens, not converted into ADA |
 | **ISPO** | Initial Stake Pool Offering: funding a project with staking rewards |
-| **Multisig** | A wallet or rule that needs several keys to sign, for example 3 of 5 |
 | **NAV** | Net Asset Value: the value of one ADASKET5 receipt |
 | **Receipt token** | A token that records your share of a vault, like a claim ticket; ADASKET5 for the Top 5 Index |
 | **Non-custodial** | Users keep control of their funds; no company can take them |

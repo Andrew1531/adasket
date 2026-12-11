@@ -32,9 +32,9 @@ Later: milestone escrow and the ISPO option for Go Public (§8).
 
 | # | Milestone | Status |
 |---|---|---|
-| 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, ADASKET multisig approval, tests | Done (32 tests passing) |
+| 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, ADASKET approval, tests | Done (32 tests passing; since v0.11 ADASKET signs and stake pool operators approve) |
 | 2 | Basket assets in the vault: in-kind deposits and redemptions, approved-token list with a 7-day delay, service fee (0.25%/yr, capped at 0.50% in the contract) | Done (56 tests passing) |
-| 3 | Price safety: Orcfax + DEX pool prices, automatic pause, rebalancing trades with weight and trading-cost limits | In progress: price checks, pause and rebalancing limits done (78 tests passing). Next: a pool adapter per DEX (Minswap V2 keeps its reserves in the pool datum) and checking Orcfax's live datum on Preview |
+| 3 | Price safety: Orcfax + DEX pool prices, automatic pause, rebalancing trades with weight and trading-cost limits | In progress: price checks, pause and rebalancing limits done (90 tests passing). Next: a pool adapter per DEX (Minswap V2 keeps its reserves in the pool datum) and checking Orcfax's live datum on Preview |
 | 4 | Staking: vault ADA delegated to independent pools, rewards counted in the share price | |
 | 5 | Off-chain code (Lucid Evolution or MeshJS), batcher bot, Preview testnet deployment | |
 | 6 | Independent audit, then mainnet | |

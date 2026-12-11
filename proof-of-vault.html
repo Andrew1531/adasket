@@ -11,9 +11,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proof of Vault · ADASKET</title>
-<meta name="description" content="Everything in the ADASKET vault, read straight from the Cardano blockchain: holdings, fees, signers and pending changes.">
+<meta name="description" content="Everything in the ADASKET vault, read straight from the Cardano blockchain: holdings, fees, who signs and approves, and pending changes.">
 <meta property="og:title" content="Proof of Vault · ADASKET">
-<meta property="og:description" content="Everything in the ADASKET vault, read straight from the Cardano blockchain: holdings, fees, signers and pending changes.">
+<meta property="og:description" content="Everything in the ADASKET vault, read straight from the Cardano blockchain: holdings, fees, who signs and approves, and pending changes.">
 <meta property="og:image" content="https://adasket.net/assets/adasket-social-preview.png">
 <meta property="og:url" content="https://adasket.net/proof-of-vault.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -61,7 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div style="flex:999 1 420px">
 <p class="small" style="font-weight:700;color:#8A5A00">EXAMPLE · PENDING CHANGE · WAITING OUT THE 7-DAY DELAY</p>
 <h2 style="font-size:24px;margin-top:6px">Add Project 6 to the approved-token list</h2>
-<p class="mt-16">Proposed by 2 of 3 ADASKET signers. Until it takes effect nothing changes. If you don't agree, you can withdraw your full share before then.</p>
+<p class="mt-16">Signed by ADASKET and approved by 2 of 3 stake pool operators. Until it takes effect nothing changes. If you don't agree, you can withdraw your full share before then.</p>
 <div class="flex mt-16"><span class="btn btn-primary btn-sm" aria-disabled="true">Withdraw before this applies</span><span class="small">(works once the vault is live)</span></div>
 </div>
 <div class="card" style="flex:1 1 260px;border-color:#F2D9A6">
@@ -97,15 +97,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="card"><h3>Service fee</h3>
 <div class="rows"><div><span>Rate</span><span>0.25% a year</span></div><div><span>Hard cap in the contract</span><span>0.50% a year</span></div><div><span>Collected to date</span><span>1,284.6 ADASKET5</span></div><div><span>Treasury address</span><span class="mono">addr1q9…7twx</span></div></div>
 <p class="small mt-16">The fee is paid as new ADASKET5 to a public address. No token ever leaves the vault for it.</p></div>
-<div class="card"><h3>Who can approve <span class="badge b-blue">2 of 3</span></h3>
-<div class="rows"><div><span>Signer 1</span><span class="mono">key a1f3…9c20</span></div><div><span>Signer 2</span><span class="mono">key 7be0…41d8</span></div><div><span>Signer 3</span><span class="mono">key c45a…e7b3</span></div></div>
-<p class="small mt-16">Signers approve deposits, rebalancing and proposals. A change of signers also needs 2 of 3 and shows up here.</p></div>
+<div class="card"><h3>Who signs</h3>
+<div class="rows"><div><span>ADASKET (only signer)</span><span class="mono">key a1f3…9c20</span></div></div>
+<h3 class="mt-24">Who approves <span class="badge b-blue">2 of 3</span></h3>
+<div class="rows"><div><span>Stake pool [POOL 1]</span><span class="mono">key 7be0…41d8</span></div><div><span>Stake pool [POOL 2]</span><span class="mono">key c45a…e7b3</span></div><div><span>Stake pool [POOL 3]</span><span class="mono">key 3d92…b0a6</span></div></div>
+<p class="small mt-16">ADASKET signs every action. Proposals, rebalancing, ending a pause and key changes also need 2 of 3 independent stake pool operators to approve. Approvers can't act on their own, and the vault never stakes with an approver's pool.</p></div>
 </div>
 </div>
 
 <div class="panel-dark mt-24">
 <h2 style="font-size:26px">What no signature can do</h2>
-<p class="mt-16">These are rules in the smart contract, not promises. Not even all three ADASKET signers together can break them.</p>
+<p class="mt-16">These are rules in the smart contract, not promises. Not even ADASKET and every approver together can break them.</p>
 <div class="grid grid-3">
 <div class="card"><h3>Take your share</h3><p>Nothing leaves the vault unless matching ADASKET5 is burned by its owner.</p></div>
 <div class="card"><h3>Block a withdrawal</h3><p>Withdrawing in kind never needs a signature, even during a pause.</p></div>

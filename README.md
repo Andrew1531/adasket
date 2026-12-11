@@ -56,7 +56,7 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 
 ## Contracts
 
-The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Built and tested so far (78 tests): the vault and its ADASKET5 receipt token, batching, ADASKET's approval on every basket change, withdrawals that never need approval, basket tokens, the approved-token list with a 7-day delay, the service fee capped at 0.50% a year, two-source price checks (Orcfax and a DEX pool) and the safety pause. See the [contracts plan](docs/contracts-plan.md) for what comes next. No mainnet ADA or tokens go in until an independent audit is published.
+The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Built and tested so far (90 tests): the vault and its ADASKET5 receipt token, batching, ADASKET as the only signer with independent stake pool operators approving every bigger action, withdrawals that never need approval, basket tokens, the approved-token list with a 7-day delay, the service fee capped at 0.50% a year, two-source price checks (Orcfax and a DEX pool) and the safety pause. See the [contracts plan](docs/contracts-plan.md) for what comes next. No mainnet ADA or tokens go in until an independent audit is published.
 
 ## Open data
 

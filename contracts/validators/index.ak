@@ -11,10 +11,14 @@
 //// withdrawals are never paused. Staking comes next.
 ////
 //// Who controls what:
-//// - ADASKET (its multisig: `threshold` of `admins` must sign) approves creating the vault,
-////   every deposit, any change to its own signing keys, and proposes settings changes
-////   (approved-token list, fee, treasury). Proposals wait 7 days before anyone can apply
-////   them, so holders can leave first.
+//// - ADASKET is the only signer. Its one key (`signer`) signs every admin action, and
+////   that key alone can: let deposits in, pause, and cancel a pending change.
+//// - Stake pool operators approve. The bigger actions also need `approvals` of the
+////   `approvers` keys (independent Cardano stake pool operators, for example 2 of 3):
+////   creating the vault, proposing a settings change (approved-token list, fee,
+////   treasury), rebalancing, resuming after a pause, and changing any of these keys.
+////   Approvers can never act without ADASKET, and ADASKET can never do these alone.
+////   Proposals still wait 7 days before anyone can apply them, so holders can leave first.
 //// - Withdrawals never need ADASKET: a holder can always burn shares and take their
 ////   fair part of every token in the vault. ADASKET can never take anyone's share.
 //// - The fee is paid by minting new shares to the public treasury, at most fee_bps per
@@ -28,11 +32,11 @@
 //// - Redeeming: for every holding, amount taken <= shares burned x amount held / shares.
 //// - Only ADA and tokens on the approved-token list can come in; anything else can only
 ////   leave (so a token removed from the list can still be withdrawn).
-//// - Rebalance (ADASKET only): every token the vault holds before or after must have two
+//// - Rebalance (ADASKET + pool approvals): every token the vault holds before or after must have two
 ////   fresh prices that agree. The vault may not lose more than the allowed trading cost,
 ////   and no token may end above its weight limit unless its weight went down.
 //// - Pause: anyone can pause by showing two fresh prices that disagree; ADASKET can pause
-////   or resume at any time. A pause stops deposits and rebalancing, never withdrawals.
+////   at any time; resuming needs ADASKET + pool approvals. A pause stops deposits and rebalancing, never withdrawals.
 
 use adasket/price.{Agree, Disagree, Price}
 use adasket/types.{
@@ -63,9 +67,9 @@ validator index(seed: OutputReference) {
         expect vault.address.payment_credential == Script(policy_id)
         expect only_ada_and_nft(vault, policy_id)
         let d = vault_datum(vault)
-        expect valid_admins(d.admins, d.threshold)
+        expect valid_keys(d)
         expect valid_settings(d.settings, policy_id)
-        expect approved(self.extra_signatories, d.admins, d.threshold)
+        expect approved(self.extra_signatories, d)
         d.shares == 0 && d.pending == None && d.paused_until == 0
       }
       Shares -> {
@@ -98,28 +102,29 @@ validator index(seed: OutputReference) {
     let held = holdings(own.output.value, policy_id)
     let after = holdings(next.value, policy_id)
     let delta = assets.quantity_of(self.mint, policy_id, share_name)
-    let adasket_approved = approved(
-      self.extra_signatories,
-      d.admins,
-      d.threshold,
-    )
+    // ADASKET signed (enough for the protective actions).
+    let adasket_signed = list.has(self.extra_signatories, d.signer)
+    // ADASKET signed and enough stake pool operators approved (the bigger actions).
+    let pools_approved = approved(self.extra_signatories, d)
     when redeemer is {
       Settle -> {
-        // Withdrawals never need ADASKET. Everything else does.
-        expect delta < 0 || adasket_approved
+        // Withdrawals never need ADASKET. Deposits need ADASKET's signature.
+        expect delta < 0 || adasket_signed
         // Deposits wait while prices are paused. Withdrawals never do.
         expect delta <= 0 || not_paused(self.validity_range, d.paused_until)
-        // ADASKET's signing keys change only with ADASKET's approval, and stay usable.
+        // The signer and approver keys change only with ADASKET + pool approvals,
+        // and must stay usable.
         expect
-          nd.admins == d.admins && nd.threshold == d.threshold || adasket_approved
-        expect valid_admins(nd.admins, nd.threshold)
+          nd.signer == d.signer && nd.approvers == d.approvers && nd.approvals == d.approvals || pools_approved
+        expect valid_keys(nd)
         // Settings, fee clock and proposals can't change here.
         expect
           nd == VaultDatum {
             ..d,
             shares: d.shares + delta,
-            admins: nd.admins,
-            threshold: nd.threshold,
+            signer: nd.signer,
+            approvers: nd.approvers,
+            approvals: nd.approvals,
           }
         expect nd.shares >= 0
         expect only_listed_come_in(held, after, d.settings)
@@ -150,7 +155,7 @@ validator index(seed: OutputReference) {
         )
       }
       ProposeChange -> {
-        expect adasket_approved && delta == 0
+        expect pools_approved && delta == 0
         expect Some(Pending { settings, effective_at }) = nd.pending
         expect valid_settings(settings, policy_id)
         expect effective_at >= end_time(self.validity_range) + change_delay
@@ -168,12 +173,13 @@ validator index(seed: OutputReference) {
         only_ada_added(held, after)
       }
       CancelChange -> {
-        expect adasket_approved && delta == 0
+        // Cancelling only protects holders, so ADASKET's signature is enough.
+        expect adasket_signed && delta == 0
         expect nd == VaultDatum { ..d, pending: None }
         only_ada_added(held, after)
       }
       Rebalance -> {
-        expect adasket_approved && delta == 0
+        expect pools_approved && delta == 0
         expect not_paused(self.validity_range, d.paused_until)
         expect nd == d
         expect only_listed_come_in(held, after, d.settings)
@@ -189,7 +195,7 @@ validator index(seed: OutputReference) {
         expect delta == 0
         let latest = end_time(self.validity_range)
         expect
-          adasket_approved || list.any(
+          adasket_signed || list.any(
             d.settings.prices,
             fn(src) {
               when
@@ -210,7 +216,7 @@ validator index(seed: OutputReference) {
         only_ada_added(held, after)
       }
       Resume -> {
-        expect adasket_approved && delta == 0
+        expect pools_approved && delta == 0
         expect nd == VaultDatum { ..d, paused_until: 0 }
         only_ada_added(held, after)
       }
@@ -277,18 +283,23 @@ pub fn fee_within_rate(
   minted * bps * year_ms <= shares * fee_bps * elapsed
 }
 
-/// True when at least `threshold` of ADASKET's keys signed the transaction.
-pub fn approved(
-  signers: List<VerificationKeyHash>,
-  admins: List<VerificationKeyHash>,
-  threshold: Int,
-) -> Bool {
-  list.count(admins, fn(a) { list.has(signers, a) }) >= threshold
+/// True when ADASKET signed and at least `approvals` of the stake pool approvers signed.
+pub fn approved(signers: List<VerificationKeyHash>, d: VaultDatum) -> Bool {
+  list.has(signers, d.signer) && list.count(
+    d.approvers,
+    fn(a) { list.has(signers, a) },
+  ) >= d.approvals
 }
 
-/// A usable signer set: no duplicates, and a threshold between 1 and the number of keys.
-fn valid_admins(admins: List<VerificationKeyHash>, threshold: Int) -> Bool {
-  threshold >= 1 && threshold <= list.length(admins) && list.unique(admins) == admins
+/// Usable keys: approvers distinct and separate from ADASKET's key, and an approval
+/// count between 1 and the number of approvers.
+fn valid_keys(d: VaultDatum) -> Bool {
+  and {
+    d.approvals >= 1,
+    d.approvals <= list.length(d.approvers),
+    list.unique(d.approvers) == d.approvers,
+    !list.has(d.approvers, d.signer),
+  }
 }
 
 /// Fee within the hard cap, a short list of distinct outside tokens, a price source for
@@ -489,7 +500,10 @@ fn treasury() -> Address {
   address.from_verification_key(#"7e")
 }
 
-const admins: List<VerificationKeyHash> = [#"a1", #"a2", #"a3"]
+/// ADASKET's key, and three stake pool operators' keys.
+const adasket_key: VerificationKeyHash = #"ad"
+
+const pool_keys: List<VerificationKeyHash> = [#"51", #"52", #"53"]
 
 /// The approved-token list holds one token, MIN.
 fn settings() -> Settings {
@@ -519,8 +533,9 @@ fn settings() -> Settings {
 fn datum(shares: Int) -> VaultDatum {
   VaultDatum {
     shares,
-    admins,
-    threshold: 2,
+    signer: adasket_key,
+    approvers: pool_keys,
+    approvals: 2,
     settings: settings(),
     fee_paid_until: 0,
     pending: None,
@@ -528,9 +543,19 @@ fn datum(shares: Int) -> VaultDatum {
   }
 }
 
-/// Two of ADASKET's three keys sign.
+/// ADASKET signs and two of the three stake pool operators approve.
 fn signed(tx: Transaction) -> Transaction {
-  Transaction { ..tx, extra_signatories: [#"a1", #"a3"] }
+  Transaction { ..tx, extra_signatories: [#"ad", #"51", #"53"] }
+}
+
+/// ADASKET signs alone.
+fn adasket_only(tx: Transaction) -> Transaction {
+  Transaction { ..tx, extra_signatories: [#"ad"] }
+}
+
+/// Only the stake pool operators sign, without ADASKET.
+fn pools_only(tx: Transaction) -> Transaction {
+  Transaction { ..tx, extra_signatories: [#"51", #"52", #"53"] }
 }
 
 fn holding(lovelace: Int, min: Int) -> Value {
@@ -772,6 +797,14 @@ test init_without_adasket_fails() fail {
   index.mint(seed_ref, Init, policy, init_tx(datum(0)))
 }
 
+test init_without_pool_approvals_fails() fail {
+  index.mint(seed_ref, Init, policy, adasket_only(init_tx(datum(0))))
+}
+
+test init_by_pools_without_adasket_fails() fail {
+  index.mint(seed_ref, Init, policy, pools_only(init_tx(datum(0))))
+}
+
 test init_fee_above_cap_fails() fail {
   let d = VaultDatum {
     ..datum(0),
@@ -847,14 +880,24 @@ test deposit_without_adasket_fails() fail {
   )
 }
 
-test deposit_with_only_one_of_two_signatures_fails() fail {
+test deposit_needs_only_adasket() {
   let tx = settle_tx(
     base(),
     100_000_000,
     holding(150_000_000, 1_500),
     50_000_000,
   )
-  settles(Transaction { ..tx, extra_signatories: [#"a2"] }, 100_000_000)
+  settles(adasket_only(tx), 100_000_000)
+}
+
+test pools_cannot_let_deposits_in_without_adasket() fail {
+  let tx = settle_tx(
+    base(),
+    100_000_000,
+    holding(150_000_000, 1_500),
+    50_000_000,
+  )
+  settles(pools_only(tx), 100_000_000)
 }
 
 test stranger_signatures_do_not_count() fail {
@@ -876,7 +919,7 @@ fn with_next_admins(
   t: Int,
 ) -> Transaction {
   expect [o] = tx.outputs
-  let d = VaultDatum { ..datum(100_000_000), admins: next, threshold: t }
+  let d = VaultDatum { ..datum(100_000_000), approvers: next, approvals: t }
   Transaction { ..tx, outputs: [Output { ..o, datum: InlineDatum(d) }] }
 }
 
@@ -888,22 +931,33 @@ test changing_adasket_keys_needs_approval() fail {
 test withdrawal_cannot_sneak_in_a_key_change() fail {
   let tx = settle_tx(base(), 100_000_000, holding(60_000_000, 600), -40_000_000)
   expect [o] = tx.outputs
-  let d = VaultDatum { ..datum(60_000_000), admins: [#"e1"], threshold: 1 }
+  let d = VaultDatum { ..datum(60_000_000), approvers: [#"e1"], approvals: 1 }
   settles(
     Transaction { ..tx, outputs: [Output { ..o, datum: InlineDatum(d) }] },
     100_000_000,
   )
 }
 
-test adasket_can_rotate_its_keys() {
+test pool_approvers_can_be_replaced_with_approval() {
   let tx = signed(settle_tx(base(), 100_000_000, base(), 0))
-  settles(with_next_admins(tx, [#"a1", #"a3", #"a4"], 2), 100_000_000)
+  settles(with_next_admins(tx, [#"51", #"53", #"54"], 2), 100_000_000)
+}
+
+test adasket_alone_cannot_replace_the_approvers() fail {
+  let tx = adasket_only(settle_tx(base(), 100_000_000, base(), 0))
+  settles(with_next_admins(tx, [#"e1"], 1), 100_000_000)
 }
 
 test keys_must_stay_usable() fail {
-  // A threshold higher than the number of keys would lock ADASKET out forever.
+  // Needing more approvals than there are approvers would lock the vault's admin forever.
   let tx = signed(settle_tx(base(), 100_000_000, base(), 0))
-  settles(with_next_admins(tx, [#"a1"], 2), 100_000_000)
+  settles(with_next_admins(tx, [#"51"], 2), 100_000_000)
+}
+
+test adasket_cannot_approve_itself() fail {
+  // ADASKET's own key can't also count as a pool approval.
+  let tx = signed(settle_tx(base(), 100_000_000, base(), 0))
+  settles(with_next_admins(tx, [#"ad", #"51"], 2), 100_000_000)
 }
 
 // Service fee --------------------------------------------------------------------
@@ -1062,6 +1116,20 @@ test propose_change_needs_adasket() fail {
   run(tx, datum(100_000_000), ProposeChange)
 }
 
+test propose_change_needs_pool_approvals() fail {
+  let tx = adasket_only(
+    change_tx(datum(100_000_000), proposal(8 * day), between(0, day)),
+  )
+  run(tx, datum(100_000_000), ProposeChange)
+}
+
+test pools_cannot_propose_without_adasket() fail {
+  let tx = pools_only(
+    change_tx(datum(100_000_000), proposal(8 * day), between(0, day)),
+  )
+  run(tx, datum(100_000_000), ProposeChange)
+}
+
 test propose_change_shorter_than_7_days_fails() fail {
   let tx = signed(
     change_tx(datum(100_000_000), proposal(8 * day - 1), between(0, day)),
@@ -1117,6 +1185,13 @@ test apply_cannot_push_the_fee_clock_ahead() fail {
 
 test cancel_change_ok() {
   let tx = signed(change_tx(proposal(8 * day), datum(100_000_000), from(day)))
+  run(tx, proposal(8 * day), CancelChange)
+}
+
+test adasket_alone_can_cancel_a_change() {
+  let tx = adasket_only(
+    change_tx(proposal(8 * day), datum(100_000_000), from(day)),
+  )
   run(tx, proposal(8 * day), CancelChange)
 }
 
@@ -1278,6 +1353,22 @@ test rebalance_needs_adasket() fail {
   )
 }
 
+test rebalance_needs_pool_approvals() fail {
+  run(
+    adasket_only(trade_tx(sell(9_960_000_000), good_prices(), datum(100))),
+    datum(100),
+    Rebalance,
+  )
+}
+
+test pools_cannot_rebalance_without_adasket() fail {
+  run(
+    pools_only(trade_tx(sell(9_960_000_000), good_prices(), datum(100))),
+    datum(100),
+    Rebalance,
+  )
+}
+
 test rebalance_above_weight_limit_fails() fail {
   // Buying more MIN takes it from 33% to 40% of the vault, over the 30% limit.
   let after = assets.from_lovelace(90_000_000_000)
@@ -1367,7 +1458,7 @@ test pause_without_evidence_fails() fail {
 }
 
 test adasket_can_pause_any_time() {
-  run(signed(pause_tx([], now + one_day)), datum(100), Pause)
+  run(adasket_only(pause_tx([], now + one_day)), datum(100), Pause)
 }
 
 test pause_must_last_the_full_period() fail {
@@ -1429,4 +1520,16 @@ test resume_needs_adasket() fail {
     VaultDatum { ..datum(100), paused_until: now + one_day },
     Resume,
   )
+}
+
+test resume_needs_pool_approvals() fail {
+  run(
+    adasket_only(resume_tx()),
+    VaultDatum { ..datum(100), paused_until: now + one_day },
+    Resume,
+  )
+}
+
+test pools_cannot_pause_without_adasket_or_evidence() fail {
+  run(pools_only(pause_tx([], now + one_day)), datum(100), Pause)
 }

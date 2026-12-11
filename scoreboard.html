@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builder Scoreboard · ADASKET</title>
+<meta name="description" content="Every Cardano project that applied for community funding, ranked on what it builds and delivers. Price is never part of the score.">
+<meta property="og:title" content="Builder Scoreboard · ADASKET">
+<meta property="og:description" content="Every Cardano project that applied for community funding, ranked on what it builds and delivers. Price is never part of the score.">
+<meta property="og:image" content="https://adasket.net/assets/adasket-social-preview.png">
+<meta property="og:url" content="https://adasket.net/scoreboard.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@adasket_">
+<meta name="theme-color" content="#002A5C">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/adasket-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<!-- ADASKET · The Cardano Market · https://adasket.net · Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. SPDX-License-Identifier: Apache-2.0 -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/"><img src="/assets/adasket-icon.png" alt=""><span>ADASKET</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/">Home</a>
+<a href="/top5.html">Top 5 Index</a>
+<a href="/scoreboard.html" aria-current="page">Scoreboard</a>
+<a href="/proof-of-vault.html">Proof of Vault</a>
+<a href="/testnet.html">Testnet</a>
+<a href="/whitepaper.html">Whitepaper</a>
+</nav>
+<a class="btn btn-primary btn-sm" href="/testnet.html#join">Join the testnet list</a>
+</div>
+</header>
+<div class="notice" role="note"><div class="wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B07A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg><span><strong>In development.</strong> Nothing is live and no deposits are accepted. There is no wallet to connect yet: anyone asking you to connect or send funds is not ADASKET.</span></div></div>
+
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="kicker">Live data · updated nightly</p>
+<h1>Builder Scoreboard</h1>
+<p class="intro">Every Cardano project that has publicly applied for community funding, such as a Project Catalyst proposal, ranked within its stage on what it builds and delivers. Price is never part of the score.</p>
+</div></section>
+<section class="block" style="padding-top:24px"><div class="wrap split">
+<div class="main" data-scoreboard data-limit="25" data-start="early-mainnet">
+<div class="tabs" role="tablist" aria-label="Stage">
+<button type="button" role="tab" data-stage="early-mainnet" aria-selected="true">Early Mainnet</button>
+<button type="button" role="tab" data-stage="testnet" aria-selected="false">Testnet</button>
+<button type="button" role="tab" data-stage="idea" aria-selected="false">Idea</button>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th class="num">Rank</th><th>Project</th><th>Builder Score</th><th class="num">Transactions, 30 days</th><th class="num">Value locked</th><th class="num">Proposals funded</th></tr></thead>
+<tbody><tr><td colspan="6" class="muted">Loading live data…</td></tr></tbody></table></div>
+<p class="small mt-16" data-meta></p>
+<p class="small">The full data for all <span data-total></span> projects is open on <a href="https://github.com/Andrew1531/adasket/tree/main/data">GitHub</a>.</p>
+</div>
+<div class="side">
+<div class="card"><h3>How the score works</h3>
+<div class="rows"><div><span>Build progress</span><span>35%</span></div><div><span>Traction (real users)</span><span>25%</span></div><div><span>Delivery record</span><span>20%</span></div><div><span>Capital efficiency</span><span>10%</span></div><div><span>Transparency</span><span>10%</span></div></div>
+<p class="small mt-16">Penalties: −10 for each missed milestone, −10 for 30+ days without a public update, −25 for an unresolved security incident, −25 for team tokens sold outside the vesting schedule.</p></div>
+<div class="card"><h3>Is your project's data wrong?</h3><p>Missing, merged with another project, in the wrong stage or showing wrong numbers? Tell us and we fix the data in public. Scores are never changed for payment.</p><a class="btn btn-ghost btn-sm mt-16" href="https://github.com/Andrew1531/adasket/issues">Report it on GitHub</a></div>
+<div class="callout"><strong>Data, not advice.</strong> Stages and scores are automatic drafts until reviewed. A high score is not a reason to buy anything.</div>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© 2026 LAD MEDIA · ADASKET is a project of <a href="https://ladmedia.co">LAD MEDIA</a> · adasket.net</span>
+<span class="links"><a href="/whitepaper.html">Whitepaper</a><a href="https://x.com/adasket_">X @adasket_</a><a href="https://github.com/Andrew1531/adasket">GitHub</a><a href="mailto:hello@adasket.net">hello@adasket.net</a></span>
+<p class="fine">ADASKET is in development. Nothing here is financial advice. Crypto assets are volatile and can lose most or all of their value. Example numbers are marked as examples. The Builder Scoreboard and the candidate screen are drafts made automatically from public data. Official channels are listed above; anything claiming to be ADASKET elsewhere is not official.</p>
+</div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

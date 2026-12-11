@@ -156,6 +156,19 @@ export async function main(argv = process.argv.slice(2)) {
     const list = scoreboard.filter((p) => p.stage === stage).map(slimEntry);
     await writeJson(join(outDir, 'scoreboard', `${file}.json`), { ...header, stage, count: list.length, weights: WEIGHTS, projects: list });
   }
+  // A small file for the website's front page: the top 25 of each stage, a few fields each.
+  const tiny = (p) => ({
+    rank: p.rankInStage, name: p.name, category: p.category ?? null, stage: p.stage,
+    score: p.builderScore?.score ?? null, provisional: p.builderScore?.provisional ?? true,
+    tx30d: p.metrics?.txCount30d ?? null, tvlUsd: p.metrics?.tvlUsd ?? null,
+    funded: p.funding?.totals?.funded ?? 0, applied: p.funding?.totals?.applied ?? 0,
+    website: p.links?.website ?? null,
+  });
+  const top = {};
+  for (const stage of ['Early Mainnet', 'Testnet', 'Idea']) {
+    top[stage] = scoreboard.filter((p) => p.stage === stage).slice(0, 25).map((p) => tiny(slimEntry(p)));
+  }
+  await writeJson(join(outDir, 'scoreboard', 'top.json'), { ...header, byStage: counts, weights: WEIGHTS, top });
   await writeJson(join(outDir, 'sources.json'), { generatedAt, sources: report });
   log(`Wrote ${outDir}/projects.json, scoreboard.json, sources.json`);
   return { projects, scoreboard, report };

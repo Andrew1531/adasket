@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-10T22:51:27.907Z",
+ "fetchedAt": "2026-12-11T23:38:28.083Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7355412
+    "tvlUsd": 7253280
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 70171
+    "tvlUsd": 70499
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10062158
+    "tvlUsd": 10042050
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4197487
+    "tvlUsd": 4194355
    }
   },
   {
@@ -134,22 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 545838
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Strike Finance Perpetuals",
-   "website": "https://www.strikefinance.org/",
-   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
-   "category": "Derivatives",
-   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
-   "github": null,
-   "twitter": "https://x.com/strikeperps",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1442506
+    "tvlUsd": 521421
    }
   },
   {
@@ -164,7 +149,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3131800
+    "tvlUsd": 3167965
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Strike Finance Perpetuals",
+   "website": "https://www.strikefinance.org/",
+   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
+   "category": "Derivatives",
+   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
+   "github": null,
+   "twitter": "https://x.com/strikeperps",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1419378
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3022959
+    "tvlUsd": 2953296
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2921956
+    "tvlUsd": 2791144
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2597964
+    "tvlUsd": 2583164
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2415001
+    "tvlUsd": 2391037
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2383639
+    "tvlUsd": 2352553
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2211662
+    "tvlUsd": 2196564
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1213964
+    "tvlUsd": 1201274
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 145388
+    "tvlUsd": 142486
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 618939
+    "tvlUsd": 609917
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 353750
+    "tvlUsd": 350381
    }
   },
   {
@@ -329,22 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 345581
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V2",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v2",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 311144
+    "tvlUsd": 341155
    }
   },
   {
@@ -359,7 +344,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 76855
+    "tvlUsd": 78893
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V2",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v2",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 307431
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 228316
+    "tvlUsd": 226801
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 191214
+    "tvlUsd": 189441
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 96848
+    "tvlUsd": 96336
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 86728
+    "tvlUsd": 84857
    }
   },
   {
@@ -449,7 +449,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 70633
+    "tvlUsd": 68780
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34118
+    "tvlUsd": 33349
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33459
+    "tvlUsd": 32958
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27285
+    "tvlUsd": 26625
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19381
+    "tvlUsd": 18883
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10190
+    "tvlUsd": 9339
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5159
+    "tvlUsd": 5082
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4691
+    "tvlUsd": 4618
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3101
+    "tvlUsd": 3041
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1835
+    "tvlUsd": 1794
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1223
+    "tvlUsd": 1216
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 826
+    "tvlUsd": 815
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 686
+    "tvlUsd": 679
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 195
+    "tvlUsd": 192
    }
   },
   {

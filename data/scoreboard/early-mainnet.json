@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:51:28.183Z",
+ "generatedAt": "2026-12-11T23:38:28.306Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Early Mainnet",
@@ -27,12 +27,12 @@
     "twitter": "https://x.com/liqwidfinance"
    },
    "metrics": {
-    "txCount30d": 3994,
+    "txCount30d": 4281,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 2921956
+    "tvlUsd": 2791144
    },
    "builderScore": {
     "provisional": true,
@@ -330,7 +330,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2383639
+    "tvlUsd": 2352553
    },
    "builderScore": {
     "provisional": true,
@@ -396,12 +396,12 @@
     "twitter": "https://x.com/splashprotocol"
    },
    "metrics": {
-    "txCount30d": 11099,
+    "txCount30d": 10416,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 1213964
+    "tvlUsd": 1201274
    },
    "builderScore": {
     "provisional": true,
@@ -478,12 +478,12 @@
     "twitter": "https://x.com/VyFiOfficial"
    },
    "metrics": {
-    "txCount30d": 5435,
+    "txCount30d": 5686,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 345581
+    "tvlUsd": 341155
    },
    "builderScore": {
     "provisional": true,
@@ -646,7 +646,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 96848
+    "tvlUsd": 96336
    },
    "builderScore": {
     "provisional": true,
@@ -730,20 +730,20 @@
     "twitter": "https://x.com/MuesliSwapTeam"
    },
    "metrics": {
-    "txCount30d": 659,
+    "txCount30d": 687,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 70633
+    "tvlUsd": 68780
    },
    "builderScore": {
     "provisional": true,
-    "score": 74,
+    "score": 73,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 64,
+     "traction": 62,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -822,12 +822,12 @@
     "twitter": "https://x.com/MinswapDEX"
    },
    "metrics": {
-    "txCount30d": 167856,
+    "txCount30d": 169442,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 10062158
+    "tvlUsd": 10042050
    },
    "builderScore": {
     "provisional": true,
@@ -918,7 +918,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 191214
+    "tvlUsd": 189441
    },
    "builderScore": {
     "provisional": true,
@@ -1002,12 +1002,12 @@
     "twitter": "https://x.com/SundaeSwap"
    },
    "metrics": {
-    "txCount30d": 40848,
+    "txCount30d": 45393,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 3131800
+    "tvlUsd": 3167965
    },
    "builderScore": {
     "provisional": true,
@@ -1085,12 +1085,12 @@
     "twitter": "https://x.com/Indigo_protocol"
    },
    "metrics": {
-    "txCount30d": 3136,
+    "txCount30d": 3550,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 2415001
+    "tvlUsd": 2391037
    },
    "builderScore": {
     "provisional": true,
@@ -1179,7 +1179,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 228316
+    "tvlUsd": 226801
    },
    "builderScore": {
     "provisional": true,
@@ -1271,12 +1271,12 @@
     "twitter": "https://x.com/wingriderscom"
    },
    "metrics": {
-    "txCount30d": 22256,
+    "txCount30d": 22682,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 618939
+    "tvlUsd": 609917
    },
    "builderScore": {
     "provisional": true,
@@ -1361,7 +1361,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 145388
+    "tvlUsd": 142486
    },
    "builderScore": {
     "provisional": true,
@@ -1508,12 +1508,12 @@
     "twitter": "https://x.com/FluidTokens"
    },
    "metrics": {
-    "txCount30d": 1771,
+    "txCount30d": 1842,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 2211662
+    "tvlUsd": 2196564
    },
    "builderScore": {
     "provisional": true,
@@ -2087,7 +2087,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 686
+    "tvlUsd": 679
    },
    "builderScore": {
     "provisional": true,
@@ -2600,7 +2600,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4691
+    "tvlUsd": 4618
    },
    "builderScore": {
     "provisional": true,
@@ -2684,7 +2684,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3101
+    "tvlUsd": 3041
    },
    "builderScore": {
     "provisional": true,
@@ -2770,10 +2770,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 1317,
+    "txCount30d": 1336,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {
@@ -2946,7 +2946,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1835
+    "tvlUsd": 1794
    },
    "builderScore": {
     "provisional": true,
@@ -3029,10 +3029,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 523,
+    "txCount30d": 525,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {
@@ -3206,10 +3206,10 @@
     "twitter": "https://x.com/IagonOfficial"
    },
    "metrics": {
-    "txCount30d": 291,
+    "txCount30d": 279,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
     "tvlUsd": 0
    },
@@ -3550,12 +3550,12 @@
     "twitter": "https://x.com/CswapDEX"
    },
    "metrics": {
-    "txCount30d": 13110,
+    "txCount30d": 12903,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     },
-    "tvlUsd": 353750
+    "tvlUsd": 350381
    },
    "builderScore": {
     "provisional": true,
@@ -3631,7 +3631,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 33459
+    "tvlUsd": 32958
    },
    "builderScore": {
     "provisional": true,
@@ -3708,10 +3708,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 73,
+    "txCount30d": 46,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {
@@ -3786,10 +3786,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 864,
+    "txCount30d": 798,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {
@@ -3873,10 +3873,10 @@
     "twitter": null
    },
    "metrics": {
-    "txCount30d": 181,
+    "txCount30d": 172,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {
@@ -4536,8 +4536,8 @@
    "metrics": {
     "txCount30d": 6,
     "txWindow": {
-     "start": "2026-11-05T21:44:58",
-     "end": "2026-12-05T21:44:06"
+     "start": "2026-11-10T21:45:18",
+     "end": "2026-12-10T21:42:36"
     }
    },
    "builderScore": {

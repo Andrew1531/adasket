@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:51:28.183Z",
+ "generatedAt": "2026-12-11T23:38:28.306Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
@@ -23,8 +23,8 @@
     "stage": "Early Mainnet",
     "score": 98,
     "provisional": true,
-    "tx30d": 3994,
-    "tvlUsd": 2921956,
+    "tx30d": 4281,
+    "tvlUsd": 2791144,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
@@ -76,7 +76,7 @@
     "score": 91,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 2383639,
+    "tvlUsd": 2352553,
     "funded": 0,
     "applied": 1,
     "website": "https://surflending.org/"
@@ -88,8 +88,8 @@
     "stage": "Early Mainnet",
     "score": 88,
     "provisional": true,
-    "tx30d": 11099,
-    "tvlUsd": 1213964,
+    "tx30d": 10416,
+    "tvlUsd": 1201274,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -101,8 +101,8 @@
     "stage": "Early Mainnet",
     "score": 83,
     "provisional": true,
-    "tx30d": 5435,
-    "tvlUsd": 345581,
+    "tx30d": 5686,
+    "tvlUsd": 341155,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
@@ -128,7 +128,7 @@
     "score": 78,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 96848,
+    "tvlUsd": 96336,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
@@ -138,10 +138,10 @@
     "name": "MuesliSwap",
     "category": "DEX",
     "stage": "Early Mainnet",
-    "score": 74,
+    "score": 73,
     "provisional": true,
-    "tx30d": 659,
-    "tvlUsd": 70633,
+    "tx30d": 687,
+    "tvlUsd": 68780,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
@@ -153,8 +153,8 @@
     "stage": "Early Mainnet",
     "score": 70,
     "provisional": true,
-    "tx30d": 167856,
-    "tvlUsd": 10062158,
+    "tx30d": 169442,
+    "tvlUsd": 10042050,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
@@ -167,7 +167,7 @@
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 191214,
+    "tvlUsd": 189441,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
@@ -179,8 +179,8 @@
     "stage": "Early Mainnet",
     "score": 68,
     "provisional": true,
-    "tx30d": 40848,
-    "tvlUsd": 3131800,
+    "tx30d": 45393,
+    "tvlUsd": 3167965,
     "funded": 2,
     "applied": 2,
     "website": "https://app.sundae.fi/"
@@ -192,8 +192,8 @@
     "stage": "Early Mainnet",
     "score": 67,
     "provisional": true,
-    "tx30d": 3136,
-    "tvlUsd": 2415001,
+    "tx30d": 3550,
+    "tvlUsd": 2391037,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
@@ -206,7 +206,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 228316,
+    "tvlUsd": 226801,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
@@ -218,8 +218,8 @@
     "stage": "Early Mainnet",
     "score": 66,
     "provisional": true,
-    "tx30d": 22256,
-    "tvlUsd": 618939,
+    "tx30d": 22682,
+    "tvlUsd": 609917,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
@@ -232,7 +232,7 @@
     "score": 65,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 145388,
+    "tvlUsd": 142486,
     "funded": 0,
     "applied": 2,
     "website": "https://rosen.tech/"
@@ -257,8 +257,8 @@
     "stage": "Early Mainnet",
     "score": 64,
     "provisional": true,
-    "tx30d": 1771,
-    "tvlUsd": 2211662,
+    "tx30d": 1842,
+    "tvlUsd": 2196564,
     "funded": 2,
     "applied": 4,
     "website": "https://fluidtokens.com/"

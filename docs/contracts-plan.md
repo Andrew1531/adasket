@@ -10,9 +10,11 @@ ADASKET, The Cardano Market, is a non-custodial platform on Cardano mainnet:
 2. **Builder Scoreboard:** every project that applies for community funding, ranked on what it ships. Price never counts.
 3. **Go Public (later):** the community funds builders directly through milestone escrow.
 
-The [whitepaper](../WHITEPAPER.md) (draft v0.9) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are being built now.**
+The [whitepaper](../WHITEPAPER.md) (draft v0.10) covers the design. Website and app screens, the open-data indexer, and the plan are done. **The contracts are being built now.**
 
-## Testnet MVP on Preprod
+## Testnet MVP on Preview
+
+The testnet is **Preview**, not Preprod: Orcfax, the oracle we use, publishes its test price feeds on Preview.
 
 | Piece | Details | Whitepaper |
 |---|---|---|
@@ -32,9 +34,9 @@ Later: milestone escrow and the ISPO option for Go Public (§8).
 |---|---|---|
 | 1 | ADA-only vault, share token, request-and-batch, cancel/escape hatch, ADASKET multisig approval, tests | Done (32 tests passing) |
 | 2 | Basket assets in the vault: in-kind deposits and redemptions, approved-token list with a 7-day delay, service fee (0.25%/yr, capped at 0.50% in the contract) | Done (56 tests passing) |
-| 3 | Price safety: DEX + oracle prices, automatic pause, rebalancing trades with weight limits (these need prices) | Next |
+| 3 | Price safety: Orcfax + DEX pool prices, automatic pause, rebalancing trades with weight and trading-cost limits | In progress: price checks, pause and rebalancing limits done (78 tests passing). Next: a pool adapter per DEX (Minswap V2 keeps its reserves in the pool datum) and checking Orcfax's live datum on Preview |
 | 4 | Staking: vault ADA delegated to independent pools, rewards counted in the share price | |
-| 5 | Off-chain code (Lucid Evolution or MeshJS), batcher bot, Preprod deployment | |
+| 5 | Off-chain code (Lucid Evolution or MeshJS), batcher bot, Preview testnet deployment | |
 | 6 | Independent audit, then mainnet | |
 
 ## Ground rules

@@ -10,7 +10,7 @@ ADASKET is a crypto-only, non-custodial investment platform built directly on Ca
 
 ADASKET is a project of **LAD MEDIA** ([ladmedia.co](https://ladmedia.co)). LAD MEDIA builds the platform; ADASKET is its architecture, design, engineering and brand.
 
-> **Status:** Early design stage. Whitepaper draft v0.9 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
+> **Status:** Early design stage. Whitepaper draft v0.10 is open for community feedback. Nothing is live on mainnet, and no deposits are accepted.
 
 ---
 

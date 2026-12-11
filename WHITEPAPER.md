@@ -6,8 +6,8 @@
 
 **The Cardano Market: invest in Cardano projects and get things built**
 
-> **Status:** Draft v0.9, for community feedback. Not final.
-> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12, and names LAD MEDIA as the company behind ADASKET, Section 12)
+> **Status:** Draft v0.10, for community feedback. Not final.
+> **Date:** December 2026 (v0.2 adds the Builder Score, Section 8.4; v0.3 adds wallet-only access, Sections 4, 9.4 and 10; v0.4 adds other income and fee rules, Sections 11.1 and 11.2; v0.5 adds the full Index rulebook with token health checks, Section 5.3, insider checks in the Builder Score, Section 8.4, and the project data sources, Section 9.5; v0.6 sets the control model: ADASKET approves every basket change, holders can always withdraw, Sections 4 and 12; v0.7 adds the post-quantum plan, Sections 10 and 16, updates the escape hatch, security and roadmap progress, Sections 9.3, 10 and 15, and refreshes market figures, Sections 2.4 and 13; v0.8 settles the ADASKET5 receipt token and parallel vaults, Sections 5.1, 9.1 and 11, and the Apache-2.0 licence; v0.9 adds the token track record and conflict-of-interest rules and the approved-token list, Section 5.3, and sets the service fee with a hard cap in the contract, Sections 11 and 12, and names LAD MEDIA as the company behind ADASKET, Section 12; v0.10 sets the price safety rules, with Orcfax and DEX prices, the safety pause and rebalancing limits, Section 5.4, and moves the testnet to Preview, Sections 10 and 15)
 > **Network:** Cardano mainnet (Layer 1)
 > **A project of:** LAD MEDIA ([ladmedia.co](https://ladmedia.co))
 > **License:** Apache-2.0 (open source), copyright LAD MEDIA. See LICENSE and NOTICE in the repository.
@@ -139,7 +139,7 @@ Current Cardano liquidity is too thin for a larger index to rebalance safely (se
 
 ### 5.3 The Index Rulebook (draft)
 
-> **Draft numbers, open for feedback.** Every threshold below is a starting proposal. They will be tuned with community input and tested on Preprod before launch.
+> **Draft numbers, open for feedback.** Every threshold below is a starting proposal. They will be tuned with community input and tested on the Cardano testnet (Preview) before launch.
 
 The Index holds **working Cardano platforms with real utility**, through their tokens. It does not hold tokens just because they trade.
 
@@ -199,14 +199,17 @@ All of these are read from public on-chain data and published with each rebalanc
 
 #### 5.3.6 Choosing the first five
 
-The first members will be selected in public. ADASKET's indexer (Section 9.5) screens every Cardano platform against rules 1, 2, 7 and 10 automatically. The shortlist is posted on GitHub for the community to check the remaining rules, such as audits, utility and vesting, before the Preprod test Index is built. The shortlist is a data screen, not a recommendation.
+The first members will be selected in public. ADASKET's indexer (Section 9.5) screens every Cardano platform against rules 1, 2, 7 and 10 automatically. The shortlist is posted on GitHub for the community to check the remaining rules, such as audits, utility and vesting, before the testnet Index is built. The shortlist is a data screen, not a recommendation.
 
 ### 5.4 Pricing and NAV
 
 The value of one index token (its **Net Asset Value**, or NAV) is the total value of the vault's holdings divided by the number of index tokens in circulation.
 
-- Prices come from **at least two independent sources** (DEX prices and oracle feeds).
-- If the price sources disagree beyond a threshold, or go stale, the vault **pauses deposits and rebalancing** and keeps trading on bad numbers out of the system.
+- Prices come from **at least two independent sources**: the **Orcfax** oracle and a **DEX pool** of the token against ADA. (Charli3, the other Cardano oracle, stopped running its feeds in 2026.) Which feed and pool price each token is part of the settings, so changing a price source waits 7 days like any other settings change.
+- The vault only trades when both prices are **fresh** (draft: oracle price under 1 hour old) and **agree** (draft: within 2%). A stale or missing price simply blocks trading until fresh prices return.
+- If the two sources disagree, **anyone** can pause the vault by showing the two prices on-chain, and ADASKET can pause it at any time. A pause stops **deposits and rebalancing** for a set period (draft: 24 hours). ADASKET can end it early.
+- A rebalance may lose at most a small trading cost (draft: 0.5% of the vault's value), and may not leave any token above its weight limit unless that token's weight went down.
+- Every one of these limits sits under a hard cap in the contract (for example, prices may never be allowed to differ by more than 10%), so no settings change can switch the protection off.
 - **Withdrawals in kind**, meaning the user receives their actual share of each token, remain available even while prices are paused.
 
 Price and oracle logic is part of the audited code, not added after the audit.
@@ -431,7 +434,7 @@ Records are merged by website and name, then given a stage and a provisional Bui
 ## 10. Security
 
 1. **Testing:** full unit tests and property-based tests in Aiken, covering extreme and adversarial scenarios.
-2. **Testnet first:** the whole system runs on Preprod with testnet ADA before mainnet.
+2. **Testnet first:** the whole system runs on the Cardano Preview testnet with testnet ADA before mainnet. (Preview is where Orcfax publishes its test price feeds.)
 3. **Independent audit:** an experienced Cardano auditor reviews the smart contracts and the off-chain boundaries. The auditor is booked during development, and the report is published with all critical and high findings fixed.
 4. **Guarded launch:** low deposit caps at mainnet launch, raised in steps as stability holds.
 5. **Bug bounty** from mainnet launch. **[TBD]**: size and platform.
@@ -552,7 +555,7 @@ Several teams have pursued parts of this vision. We respect their work and desig
 |---|---|---|---|---|
 | **M1: Architecture and whitepaper** | Weeks 1–3 | This document, index rulebook, state flows (deposit, rebalance, redeem), fee and NAV maths, governance and escape-hatch design | Public GitHub repo plus walkthrough video | Mostly done: whitepaper, Index rulebook and calculator, control model, app screens |
 | **M2: Funding and setup** | Weeks 3–8 | Company formed in the chosen jurisdiction, legal review, funding secured (Catalyst plus a second source), auditor booked | Entity documents, funding confirmations, auditor engagement | Not started |
-| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on Preprod | Open-source repo, live testnet demo, testnet transaction hashes | In progress: contracts stages 1–2 (56 tests passing: basket tokens, approved-token list, service fee), nightly data indexer and Builder Scoreboard data live |
+| **M3: Testnet MVP** | Months 2–4 | Aiken validators, share token, price feeds and oracle logic, batcher, indexer, web app, staking dashboard on the Preview testnet | Open-source repo, live testnet demo, testnet transaction hashes | In progress: contracts stages 1–3 (78 tests passing: basket tokens, approved-token list, service fee, two-source price checks, safety pause, rebalancing limits), nightly data indexer and Builder Scoreboard data live |
 | **M4: Audit and fixes** | Months 4–5 | Independent audit, all critical and high findings fixed, parameters locked | Published audit report | Not started |
 | **M5: Guarded mainnet launch** | Months 5–6 | Cardano Top 5 Index live with low deposit caps and working redemptions | Live contract addresses and real mainnet transactions | Not started |
 | **M6: Growth** | Month 6+ | Caps raised against published criteria, wallet and DEX integrations, partner outreach | Targets: **[TBD]** active wallets and **[TBD]** TVL | Not started |
@@ -626,6 +629,7 @@ Open a GitHub Issue to comment, or reach us on X at [@adasket_](https://x.com/ad
 | **Non-custodial** | Users keep control of their funds; no company can take them |
 | **Post-quantum** | Cryptography designed to stay secure against quantum computers |
 | **Oracle** | A source of outside data, such as prices, for smart contracts |
+| **Orcfax** | The Cardano oracle ADASKET uses for token prices |
 | **Mainnet ADA** | ADA and tokens on Cardano mainnet |
 | **Real yield** | Rewards paid from a platform's actual revenue, as opposed to newly printed tokens |
 | **Service fee** | ADASKET's yearly fee on a vault, capped in the contract |

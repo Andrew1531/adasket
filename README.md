@@ -56,7 +56,7 @@ Everything here is a draft, and community input changes it. [Open an issue](http
 
 ## Contracts
 
-The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Milestone 1 (an ADA-only vault, the share token, batching, ADASKET's approval on every basket change, and withdrawals that never need approval) is built and tested. See the [contracts plan](docs/contracts-plan.md) for what comes next. No mainnet ADA or tokens go in until an independent audit is published.
+The Top 5 Index contracts are written in [Aiken](https://aiken-lang.org) in [`contracts/`](contracts). Built and tested so far (78 tests): the vault and its ADASKET5 receipt token, batching, ADASKET's approval on every basket change, withdrawals that never need approval, basket tokens, the approved-token list with a 7-day delay, the service fee capped at 0.50% a year, two-source price checks (Orcfax and a DEX pool) and the safety pause. See the [contracts plan](docs/contracts-plan.md) for what comes next. No mainnet ADA or tokens go in until an independent audit is published.
 
 ## Open data
 
@@ -64,9 +64,9 @@ The [indexer](indexer) collects public data on Cardano projects every day and pu
 
 ## Roadmap at a glance
 
-1. Whitepaper and index rulebook ← **we are here**
-2. Funding and company setup
-3. Testnet MVP (Aiken smart contracts, testnet ADA only)
+1. Whitepaper and index rulebook ✓
+2. Testnet MVP (Aiken smart contracts, testnet ADA only) ← **we are here**
+3. Funding and company setup
 4. Independent security audit
 5. Guarded mainnet launch of the Cardano Top 5 Index
 6. Growth, then Phases 2–4

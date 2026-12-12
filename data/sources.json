@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:38:28.306Z",
+ "generatedAt": "2026-12-12T22:15:38.240Z",
  "sources": [
   {
    "id": "catalyst",
@@ -8,7 +8,7 @@
    "method": "Public REST API",
    "state": "ok",
    "records": 9700,
-   "fetchedAt": "2026-12-11T23:38:24.670Z",
+   "fetchedAt": "2026-12-12T22:15:34.413Z",
    "error": null
   },
   {
@@ -18,7 +18,7 @@
    "method": "Open-source data files on GitHub (cardano-foundation/cardano-org)",
    "state": "ok",
    "records": 108,
-   "fetchedAt": "2026-12-11T23:38:25.880Z",
+   "fetchedAt": "2026-12-12T22:15:35.677Z",
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "method": "Open-source data file on GitHub (adastackio/adastack.io)",
    "state": "ok",
    "records": 693,
-   "fetchedAt": "2026-12-11T23:38:26.915Z",
+   "fetchedAt": "2026-12-12T22:15:36.733Z",
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "method": "Open-source Markdown file on GitHub",
    "state": "ok",
    "records": 290,
-   "fetchedAt": "2026-12-11T23:38:27.884Z",
+   "fetchedAt": "2026-12-12T22:15:37.677Z",
    "error": null
   },
   {
@@ -47,8 +47,8 @@
    "homepage": "https://defillama.com/chain/Cardano",
    "method": "Free public API (api.llama.fi)",
    "state": "ok",
-   "records": 62,
-   "fetchedAt": "2026-12-11T23:38:28.083Z",
+   "records": 63,
+   "fetchedAt": "2026-12-12T22:15:37.971Z",
    "error": null
   },
   {

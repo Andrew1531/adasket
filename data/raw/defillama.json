@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-12T22:15:37.971Z",
+ "fetchedAt": "2026-12-13T21:35:32.075Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7223371
+    "tvlUsd": 7223613
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 76587
+    "tvlUsd": 71027
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9867421
+    "tvlUsd": 9822005
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4175238
+    "tvlUsd": 4171233
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 515065
+    "tvlUsd": 502652
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3178282
+    "tvlUsd": 3174154
    }
   },
   {
@@ -179,22 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2926895
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2696169
+    "tvlUsd": 2912763
    }
   },
   {
@@ -209,7 +194,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2576945
+    "tvlUsd": 2576824
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2493443
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2411958
+    "tvlUsd": 2407427
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2353173
+    "tvlUsd": 2242943
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1989144
+    "tvlUsd": 2029017
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1398562
+    "tvlUsd": 1368625
    }
   },
   {
@@ -284,22 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1196721
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Rosen Bridge",
-   "website": "https://rosen.tech",
-   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/rosen-bridge",
-   "github": null,
-   "twitter": "https://x.com/RosenBridge_erg",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 142925
+    "tvlUsd": 1236865
    }
   },
   {
@@ -314,7 +299,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 609082
+    "tvlUsd": 609634
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Rosen Bridge",
+   "website": "https://rosen.tech",
+   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/rosen-bridge",
+   "github": null,
+   "twitter": "https://x.com/RosenBridge_erg",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 15219
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 357998
+    "tvlUsd": 361300
    }
   },
   {
@@ -344,22 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 341417
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "ChainPort",
-   "website": "https://app.chainport.io",
-   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/chainport",
-   "github": null,
-   "twitter": "https://x.com/chain_port",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 79542
+    "tvlUsd": 342104
    }
   },
   {
@@ -374,7 +359,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 306072
+    "tvlUsd": 306380
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ChainPort",
+   "website": "https://app.chainport.io",
+   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/chainport",
+   "github": null,
+   "twitter": "https://x.com/chain_port",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 79146
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 225637
+    "tvlUsd": 225424
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 188309
+    "tvlUsd": 189051
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 95549
+    "tvlUsd": 95039
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 85365
+    "tvlUsd": 84697
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 69025
+    "tvlUsd": 68448
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33505
+    "tvlUsd": 33263
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32647
+    "tvlUsd": 32414
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26748
+    "tvlUsd": 26556
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18976
+    "tvlUsd": 18844
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9255
+    "tvlUsd": 9277
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5038
+    "tvlUsd": 5035
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4600
+    "tvlUsd": 4567
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2878
+    "tvlUsd": 2889
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1785
+    "tvlUsd": 1774
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1209
+    "tvlUsd": 1195
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 809
+    "tvlUsd": 807
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 190
+    "tvlUsd": 188
    }
   },
   {

@@ -24,17 +24,20 @@ Aiken smart contracts for the Top 5 Index (whitepaper §5 and §9). **Testnet on
 | Piece | What it does |
 |---|---|
 | `lib/adasket/price.ak` | Reads two prices for each token: the **Orcfax** oracle (found through Orcfax's Fact Statement Pointer, so a fake statement is ignored) and a **DEX pool** of the token against ADA. Prices are kept as exact fractions. `read` says whether they are fresh and agree. |
+| Orcfax feed IDs | Each price source names a feed prefix ending in `/` (for example `CER/MIN-ADA/`), and statements match by prefix, as Orcfax asks, since it may add a version (`CER/MIN-ADA/3`). When several statements for one feed are shown, only the newest counts, so nobody can pick an older price to trigger a pause. A test reads Orcfax's real published datum bytes with these types. |
+| Pool adapters | Each price source says how its pool keeps its reserves. `ValuePool`: the pool NFT is the pool's own, and the price is its ADA over its token. `MinswapV2`: every Minswap V2 pool holds the same `MSP` NFT, so the pool is the one whose datum names ADA and the token, and the reserves come from the datum (the UTxO also holds ADA that isn't a reserve). |
+| Pool depth | Each price source sets the least ADA its pool must hold (`min_pool_lovelace`, never below 1,000 ADA). A thinner pool gives no price, so it can't pass a check or be pushed around cheaply to trigger a pause. |
 | `Rebalance` | ADASKET signs and the stake pool approvers approve. Every token held before or after needs two fresh, agreeing prices. The vault may lose at most `max_value_loss_bps` to trading costs, and no token may end above `max_weight_bps` unless its weight went down. |
 | `Pause` / `Resume` | Anyone can pause by showing two fresh prices that disagree; ADASKET can pause any time; ending a pause early also needs the stake pool approvals. A pause stops deposits and rebalancing for `pause_period`. **Withdrawals are never paused.** |
 | Hard caps | The price gap may never be set above 10%, the price age above 1 day, the trading cost above 2%, or the pause outside 1 hour to 7 days. Price sources and limits are settings, so they change only after the 7-day delay. |
 
 ## Not built yet
 
-A pool adapter for each DEX (some, such as Minswap V2, keep reserves in the pool datum), staking delegation, and the off-chain code. See [docs/contracts-plan.md](../docs/contracts-plan.md).
+Adapters for DEXes other than Minswap V2, staking delegation, and the off-chain code. Minswap V2 isn't deployed on Preview (only Preprod and mainnet); see [docs/price-sources.md](../docs/price-sources.md). See [docs/contracts-plan.md](../docs/contracts-plan.md).
 
 ## Build and test
 
 ```sh
-aiken check   # 90 tests
+aiken check   # 118 tests
 aiken build   # writes plutus.json
 ```

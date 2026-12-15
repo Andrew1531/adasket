@@ -40,8 +40,9 @@
 
 use adasket/price.{Agree, Disagree, Price}
 use adasket/types.{
-  ApplyChange, CancelChange, CollectFee, Init, MintRedeemer, Pause, Pending,
-  ProposeChange, Rebalance, Resume, Risk, Settings, Settle, Shares, VaultDatum,
+  ApplyChange, CancelChange, CollectFee, Init, MinswapV2, MintRedeemer, Pause,
+  Pending, ProposeChange, Rebalance, Resume, Risk, Settings, Settle, Shares,
+  ValuePool, VaultDatum,
   VaultRedeemer, bps, change_delay, max_basket, max_fee_bps, share_name,
   vault_name, year_ms,
 }
@@ -308,6 +309,7 @@ fn valid_settings(s: Settings, own_policy: PolicyId) -> Bool {
   and {
     price.valid_risk(s.risk),
     list.all(s.basket, fn(a) { price.source_for(s, a) != None }),
+    list.all(s.prices, price.valid_source),
     list.unique(list.map(s.prices, fn(p) { p.asset })) == list.map(
       s.prices,
       fn(p) { p.asset },
@@ -515,9 +517,11 @@ fn settings() -> Settings {
     prices: [
       types.PriceSource {
         asset: types.Asset { policy_id: min_policy, asset_name: "MIN" },
-        feed_id: "CER/MIN-ADA/3",
+        feed_id: "CER/MIN-ADA/",
         decimals: 6,
         pool: types.Asset { policy_id: pool_policy, asset_name: "MINPOOL" },
+        pool_kind: ValuePool,
+        min_pool_lovelace: 1_000_000_000,
       },
     ],
     risk: Risk {
@@ -1072,12 +1076,14 @@ fn proposal(effective_at: Int) -> VaultDatum {
           prices: [
             types.PriceSource {
               asset: types.Asset { policy_id: junk_policy, asset_name: "NEW" },
-              feed_id: "CER/NEW-ADA/3",
+              feed_id: "CER/NEW-ADA/",
               decimals: 0,
               pool: types.Asset {
                 policy_id: pool_policy,
                 asset_name: "NEWPOOL",
               },
+              pool_kind: ValuePool,
+              min_pool_lovelace: 1_000_000_000,
             },
             ..settings().prices
           ],
@@ -1532,4 +1538,206 @@ test resume_needs_pool_approvals() fail {
 
 test pools_cannot_pause_without_adasket_or_evidence() fail {
   run(pools_only(pause_tx([], now + one_day)), datum(100), Pause)
+}
+
+// Minswap V2 pools and price source settings ------------------------------------------
+
+/// Minswap's pool authentication policy and the "MSP" NFT every Minswap V2 pool holds.
+const msp_policy: PolicyId =
+  #"d6aae2059baee188f74917493cf7637e679cd219bdfbbf4dcbeb1d0b"
+
+const msp_name: AssetName = #"4d5350"
+
+/// The same vault, but MIN is priced against a Minswap V2 pool.
+fn minswap_datum(shares: Int) -> VaultDatum {
+  let s = settings()
+  VaultDatum {
+    ..datum(shares),
+    settings: Settings {
+      ..s,
+      prices: [
+        types.PriceSource {
+          asset: types.Asset { policy_id: min_policy, asset_name: "MIN" },
+          feed_id: "CER/MIN-ADA/",
+          decimals: 6,
+          pool: types.Asset { policy_id: msp_policy, asset_name: msp_name },
+          pool_kind: MinswapV2,
+          min_pool_lovelace: 1_000_000_000,
+        },
+      ],
+    },
+  }
+}
+
+/// A Minswap V2 pool of ADA against `token`, with reserves of `ada` whole ADA and `qty`
+/// whole tokens in its datum. The UTxO also holds ADA that isn't a reserve.
+fn minswap_pool(n: Int, token: types.Asset, ada: Int, qty: Int) -> Input {
+  Input {
+    output_reference: OutputReference { transaction_id: #"f3", output_index: n },
+    output: Output {
+      address: address.from_script(#"d6ba"),
+      value: assets.from_lovelace(ada * 1_000_000 + 504_500_000)
+        |> assets.add(token.policy_id, token.asset_name, qty * 1_000_000)
+        |> assets.add(msp_policy, msp_name, 1),
+      datum: InlineDatum(
+        price.MinswapV2Pool {
+          pool_batching_stake_credential: Void,
+          asset_a: types.Asset { policy_id: "", asset_name: "" },
+          asset_b: token,
+          total_liquidity: 1_000_000,
+          reserve_a: ada * 1_000_000,
+          reserve_b: qty * 1_000_000,
+          base_fee_a_numerator: 30,
+          base_fee_b_numerator: 30,
+          fee_sharing_numerator_opt: None,
+          allow_dynamic_fee: False,
+        },
+      ),
+      reference_script: None,
+    },
+  }
+}
+
+const min_asset: types.Asset = types.Asset { policy_id: min_policy, asset_name: "MIN" }
+
+const snek_asset: types.Asset = types.Asset { policy_id: junk_policy, asset_name: "SNEK" }
+
+/// Oracle and the Minswap pool both say 1 MIN = 0.02 ADA; another pair's pool is also
+/// shown, holding the same Minswap NFT.
+fn minswap_prices() -> List<Input> {
+  [
+    fsp_input(),
+    statement(fs_hash, 2, 100, now - 60_000),
+    minswap_pool(0, snek_asset, 50_000, 1_000),
+    minswap_pool(1, min_asset, 2_000_000, 100_000_000),
+  ]
+}
+
+test rebalance_with_minswap_v2_prices_ok() {
+  let d = minswap_datum(100)
+  run(signed(trade_tx(sell(9_960_000_000), minswap_prices(), d)), d, Rebalance)
+}
+
+test rebalance_with_a_thin_minswap_pool_fails() fail {
+  let d = minswap_datum(100)
+  let refs = [
+    fsp_input(),
+    statement(fs_hash, 2, 100, now - 60_000),
+    minswap_pool(1, min_asset, 900, 45_000),
+  ]
+  run(signed(trade_tx(sell(9_960_000_000), refs, d)), d, Rebalance)
+}
+
+test rebalance_with_only_another_minswap_pair_fails() fail {
+  let d = minswap_datum(100)
+  let refs = [
+    fsp_input(),
+    statement(fs_hash, 2, 100, now - 60_000),
+    minswap_pool(0, snek_asset, 2_000_000, 100_000_000),
+  ]
+  run(signed(trade_tx(sell(9_960_000_000), refs, d)), d, Rebalance)
+}
+
+test anyone_can_pause_when_minswap_disagrees() {
+  // The Minswap pool says 0.025 ADA, 25% above the oracle.
+  let d = minswap_datum(100)
+  let bad = [
+    fsp_input(),
+    statement(fs_hash, 2, 100, now - 60_000),
+    minswap_pool(1, min_asset, 2_500_000, 100_000_000),
+  ]
+  let tx = pause_tx(bad, now + one_day)
+  let tx =
+    Transaction {
+      ..tx,
+      inputs: [
+        Input { output_reference: vault_ref, output: vault_with(big(), d) },
+      ],
+      outputs: [
+        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+      ],
+    }
+  run(tx, d, Pause)
+}
+
+test thin_minswap_pool_cannot_trigger_a_pause() fail {
+  // A pool too thin to trust is no evidence, however far off its price is.
+  let d = minswap_datum(100)
+  let bad = [
+    fsp_input(),
+    statement(fs_hash, 2, 100, now - 60_000),
+    minswap_pool(1, min_asset, 900, 10_000),
+  ]
+  let tx = pause_tx(bad, now + one_day)
+  let tx =
+    Transaction {
+      ..tx,
+      inputs: [
+        Input { output_reference: vault_ref, output: vault_with(big(), d) },
+      ],
+      outputs: [
+        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+      ],
+    }
+  run(tx, d, Pause)
+}
+
+test older_statement_cannot_trigger_a_pause() fail {
+  // Both statements are fresh, but only the newest counts, and it agrees with the pool.
+  let d = minswap_datum(100)
+  let refs = [
+    fsp_input(),
+    statement(fs_hash, 3, 100, now - 600_000),
+    Input {
+      ..statement(fs_hash, 2, 100, now - 60_000),
+      output_reference: OutputReference { transaction_id: #"f4", output_index: 0 },
+    },
+    minswap_pool(1, min_asset, 2_000_000, 100_000_000),
+  ]
+  let tx = pause_tx(refs, now + one_day)
+  let tx =
+    Transaction {
+      ..tx,
+      inputs: [
+        Input { output_reference: vault_ref, output: vault_with(big(), d) },
+      ],
+      outputs: [
+        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+      ],
+    }
+  run(tx, d, Pause)
+}
+
+/// A proposal that changes only MIN's price source.
+fn source_proposal(src: types.PriceSource) -> VaultDatum {
+  VaultDatum {
+    ..datum(100_000_000),
+    pending: Some(
+      Pending {
+        settings: Settings { ..settings(), prices: [src] },
+        effective_at: 8 * day,
+      },
+    ),
+  }
+}
+
+test propose_switch_to_minswap_v2_ok() {
+  expect [src] = minswap_datum(0).settings.prices
+  let p = source_proposal(src)
+  let tx = signed(change_tx(datum(100_000_000), p, between(0, day)))
+  run(tx, datum(100_000_000), ProposeChange)
+}
+
+test propose_feed_id_without_slash_fails() fail {
+  expect [src] = settings().prices
+  let p = source_proposal(types.PriceSource { ..src, feed_id: "CER/MIN-ADA" })
+  let tx = signed(change_tx(datum(100_000_000), p, between(0, day)))
+  run(tx, datum(100_000_000), ProposeChange)
+}
+
+test propose_pool_minimum_below_floor_fails() fail {
+  expect [src] = settings().prices
+  let p = source_proposal(types.PriceSource { ..src, min_pool_lovelace: 1 })
+  let tx = signed(change_tx(datum(100_000_000), p, between(0, day)))
+  run(tx, datum(100_000_000), ProposeChange)
 }

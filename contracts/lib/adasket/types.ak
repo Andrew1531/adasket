@@ -46,13 +46,33 @@ pub type Asset {
 pub type PriceSource {
   /// The token being priced.
   asset: Asset,
-  /// The Orcfax feed for it, for example "CER/MIN-ADA/3" (price of 1 token in ADA).
+  /// The Orcfax feed for it, as a prefix ending in "/", for example "CER/MIN-ADA/"
+  /// (price of 1 token in ADA). Orcfax may add a version after the slash
+  /// ("CER/MIN-ADA/3"), so statements are matched by prefix, and the closing slash
+  /// stops "CER/MIN-ADAX/" from matching.
   feed_id: ByteArray,
   /// The token's decimal places, to turn the feed's whole-token price into
   /// lovelace per smallest unit.
   decimals: Int,
   /// The NFT that marks the DEX pool (token/ADA) used as the second source.
   pool: Asset,
+  /// How to read that pool's reserves.
+  pool_kind: PoolKind,
+  /// The pool must hold at least this much ADA in its reserves, so a thin pool that is
+  /// cheap to push around can't be used to trigger a pause or pass a check.
+  min_pool_lovelace: Int,
+}
+
+/// How a DEX pool keeps its reserves.
+pub type PoolKind {
+  /// The pool's NFT is unique to the pool, and its reserves are simply what the pool
+  /// UTxO holds: its ADA over its token.
+  ValuePool
+  /// Minswap V2. Every Minswap V2 pool holds the same authentication NFT (the "MSP"
+  /// token of Minswap's authen policy), so the pool is found by the pair named in its
+  /// datum, and the reserves are read from the datum: the UTxO also holds ADA that
+  /// isn't part of the reserves (the locked minimum and Minswap's fee share).
+  MinswapV2
 }
 
 /// Safety limits. All of them sit under hard caps in the contract.
@@ -79,6 +99,13 @@ pub const max_value_loss_cap: Int = 200
 pub const min_pause_period: Int = 3_600_000
 
 pub const max_pause_period: Int = 604_800_000
+
+/// The least ADA a price pool may be set to need in its reserves: 1,000 ADA. Settings
+/// can ask for more, never less.
+pub const min_pool_lovelace_floor: Int = 1_000_000_000
+
+/// Most decimal places a token may be set to have.
+pub const max_decimals: Int = 19
 
 /// The token name of Orcfax's Fact Statement Pointer NFT (CIP-67 label 000de140).
 pub const fsp_token_name: ByteArray = #"000de140"

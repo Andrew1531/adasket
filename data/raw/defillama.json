@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-13T21:35:32.075Z",
+ "fetchedAt": "2026-12-15T01:52:25.010Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7223613
+    "tvlUsd": 6782158
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 71027
+    "tvlUsd": 67905
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 35
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9822005
+    "tvlUsd": 9198321
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 281
+    "tvlUsd": 267
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4171233
+    "tvlUsd": 4060276
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 502652
+    "tvlUsd": 455802
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3174154
+    "tvlUsd": 3163896
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2912763
+    "tvlUsd": 2822442
    }
   },
   {
@@ -194,22 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2576824
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2493443
+    "tvlUsd": 2429325
    }
   },
   {
@@ -224,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2407427
+    "tvlUsd": 2302083
    }
   },
   {
@@ -239,7 +224,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2242943
+    "tvlUsd": 2160309
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1932131
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2029017
+    "tvlUsd": 1867283
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1368625
+    "tvlUsd": 1389710
    }
   },
   {
@@ -284,22 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1236865
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "WingRiders",
-   "website": "https://www.wingriders.com",
-   "description": "The DEX on Cardano. Native and fast AMM decentralized exchange platform.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/wingriders",
-   "github": "https://github.com/WingRiders",
-   "twitter": "https://x.com/wingriderscom",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 609634
+    "tvlUsd": 1164801
    }
   },
   {
@@ -314,7 +299,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 15219
+    "tvlUsd": 180789
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "WingRiders",
+   "website": "https://www.wingriders.com",
+   "description": "The DEX on Cardano. Native and fast AMM decentralized exchange platform.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/wingriders",
+   "github": "https://github.com/WingRiders",
+   "twitter": "https://x.com/wingriderscom",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 571330
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 361300
+    "tvlUsd": 335284
    }
   },
   {
@@ -344,22 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 342104
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V2",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v2",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 306380
+    "tvlUsd": 324643
    }
   },
   {
@@ -374,7 +359,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 79146
+    "tvlUsd": 75854
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V2",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v2",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 289699
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 225424
+    "tvlUsd": 213193
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 189051
+    "tvlUsd": 181372
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 95039
+    "tvlUsd": 91303
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 84697
+    "tvlUsd": 80327
    }
   },
   {
@@ -464,22 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 68448
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Yamfore",
-   "website": "https://www.yamfore.com",
-   "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/yamfore",
-   "github": null,
-   "twitter": "https://x.com/yamfore",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 33263
+    "tvlUsd": 64326
    }
   },
   {
@@ -494,7 +479,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32414
+    "tvlUsd": 31427
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Yamfore",
+   "website": "https://www.yamfore.com",
+   "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/yamfore",
+   "github": null,
+   "twitter": "https://x.com/yamfore",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 31362
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26556
+    "tvlUsd": 25080
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18844
+    "tvlUsd": 17841
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9277
+    "tvlUsd": 9772
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5035
+    "tvlUsd": 4764
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4567
+    "tvlUsd": 4441
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2889
+    "tvlUsd": 2698
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1774
+    "tvlUsd": 1710
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1195
+    "tvlUsd": 1143
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 807
+    "tvlUsd": 761
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 669
+    "tvlUsd": 225
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 188
+    "tvlUsd": 179
    }
   },
   {

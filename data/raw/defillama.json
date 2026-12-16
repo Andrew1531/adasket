@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-15T01:52:25.010Z",
+ "fetchedAt": "2026-12-16T02:53:28.050Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 6782158
+    "tvlUsd": 6930003
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 67905
+    "tvlUsd": 68184
    }
   },
   {
@@ -104,22 +104,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9198321
+    "tvlUsd": 9235431
    }
   },
   {
    "source": "defillama",
-   "name": "SUBFROST",
+   "name": "SUBFROST Custody",
    "website": "https://app.subfrost.io/",
    "description": "SUBFROST is a decentralized signing network that issues frBTC and frUSD, trust-minimized assets which power the ultimate UX on Bitcoin L1. SUBFROST's portfolio of apps deliver this UX directly to end-users, and its API products enable developers to build the next generation of advanced crypto applications.",
    "category": "Decentralized BTC",
-   "url": "https://defillama.com/protocol/subfrost",
+   "url": "https://defillama.com/protocol/subfrost-custody",
    "github": null,
    "twitter": "https://x.com/subfrostp2p",
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 267
+    "tvlUsd": 269
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4060276
+    "tvlUsd": 4074743
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 455802
+    "tvlUsd": 461889
    }
   },
   {
@@ -164,97 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3163896
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V3",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v3",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2822442
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Djed Stablecoin",
-   "website": null,
-   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
-   "category": "Dual-Token Stablecoin",
-   "url": "https://defillama.com/protocol/djed-stablecoin",
-   "github": null,
-   "twitter": "https://x.com/DjedAlliance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2429325
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Indigo",
-   "website": "https://app.indigoprotocol.io/",
-   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
-   "category": "CDP",
-   "url": "https://defillama.com/protocol/indigo",
-   "github": "https://github.com/IndigoProtocol",
-   "twitter": "https://x.com/Indigo_protocol",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2302083
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Surf Lending",
-   "website": "https://surflending.org/",
-   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/surf-lending",
-   "github": "https://github.com/flow-lending",
-   "twitter": "https://x.com/surfcardano",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2160309
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1932131
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "FluidTokens",
-   "website": "https://app.fluidtokens.com",
-   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/fluidtokens",
-   "github": "https://github.com/FluidTokens",
-   "twitter": "https://x.com/FluidTokens",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 1867283
+    "tvlUsd": 3154727
    }
   },
   {
@@ -269,7 +179,97 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1389710
+    "tvlUsd": 1395765
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2827822
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2465697
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Indigo",
+   "website": "https://app.indigoprotocol.io/",
+   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
+   "category": "CDP",
+   "url": "https://defillama.com/protocol/indigo",
+   "github": "https://github.com/IndigoProtocol",
+   "twitter": "https://x.com/Indigo_protocol",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2368764
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Surf Lending",
+   "website": "https://surflending.org/",
+   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/surf-lending",
+   "github": "https://github.com/flow-lending",
+   "twitter": "https://x.com/surfcardano",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2210893
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "FluidTokens",
+   "website": "https://app.fluidtokens.com",
+   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/fluidtokens",
+   "github": "https://github.com/FluidTokens",
+   "twitter": "https://x.com/FluidTokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 1960056
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1764692
    }
   },
   {
@@ -284,22 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1164801
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Rosen Bridge",
-   "website": "https://rosen.tech",
-   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/rosen-bridge",
-   "github": null,
-   "twitter": "https://x.com/RosenBridge_erg",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 180789
+    "tvlUsd": 1187336
    }
   },
   {
@@ -314,7 +299,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 571330
+    "tvlUsd": 578551
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Rosen Bridge",
+   "website": "https://rosen.tech",
+   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/rosen-bridge",
+   "github": null,
+   "twitter": "https://x.com/RosenBridge_erg",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 14711
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 335284
+    "tvlUsd": 335953
    }
   },
   {
@@ -344,22 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 324643
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "ChainPort",
-   "website": "https://app.chainport.io",
-   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/chainport",
-   "github": null,
-   "twitter": "https://x.com/chain_port",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 75854
+    "tvlUsd": 329625
    }
   },
   {
@@ -374,7 +359,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 289699
+    "tvlUsd": 295195
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ChainPort",
+   "website": "https://app.chainport.io",
+   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/chainport",
+   "github": null,
+   "twitter": "https://x.com/chain_port",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 75178
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 213193
+    "tvlUsd": 217439
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 181372
+    "tvlUsd": 183874
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 91303
+    "tvlUsd": 91595
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 80327
+    "tvlUsd": 82658
    }
   },
   {
@@ -464,22 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 64326
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Optim Finance",
-   "website": "https://optim.finance",
-   "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
-   "category": "Staking Rental",
-   "url": "https://defillama.com/protocol/optim-finance",
-   "github": null,
-   "twitter": "https://x.com/OptimFi",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 31427
+    "tvlUsd": 65453
    }
   },
   {
@@ -494,7 +479,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 31362
+    "tvlUsd": 32362
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Optim Finance",
+   "website": "https://optim.finance",
+   "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
+   "category": "Staking Rental",
+   "url": "https://defillama.com/protocol/optim-finance",
+   "github": null,
+   "twitter": "https://x.com/OptimFi",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 31570
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 25080
+    "tvlUsd": 25880
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 17841
+    "tvlUsd": 18389
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9772
+    "tvlUsd": 8816
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4764
+    "tvlUsd": 4909
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4441
+    "tvlUsd": 4486
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2698
+    "tvlUsd": 2696
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1710
+    "tvlUsd": 1721
    }
   },
   {
@@ -614,22 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1143
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Lending Pond",
-   "website": null,
-   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/lending-pond",
-   "github": null,
-   "twitter": "https://x.com/lendingpond_ada",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 761
+    "tvlUsd": 1165
    }
   },
   {
@@ -644,7 +629,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 225
+    "tvlUsd": 865
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Lending Pond",
+   "website": null,
+   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/lending-pond",
+   "github": null,
+   "twitter": "https://x.com/lendingpond_ada",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 785
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 179
+    "tvlUsd": 182
    }
   },
   {

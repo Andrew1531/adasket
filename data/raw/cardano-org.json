@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-15T01:52:22.537Z",
+ "fetchedAt": "2026-12-16T02:53:25.789Z",
  "records": [
   {
    "source": "cardano-org",
@@ -1140,19 +1140,6 @@
    "url": "https://cardano.org/apps",
    "github": "https://github.com/cardano-foundation/cf-reeve-platform",
    "openSource": true,
-   "onMainnet": true,
-   "maintainerPick": false,
-   "metrics": {}
-  },
-  {
-   "source": "cardano-org",
-   "name": "Ascent Rivals",
-   "website": "https://www.ascentrivals.com/",
-   "description": "Multiplayer racing-combat game with dual-engine twin-stick controls. Compete in tournaments, place rival contracts, and master risk-reward death racing.",
-   "category": "game",
-   "url": "https://cardano.org/apps",
-   "github": null,
-   "openSource": false,
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {}

@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-16T02:53:28.050Z",
+ "fetchedAt": "2026-12-16T17:39:37.266Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 6930003
+    "tvlUsd": 6821474
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 68184
+    "tvlUsd": 66315
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9235431
+    "tvlUsd": 9116009
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 269
+    "tvlUsd": 266
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4074743
+    "tvlUsd": 4036247
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 461889
+    "tvlUsd": 439846
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3154727
+    "tvlUsd": 3161108
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1395765
+    "tvlUsd": 1415212
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2827822
+    "tvlUsd": 2801743
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2465697
+    "tvlUsd": 2425653
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2368764
+    "tvlUsd": 2370045
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2210893
+    "tvlUsd": 2160594
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1960056
+    "tvlUsd": 1923900
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1764692
+    "tvlUsd": 1552209
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1187336
+    "tvlUsd": 1167693
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 578551
+    "tvlUsd": 567867
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 14711
+    "tvlUsd": 14525
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 335953
+    "tvlUsd": 329406
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 329625
+    "tvlUsd": 324646
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 295195
+    "tvlUsd": 288987
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 75178
+    "tvlUsd": 72376
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 217439
+    "tvlUsd": 215389
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 183874
+    "tvlUsd": 179875
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 91595
+    "tvlUsd": 91763
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 82658
+    "tvlUsd": 81555
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 65453
+    "tvlUsd": 64374
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32362
+    "tvlUsd": 31643
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 31570
+    "tvlUsd": 31401
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 25880
+    "tvlUsd": 25530
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18389
+    "tvlUsd": 18115
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 8816
+    "tvlUsd": 8854
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4909
+    "tvlUsd": 4853
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4486
+    "tvlUsd": 4469
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2696
+    "tvlUsd": 2697
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1721
+    "tvlUsd": 1708
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1165
+    "tvlUsd": 1158
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 865
+    "tvlUsd": 850
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 785
+    "tvlUsd": 762
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 182
+    "tvlUsd": 181
    }
   },
   {

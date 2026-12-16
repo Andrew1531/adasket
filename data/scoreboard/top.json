@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T02:53:28.296Z",
+ "generatedAt": "2026-12-16T17:39:37.600Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
-  "Early Mainnet": 76,
+  "Early Mainnet": 77,
   "Testnet": 1895,
-  "Idea": 7422
+  "Idea": 7421
  },
  "weights": {
   "build": 35,
@@ -23,8 +23,8 @@
     "stage": "Early Mainnet",
     "score": 96,
     "provisional": true,
-    "tx30d": 4281,
-    "tvlUsd": 1764692,
+    "tx30d": 4175,
+    "tvlUsd": 1552209,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
@@ -37,7 +37,7 @@
     "score": 93,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 2210893,
+    "tvlUsd": 2160594,
     "funded": 0,
     "applied": 1,
     "website": "https://surflending.org/"
@@ -88,8 +88,8 @@
     "stage": "Early Mainnet",
     "score": 88,
     "provisional": true,
-    "tx30d": 10416,
-    "tvlUsd": 1187336,
+    "tx30d": 9075,
+    "tvlUsd": 1167693,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -101,8 +101,8 @@
     "stage": "Early Mainnet",
     "score": 83,
     "provisional": true,
-    "tx30d": 5686,
-    "tvlUsd": 329625,
+    "tx30d": 5550,
+    "tvlUsd": 324646,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
@@ -115,7 +115,7 @@
     "score": 79,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 91595,
+    "tvlUsd": 91763,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
@@ -127,8 +127,8 @@
     "stage": "Early Mainnet",
     "score": 74,
     "provisional": true,
-    "tx30d": 687,
-    "tvlUsd": 65453,
+    "tx30d": 855,
+    "tvlUsd": 64374,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
@@ -140,8 +140,8 @@
     "stage": "Early Mainnet",
     "score": 71,
     "provisional": true,
-    "tx30d": 12903,
-    "tvlUsd": 335953,
+    "tx30d": 11324,
+    "tvlUsd": 329406,
     "funded": 0,
     "applied": 2,
     "website": "https://www.cswap.fi/"
@@ -153,8 +153,8 @@
     "stage": "Early Mainnet",
     "score": 70,
     "provisional": true,
-    "tx30d": 169442,
-    "tvlUsd": 9235431,
+    "tx30d": 157082,
+    "tvlUsd": 9116009,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
@@ -167,7 +167,7 @@
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 183874,
+    "tvlUsd": 179875,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
@@ -179,8 +179,8 @@
     "stage": "Early Mainnet",
     "score": 68,
     "provisional": true,
-    "tx30d": 3550,
-    "tvlUsd": 2368764,
+    "tx30d": 3335,
+    "tvlUsd": 2370045,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
@@ -192,8 +192,8 @@
     "stage": "Early Mainnet",
     "score": 68,
     "provisional": true,
-    "tx30d": 45393,
-    "tvlUsd": 3154727,
+    "tx30d": 45862,
+    "tvlUsd": 3161108,
     "funded": 2,
     "applied": 2,
     "website": "https://app.sundae.fi/"
@@ -206,7 +206,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 217439,
+    "tvlUsd": 215389,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
@@ -218,8 +218,8 @@
     "stage": "Early Mainnet",
     "score": 66,
     "provisional": true,
-    "tx30d": 22682,
-    "tvlUsd": 578551,
+    "tx30d": 21024,
+    "tvlUsd": 567867,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
@@ -244,8 +244,8 @@
     "stage": "Early Mainnet",
     "score": 64,
     "provisional": true,
-    "tx30d": 1842,
-    "tvlUsd": 1960056,
+    "tx30d": 1797,
+    "tvlUsd": 1923900,
     "funded": 2,
     "applied": 4,
     "website": "https://fluidtokens.com/"
@@ -284,7 +284,7 @@
     "score": 60,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 865,
+    "tvlUsd": 850,
     "funded": 0,
     "applied": 3,
     "website": "https://v3.bodegamarket.io/"

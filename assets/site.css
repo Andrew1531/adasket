@@ -209,3 +209,9 @@ ol.steps { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: 
 .legal code { font-size: 14px; background: var(--line-soft); padding: 1px 6px; border-radius: 6px; }
 .legal .summary { background: #F5F8FD; }
 .legal .summary h2 { margin-top: 0; font-size: 20px; }
+
+/* Directory, project pages and guides */
+.list { margin: 0; padding-left: 18px; }
+.list li { font-size: 14px; line-height: 1.5; }
+.list li + li { margin-top: 6px; }
+.legal ol { margin: 10px 0 0 0; padding-left: 20px; }

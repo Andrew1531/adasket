@@ -5,6 +5,7 @@ logo: /assets/adasket-icon.png
 
 exclude:
   - indexer
+  - site
   - Gemfile
   - Gemfile.lock
   - node_modules

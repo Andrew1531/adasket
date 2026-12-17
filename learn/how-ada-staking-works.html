@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PS7DKT5S');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How ADA staking works: rewards, epochs and pools · ADASKET</title>
+<meta name="description" content="A plain-English guide to staking ADA on Cardano: delegating to a stake pool, the 2 ADA deposit, epochs, when rewards arrive and how to choose a pool.">
+<meta property="og:title" content="How ADA staking works: rewards, epochs and pools · ADASKET">
+<meta property="og:description" content="A plain-English guide to staking ADA on Cardano: delegating to a stake pool, the 2 ADA deposit, epochs, when rewards arrive and how to choose a pool.">
+<meta property="og:image" content="https://adasket.net/assets/adasket-social-preview.png">
+<meta property="og:url" content="https://adasket.net/learn/how-ada-staking-works.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADASKET">
+<link rel="canonical" href="https://adasket.net/learn/how-ada-staking-works.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://adasket.net/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://adasket.net/learn/"}, {"@type": "ListItem", "position": 3, "name": "How ADA staking works", "item": "https://adasket.net/learn/how-ada-staking-works.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How ADA staking works", "description": "A plain-English guide to staking ADA on Cardano: delegating to a stake pool, the 2 ADA deposit, epochs, when rewards arrive and how to choose a pool.", "url": "https://adasket.net/learn/how-ada-staking-works.html", "dateModified": "2026-12-17", "datePublished": "2026-12-17", "author": {"@type": "Organization", "name": "ADASKET", "url": "https://adasket.net/"}, "publisher": {"@type": "Organization", "name": "ADASKET", "logo": {"@type": "ImageObject", "url": "https://adasket.net/assets/adasket-icon.png"}}}</script>
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@adasket_">
+<meta name="theme-color" content="#002A5C">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/adasket-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7DKT5S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- ADASKET · The Cardano Market · https://adasket.net · Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. SPDX-License-Identifier: Apache-2.0 -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/"><img src="/assets/adasket-icon.png" alt=""><span>ADASKET</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/">Home</a>
+<a href="/top5.html">Top 5 Index</a>
+<a href="/scoreboard.html">Scoreboard</a>
+<a href="/proof-of-vault.html">Proof of Vault</a>
+<a href="/testnet.html">Testnet</a>
+<a href="/learn/" aria-current="page">Learn</a>
+<a href="/whitepaper.html">Whitepaper</a>
+</nav>
+<a class="btn btn-primary btn-sm" href="/testnet.html#join">Join the testnet list</a>
+</div>
+</header>
+<div class="notice" role="note"><div class="wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B07A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg><span><strong>In development.</strong> Nothing is live and no deposits are accepted. There is no wallet to connect yet: anyone asking you to connect or send funds is not ADASKET.</span></div></div>
+
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="small"><a href="/learn/">Learn</a></p>
+<p class="kicker mt-16">Guide · Staking</p>
+<h1>How ADA staking works</h1>
+<p class="intro">A plain-English guide to staking ADA on Cardano: delegating to a stake pool, the 2 ADA deposit, epochs, when rewards arrive and how to choose a pool.</p>
+<p class="small mt-16">Updated 2026-12-17</p>
+</div></section>
+<section class="block" style="padding-top:24px"><div class="wrap split">
+<article class="legal main">
+
+<h2>Staking in one paragraph</h2>
+<p>Staking ADA means delegating it to a stake pool, a server run by an operator that helps produce Cardano blocks. Your ADA never leaves your wallet, there is no lock-up, and you can spend it at any time. In return for helping secure the network, you earn a share of the rewards the pool earns.</p>
+<h2>How to start</h2>
+<ol>
+<li>Use a wallet you control, such as Lace, Eternl, Yoroi or Daedalus, or a hardware wallet like Ledger or Trezor.</li>
+<li>Open the wallet's staking section and pick a pool by its ticker.</li>
+<li>Confirm the delegation. The first time, the wallet registers your stake key, which needs a <strong>2 ADA deposit</strong> (you get it back when you stop staking) plus a small network fee.</li>
+</ol>
+<h2>When rewards arrive</h2>
+<p>Cardano runs in <strong>epochs of 5 days</strong>. A new delegation goes through a snapshot before it starts earning, so the first rewards usually arrive about <strong>15 to 20 days</strong> after you delegate. After that, rewards arrive every epoch and are added to your staked balance automatically, so they compound.</p>
+<h2>How to choose a stake pool</h2>
+<ul>
+<li><strong>Not saturated:</strong> a pool that is too large earns less per ADA. Wallets show how full each pool is.</li>
+<li><strong>Fees:</strong> pools take a fixed fee and a margin (a percentage) from the rewards before sharing the rest.</li>
+<li><strong>Reliability:</strong> a track record of producing the blocks it is expected to.</li>
+<li><strong>Pledge:</strong> how much of the operator's own ADA is in the pool, a sign of commitment.</li>
+<li><strong>Decentralization:</strong> spreading stake across many smaller independent pools keeps Cardano decentralized.</li>
+</ul>
+<h2>Risks to know</h2>
+<p>Delegators can't be slashed on Cardano: your ADA is not at risk from the pool's mistakes. The real risks are the price of ADA itself and scams: no pool, wallet or support agent ever needs your recovery phrase. See <a href="/learn/cardano-defi-safety.html">how to stay safe</a>.</p>
+<h2>Staking inside an index</h2>
+<p>ADASKET's planned <a href="/top5.html">Top 5 Index</a> keeps part of its basket in staked ADA, delegated to independent pools chosen by published rules, so holders earn staking rewards through the index. <a href="/whitepaper.html">Read the design</a>.</p>
+
+<div class="callout mt-24"><strong>Not financial advice.</strong> This guide explains how things work. Crypto assets are volatile and can lose most or all of their value; decide for yourself.</div>
+</article>
+<div class="side"><div class="card"><h3>More guides</h3><ul class="list mt-16"><li><a href="/learn/cardano-projects-ranked.html">Cardano projects ranked by what they build</a></li><li><a href="/learn/what-is-a-cardano-index-token.html">What is a Cardano index token?</a></li><li><a href="/learn/project-catalyst-explained.html">Project Catalyst explained</a></li><li><a href="/learn/cardano-defi-safety.html">How to stay safe in Cardano DeFi</a></li><li><a href="/learn/cardano-defi-glossary.html">Cardano DeFi glossary</a></li></ul></div>
+<div class="card mt-24"><h3>Cardano projects</h3><p>Every funded Cardano project, ranked on what it builds.</p><a class="btn btn-ghost btn-sm mt-16" href="/projects/">Browse the directory</a></div></div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© 2026 LAD MEDIA · ADASKET is a project of <a href="https://ladmedia.co">LAD MEDIA</a> · adasket.net</span>
+<span class="links"><a href="/projects/">Cardano projects</a><a href="/learn/">Learn</a><a href="/whitepaper.html">Whitepaper</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="https://x.com/adasket_">X @adasket_</a><a href="https://github.com/Andrew1531/adasket">GitHub</a><a href="mailto:hello@adasket.net">hello@adasket.net</a></span>
+<p class="fine">ADASKET is in development. Nothing here is financial advice. Crypto assets are volatile and can lose most or all of their value. Example numbers are marked as examples. The Builder Scoreboard and the candidate screen are drafts made automatically from public data. Official channels are listed above; anything claiming to be ADASKET elsewhere is not official. This website uses Google Analytics to count visits; it never sees your wallet or your funds. See the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p>
+</div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

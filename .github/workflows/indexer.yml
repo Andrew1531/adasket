@@ -40,11 +40,13 @@ jobs:
       - name: Calculate the Top 5 Index
         working-directory: indexer
         run: node src/index/run-index.js
+      - name: Build the website pages (projects, rankings, sitemap)
+        run: python3 site/build.py
       - name: Commit data
         run: |
           git config user.name "adasket-indexer"
           git config user.email "adasket-indexer@users.noreply.github.com"
-          git add data
+          git add data projects learn sitemap.xml robots.txt 404.html *.html
           git diff --cached --quiet && exit 0
           git commit -m "Update project data $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do

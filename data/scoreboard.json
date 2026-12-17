@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:39:37.600Z",
+ "generatedAt": "2026-12-17T13:34:37.423Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "rule": "Every Cardano project that has publicly applied for community funding (Project Catalyst), ranked within its stage.",
@@ -37,7 +37,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 1552209
+    "tvlUsd": 1610187
    },
    "builderScore": {
     "provisional": true,
@@ -124,7 +124,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2160594
+    "tvlUsd": 2292810
    },
    "builderScore": {
     "provisional": true,
@@ -406,7 +406,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 1167693
+    "tvlUsd": 1283002
    },
    "builderScore": {
     "provisional": true,
@@ -488,7 +488,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 324646
+    "tvlUsd": 354987
    },
    "builderScore": {
     "provisional": true,
@@ -577,7 +577,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 91763
+    "tvlUsd": 95775
    },
    "builderScore": {
     "provisional": true,
@@ -666,7 +666,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 64374
+    "tvlUsd": 68147
    },
    "builderScore": {
     "provisional": true,
@@ -758,7 +758,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 329406
+    "tvlUsd": 355452
    },
    "builderScore": {
     "provisional": true,
@@ -840,7 +840,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 9116009
+    "tvlUsd": 9627388
    },
    "builderScore": {
     "provisional": true,
@@ -931,7 +931,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 179875
+    "tvlUsd": 192390
    },
    "builderScore": {
     "provisional": true,
@@ -1020,7 +1020,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 2370045
+    "tvlUsd": 2552534
    },
    "builderScore": {
     "provisional": true,
@@ -1114,7 +1114,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 3161108
+    "tvlUsd": 3185920
    },
    "builderScore": {
     "provisional": true,
@@ -1192,7 +1192,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 215389
+    "tvlUsd": 235516
    },
    "builderScore": {
     "provisional": true,
@@ -1289,7 +1289,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 567867
+    "tvlUsd": 615816
    },
    "builderScore": {
     "provisional": true,
@@ -1452,7 +1452,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 1923900
+    "tvlUsd": 2042842
    },
    "builderScore": {
     "provisional": true,
@@ -1703,7 +1703,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 850
+    "tvlUsd": 881
    },
    "builderScore": {
     "provisional": true,
@@ -2370,7 +2370,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 2697
+    "tvlUsd": 2752
    },
    "builderScore": {
     "provisional": true,
@@ -2625,7 +2625,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4469
+    "tvlUsd": 4601
    },
    "builderScore": {
     "provisional": true,
@@ -2887,7 +2887,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 14525
+    "tvlUsd": 16004
    },
    "builderScore": {
     "provisional": true,
@@ -2961,7 +2961,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1708
+    "tvlUsd": 1799
    },
    "builderScore": {
     "provisional": true,
@@ -3664,7 +3664,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 31401
+    "tvlUsd": 34139
    },
    "builderScore": {
     "provisional": true,
@@ -3672,7 +3672,7 @@
     "coverage": 70,
     "parts": {
      "build": 17,
-     "traction": 61,
+     "traction": 63,
      "delivery": null,
      "capital": null,
      "transparency": 100

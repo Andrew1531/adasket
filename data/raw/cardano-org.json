@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-16T17:39:35.075Z",
+ "fetchedAt": "2026-12-17T13:34:34.777Z",
  "records": [
   {
    "source": "cardano-org",
@@ -227,7 +227,7 @@
    "source": "cardano-org",
    "name": "cardano-tools.io",
    "website": "https://cardano-tools.io",
-   "description": "Open-source toolkit for ada holders and creators: check a staking setup, follow governance votes, export staking rewards for a tax return, and mint or burn tokens.",
+   "description": "Open-source toolkit for ada holders: send ada or tokens as a gift link, check a staking setup, follow governance votes, export rewards for taxes and mint tokens.",
    "category": "minting",
    "url": "https://cardano.org/apps",
    "github": "https://github.com/wutzebaer/cardano-tools2",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:34:37.423Z",
+ "generatedAt": "2026-12-18T13:43:16.084Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
@@ -24,7 +24,7 @@
     "score": 96,
     "provisional": true,
     "tx30d": 4175,
-    "tvlUsd": 1610187,
+    "tvlUsd": 1598063,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
@@ -37,7 +37,7 @@
     "score": 93,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 2292810,
+    "tvlUsd": 2267713,
     "funded": 0,
     "applied": 1,
     "website": "https://surflending.org/"
@@ -89,7 +89,7 @@
     "score": 88,
     "provisional": true,
     "tx30d": 9075,
-    "tvlUsd": 1283002,
+    "tvlUsd": 1251910,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -102,7 +102,7 @@
     "score": 83,
     "provisional": true,
     "tx30d": 5550,
-    "tvlUsd": 354987,
+    "tvlUsd": 343482,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
@@ -112,10 +112,10 @@
     "name": "JPG Store",
     "category": "NFT",
     "stage": "Early Mainnet",
-    "score": 79,
+    "score": 78,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 95775,
+    "tvlUsd": 97430,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
@@ -128,7 +128,7 @@
     "score": 74,
     "provisional": true,
     "tx30d": 855,
-    "tvlUsd": 68147,
+    "tvlUsd": 67846,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
@@ -141,7 +141,7 @@
     "score": 71,
     "provisional": true,
     "tx30d": 11324,
-    "tvlUsd": 355452,
+    "tvlUsd": 354166,
     "funded": 0,
     "applied": 2,
     "website": "https://www.cswap.fi/"
@@ -154,7 +154,7 @@
     "score": 70,
     "provisional": true,
     "tx30d": 157082,
-    "tvlUsd": 9627388,
+    "tvlUsd": 9817748,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
@@ -167,7 +167,7 @@
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 192390,
+    "tvlUsd": 192320,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
@@ -180,7 +180,7 @@
     "score": 68,
     "provisional": true,
     "tx30d": 3335,
-    "tvlUsd": 2552534,
+    "tvlUsd": 2497364,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
@@ -193,7 +193,7 @@
     "score": 68,
     "provisional": true,
     "tx30d": 45862,
-    "tvlUsd": 3185920,
+    "tvlUsd": 3151580,
     "funded": 2,
     "applied": 2,
     "website": "https://app.sundae.fi/"
@@ -206,26 +206,39 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 235516,
+    "tvlUsd": 229150,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
    },
    {
     "rank": 16,
+    "name": "Rosen Bridge",
+    "category": "Bridge & Layer 2",
+    "stage": "Early Mainnet",
+    "score": 66,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": 195746,
+    "funded": 0,
+    "applied": 2,
+    "website": "https://rosen.tech/"
+   },
+   {
+    "rank": 17,
     "name": "WingRiders",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 66,
     "provisional": true,
     "tx30d": 21024,
-    "tvlUsd": 615816,
+    "tvlUsd": 603042,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
    },
    {
-    "rank": 17,
+    "rank": 18,
     "name": "Eternl",
     "category": "Wallet",
     "stage": "Early Mainnet",
@@ -238,20 +251,20 @@
     "website": "https://eternl.io/"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "name": "FluidTokens",
     "category": "Lending",
     "stage": "Early Mainnet",
     "score": 64,
     "provisional": true,
     "tx30d": 1797,
-    "tvlUsd": 2042842,
+    "tvlUsd": 1927012,
     "funded": 2,
     "applied": 4,
     "website": "https://fluidtokens.com/"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "name": "Cardanoscan",
     "category": "Analytics",
     "stage": "Early Mainnet",
@@ -264,7 +277,7 @@
     "website": "https://cardanoscan.io/"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "name": "GameChanger Wallet",
     "category": "Wallet",
     "stage": "Early Mainnet",
@@ -277,20 +290,20 @@
     "website": "https://gamechanger.finance/"
    },
    {
-    "rank": 21,
+    "rank": 22,
     "name": "Bodega Market",
     "category": "NFT",
     "stage": "Early Mainnet",
     "score": 60,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 881,
+    "tvlUsd": 868,
     "funded": 0,
     "applied": 3,
     "website": "https://v3.bodegamarket.io/"
    },
    {
-    "rank": 22,
+    "rank": 23,
     "name": "Daedalus",
     "category": "Wallet",
     "stage": "Early Mainnet",
@@ -303,7 +316,7 @@
     "website": "https://daedaluswallet.io/"
    },
    {
-    "rank": 23,
+    "rank": 24,
     "name": "Pool PM",
     "category": "Analytics",
     "stage": "Early Mainnet",
@@ -316,7 +329,7 @@
     "website": "https://pool.pm/"
    },
    {
-    "rank": 24,
+    "rank": 25,
     "name": "Asteria",
     "category": "Gaming",
     "stage": "Early Mainnet",
@@ -327,19 +340,6 @@
     "funded": 6,
     "applied": 8,
     "website": "https://asteria.txpipe.io/"
-   },
-   {
-    "rank": 25,
-    "name": "Andamio",
-    "category": "Identity",
-    "stage": "Early Mainnet",
-    "score": 58,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 2,
-    "applied": 11,
-    "website": "https://www.andamio.io/"
    }
   ],
   "Testnet": [

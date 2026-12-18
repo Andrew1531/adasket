@@ -42,9 +42,8 @@ use adasket/price.{Agree, Disagree, Price}
 use adasket/types.{
   ApplyChange, CancelChange, CollectFee, Init, MinswapV2, MintRedeemer, Pause,
   Pending, ProposeChange, Rebalance, Resume, Risk, Settings, Settle, Shares,
-  ValuePool, VaultDatum,
-  VaultRedeemer, bps, change_delay, max_basket, max_fee_bps, share_name,
-  vault_name, year_ms,
+  ValuePool, VaultDatum, VaultRedeemer, bps, change_delay, max_basket,
+  max_fee_bps, share_name, vault_name, year_ms,
 }
 use aiken/collection/dict
 use aiken/collection/list
@@ -1598,9 +1597,11 @@ fn minswap_pool(n: Int, token: types.Asset, ada: Int, qty: Int) -> Input {
   }
 }
 
-const min_asset: types.Asset = types.Asset { policy_id: min_policy, asset_name: "MIN" }
+const min_asset: types.Asset =
+  types.Asset { policy_id: min_policy, asset_name: "MIN" }
 
-const snek_asset: types.Asset = types.Asset { policy_id: junk_policy, asset_name: "SNEK" }
+const snek_asset: types.Asset =
+  types.Asset { policy_id: junk_policy, asset_name: "SNEK" }
 
 /// Oracle and the Minswap pool both say 1 MIN = 0.02 ADA; another pair's pool is also
 /// shown, holding the same Minswap NFT.
@@ -1647,16 +1648,15 @@ test anyone_can_pause_when_minswap_disagrees() {
     minswap_pool(1, min_asset, 2_500_000, 100_000_000),
   ]
   let tx = pause_tx(bad, now + one_day)
-  let tx =
-    Transaction {
-      ..tx,
-      inputs: [
-        Input { output_reference: vault_ref, output: vault_with(big(), d) },
-      ],
-      outputs: [
-        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
-      ],
-    }
+  let tx = Transaction {
+    ..tx,
+    inputs: [
+      Input { output_reference: vault_ref, output: vault_with(big(), d) },
+    ],
+    outputs: [
+      vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+    ],
+  }
   run(tx, d, Pause)
 }
 
@@ -1669,16 +1669,15 @@ test thin_minswap_pool_cannot_trigger_a_pause() fail {
     minswap_pool(1, min_asset, 900, 10_000),
   ]
   let tx = pause_tx(bad, now + one_day)
-  let tx =
-    Transaction {
-      ..tx,
-      inputs: [
-        Input { output_reference: vault_ref, output: vault_with(big(), d) },
-      ],
-      outputs: [
-        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
-      ],
-    }
+  let tx = Transaction {
+    ..tx,
+    inputs: [
+      Input { output_reference: vault_ref, output: vault_with(big(), d) },
+    ],
+    outputs: [
+      vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+    ],
+  }
   run(tx, d, Pause)
 }
 
@@ -1690,21 +1689,23 @@ test older_statement_cannot_trigger_a_pause() fail {
     statement(fs_hash, 3, 100, now - 600_000),
     Input {
       ..statement(fs_hash, 2, 100, now - 60_000),
-      output_reference: OutputReference { transaction_id: #"f4", output_index: 0 },
+      output_reference: OutputReference {
+        transaction_id: #"f4",
+        output_index: 0,
+      },
     },
     minswap_pool(1, min_asset, 2_000_000, 100_000_000),
   ]
   let tx = pause_tx(refs, now + one_day)
-  let tx =
-    Transaction {
-      ..tx,
-      inputs: [
-        Input { output_reference: vault_ref, output: vault_with(big(), d) },
-      ],
-      outputs: [
-        vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
-      ],
-    }
+  let tx = Transaction {
+    ..tx,
+    inputs: [
+      Input { output_reference: vault_ref, output: vault_with(big(), d) },
+    ],
+    outputs: [
+      vault_with(big(), VaultDatum { ..d, paused_until: now + one_day }),
+    ],
+  }
   run(tx, d, Pause)
 }
 

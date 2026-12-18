@@ -108,7 +108,7 @@ pub fn oracle_statement(
       list.foldl(
         refs,
         None,
-        fn(i, best) {
+        fn(i: Input, best: Option<OrcfaxStatement>) {
           if assets.quantity_of(i.output.value, fs_hash, "") >= 1 {
             expect InlineDatum(d) = i.output.datum
             expect fact: OrcfaxDatum = d
@@ -193,27 +193,27 @@ fn value_pool_price(refs: List<Input>, src: PriceSource) -> Option<Price> {
 /// whose datum names ADA and this token (in either order). Minswap allows one pool per
 /// pair, so anything other than exactly one match gives no price.
 fn minswap_v2_price(refs: List<Input>, src: PriceSource) -> Option<Price> {
-  let matches =
-    list.filter_map(
-      refs,
-      fn(i) {
-        if holds_pool_nft(i, src) {
-          expect InlineDatum(raw) = i.output.datum
-          expect d: MinswapV2Pool = raw
-          if d.asset_a == ada && d.asset_b == src.asset {
-            Some((d.reserve_a, d.reserve_b))
-          } else if d.asset_b == ada && d.asset_a == src.asset {
-            Some((d.reserve_b, d.reserve_a))
-          } else {
-            None
-          }
+  let matches = list.filter_map(
+    refs,
+    fn(i) {
+      if holds_pool_nft(i, src) {
+        expect InlineDatum(raw) = i.output.datum
+        expect d: MinswapV2Pool = raw
+        if d.asset_a == ada && d.asset_b == src.asset {
+          Some((d.reserve_a, d.reserve_b))
+        } else if d.asset_b == ada && d.asset_a == src.asset {
+          Some((d.reserve_b, d.reserve_a))
         } else {
           None
         }
-      },
-    )
+      } else {
+        None
+      }
+    },
+  )
   when matches is {
-    [(lovelace, reserve)] -> from_reserves(lovelace, reserve, src.min_pool_lovelace)
+    [(lovelace, reserve)] ->
+      from_reserves(lovelace, reserve, src.min_pool_lovelace)
     _ -> None
   }
 }
@@ -223,7 +223,11 @@ fn holds_pool_nft(i: Input, src: PriceSource) -> Bool {
 }
 
 /// ADA reserve over token reserve, if the pool is deep enough.
-fn from_reserves(lovelace: Int, reserve: Int, min_lovelace: Int) -> Option<Price> {
+fn from_reserves(
+  lovelace: Int,
+  reserve: Int,
+  min_lovelace: Int,
+) -> Option<Price> {
   if lovelace > 0 && reserve > 0 && lovelace >= min_lovelace {
     Some(Price { num: lovelace, den: reserve })
   } else {
@@ -382,7 +386,13 @@ fn t_fsp_input() -> Input {
   )
 }
 
-fn t_fact(n: Int, policy: PolicyId, feed_id: ByteArray, num: Int, at: Int) -> Input {
+fn t_fact(
+  n: Int,
+  policy: PolicyId,
+  feed_id: ByteArray,
+  num: Int,
+  at: Int,
+) -> Input {
   t_input(
     n,
     Output {
@@ -422,19 +432,21 @@ test live_orcfax_datum_parses() {
 
 test live_orcfax_datum_gives_the_right_price() {
   expect Some(raw) = cbor.deserialise(live_orcfax_datum)
-  let fact =
-    t_input(
-      1,
-      Output {
-        address: address.from_script(t_fs),
-        value: assets.from_lovelace(2_000_000) |> assets.add(t_fs, "", 1),
-        datum: InlineDatum(raw),
-        reference_script: None,
-      },
-    )
+  let fact = t_input(
+    1,
+    Output {
+      address: address.from_script(t_fs),
+      value: assets.from_lovelace(2_000_000) |> assets.add(t_fs, "", 1),
+      datum: InlineDatum(raw),
+      reference_script: None,
+    },
+  )
   // CBLP has 6 decimals: 54301 * 1e6 / (1.25e9 * 1e6) lovelace per smallest unit.
   oracle_price([t_fsp_input(), fact], t_fsp, "CER/CBLP-ADA/", 6) == Some(
-    (Price { num: 54_301_000_000, den: 1_250_000_000_000_000 }, 1_769_374_523_749),
+    (
+      Price { num: 54_301_000_000, den: 1_250_000_000_000_000 },
+      1_769_374_523_749,
+    ),
   )
 }
 
@@ -478,7 +490,12 @@ test statement_without_fs_token_is_ignored() {
 }
 
 test no_pointer_no_price() {
-  oracle_price([t_fact(1, t_fs, "CER/MIN-ADA/3", 2, 5)], t_fsp, "CER/MIN-ADA/", 0) == None
+  oracle_price(
+    [t_fact(1, t_fs, "CER/MIN-ADA/3", 2, 5)],
+    t_fsp,
+    "CER/MIN-ADA/",
+    0,
+  ) == None
 }
 
 // Pool adapters -----------------------------------------------------------------------
@@ -515,11 +532,10 @@ type RealMinswapV2Datum {
 /// A Minswap V2 pool of `a` against `b`, with reserves `ra` and `rb`. Its UTxO also
 /// holds 4.5 ADA locked and 500 ADA of Minswap's fee share that aren't reserves.
 fn t_minswap(n: Int, a: Asset, b: Asset, ra: Int, rb: Int) -> Input {
-  let value =
-    assets.from_lovelace(4_500_000 + 500_000_000)
-      |> assets.add(t_msp, #"4d5350", 1)
-      |> assets.add(a.policy_id, a.asset_name, ra)
-      |> assets.add(b.policy_id, b.asset_name, rb)
+  let value = assets.from_lovelace(4_500_000 + 500_000_000)
+    |> assets.add(t_msp, #"4d5350", 1)
+    |> assets.add(a.policy_id, a.asset_name, ra)
+    |> assets.add(b.policy_id, b.asset_name, rb)
   t_input(
     n,
     Output {
@@ -606,46 +622,44 @@ test minswap_v2_thin_pool_gives_no_price() {
 }
 
 test minswap_v2_pool_without_the_nft_is_ignored() {
-  let fake =
-    t_input(
-      4,
-      Output {
-        address: address.from_script(t_msp),
-        value: assets.from_lovelace(2_000_000_000)
-          |> assets.add(t_min, "MIN", 1),
-        datum: InlineDatum(
-          RealMinswapV2Datum {
-            pool_batching_stake_credential: Inline(Script(#"00")),
-            asset_a: ada,
-            asset_b: t_min_asset,
-            total_liquidity: 1,
-            reserve_a: 2_000_000_000,
-            reserve_b: 1,
-            base_fee_a_numerator: 30,
-            base_fee_b_numerator: 30,
-            fee_sharing_numerator_opt: None,
-            allow_dynamic_fee: False,
-          },
-        ),
-        reference_script: None,
-      },
-    )
+  let fake = t_input(
+    4,
+    Output {
+      address: address.from_script(t_msp),
+      value: assets.from_lovelace(2_000_000_000)
+        |> assets.add(t_min, "MIN", 1),
+      datum: InlineDatum(
+        RealMinswapV2Datum {
+          pool_batching_stake_credential: Inline(Script(#"00")),
+          asset_a: ada,
+          asset_b: t_min_asset,
+          total_liquidity: 1,
+          reserve_a: 2_000_000_000,
+          reserve_b: 1,
+          base_fee_a_numerator: 30,
+          base_fee_b_numerator: 30,
+          fee_sharing_numerator_opt: None,
+          allow_dynamic_fee: False,
+        },
+      ),
+      reference_script: None,
+    },
+  )
   pool_price([fake], t_source(MinswapV2)) == None
 }
 
 test value_pool_thin_pool_gives_no_price() {
-  let thin =
-    t_input(
-      5,
-      Output {
-        address: address.from_script(#"00"),
-        value: assets.from_lovelace(999_000_000)
-          |> assets.add(t_min, "MIN", 50_000_000_000)
-          |> assets.add(t_msp, "MINPOOL", 1),
-        datum: NoDatum,
-        reference_script: None,
-      },
-    )
+  let thin = t_input(
+    5,
+    Output {
+      address: address.from_script(#"00"),
+      value: assets.from_lovelace(999_000_000)
+        |> assets.add(t_min, "MIN", 50_000_000_000)
+        |> assets.add(t_msp, "MINPOOL", 1),
+      datum: NoDatum,
+      reference_script: None,
+    },
+  )
   pool_price([thin], t_source(ValuePool)) == None
 }
 

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:43:30.656Z",
+ "generatedAt": "2026-12-19T12:06:22.286Z",
  "disclaimer": "Draft data screen following whitepaper section 5.3. Not a recommendation.",
  "params": {
   "minAgeMonths": 12,
@@ -33,9 +33,9 @@
   {
    "id": "minswap",
    "name": "Minswap",
-   "freeFloatUsd": 4100089.9763223003,
-   "fdvUsd": 11790500,
-   "floatToFdv": 0.3477452166,
+   "freeFloatUsd": 4358447.28499527,
+   "fdvUsd": 12533449.999999998,
+   "floatToFdv": 0.3477452166000001,
    "rules": {
     "1": null,
     "2": true,
@@ -70,25 +70,25 @@
      "holderShare": 1.1
     },
     "cap": 0.1,
-    "floatToFdv": 0.3477452166,
+    "floatToFdv": 0.3477452166000001,
     "missing": [
      "realYield"
     ]
    },
    "symbol": "MIN",
-   "priceUsd": 0.0023581,
+   "priceUsd": 0.00250669,
    "tx30d": 157082,
-   "tvlUsd": 9817748,
-   "holdersRevenue90dUsd": 105196,
+   "tvlUsd": 10606195,
+   "holdersRevenue90dUsd": 105045,
    "newTokens90d": null,
    "sources": {}
   },
   {
    "id": "liqwid",
    "name": "Liqwid",
-   "freeFloatUsd": 909902.5646061603,
-   "fdvUsd": 940138.08,
-   "floatToFdv": 0.9678392822958095,
+   "freeFloatUsd": 935296.3542377176,
+   "fdvUsd": 966375.69,
+   "floatToFdv": 0.9678392822958094,
    "rules": {
     "1": null,
     "2": true,
@@ -123,15 +123,15 @@
      "holderShare": 1
     },
     "cap": 0.3,
-    "floatToFdv": 0.9678392822958095,
+    "floatToFdv": 0.9678392822958094,
     "missing": [
      "realYield"
     ]
    },
    "symbol": "LQ",
-   "priceUsd": 0.04476848,
+   "priceUsd": 0.04601789,
    "tx30d": 4175,
-   "tvlUsd": 1598063,
+   "tvlUsd": 1387806,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -140,7 +140,7 @@
    "id": "sundaeswap",
    "name": "SundaeSwap",
    "freeFloatUsd": 0,
-   "fdvUsd": 1121420,
+   "fdvUsd": 1212160,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -182,18 +182,18 @@
     ]
    },
    "symbol": "SUNDAE",
-   "priceUsd": 0.00056071,
+   "priceUsd": 0.00060608,
    "tx30d": 45862,
-   "tvlUsd": 3151580,
-   "holdersRevenue90dUsd": 1528.0999999999997,
+   "tvlUsd": 3182859,
+   "holdersRevenue90dUsd": 1532.4599999999998,
    "newTokens90d": null,
    "sources": {}
   },
   {
    "id": "indigo",
    "name": "Indigo",
-   "freeFloatUsd": 1923895.0999999999,
-   "fdvUsd": 3292730,
+   "freeFloatUsd": 2094509.45,
+   "fdvUsd": 3584735,
    "floatToFdv": 0.5842857142857143,
    "rules": {
     "1": null,
@@ -235,9 +235,9 @@
     ]
    },
    "symbol": "INDY",
-   "priceUsd": 0.094078,
+   "priceUsd": 0.102421,
    "tx30d": 3335,
-   "tvlUsd": 2497364,
+   "tvlUsd": 2717948,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -245,9 +245,9 @@
   {
    "id": "wingriders",
    "name": "WingRiders",
-   "freeFloatUsd": 204787.45351350858,
-   "fdvUsd": 211584.99999999997,
-   "floatToFdv": 0.96787321177545,
+   "freeFloatUsd": 217821.80205648858,
+   "fdvUsd": 225052.00000000003,
+   "floatToFdv": 0.9678732117754499,
    "rules": {
     "1": null,
     "2": true,
@@ -282,16 +282,16 @@
      "holderShare": 1
     },
     "cap": 0.3,
-    "floatToFdv": 0.96787321177545,
+    "floatToFdv": 0.9678732117754499,
     "missing": [
      "realYield",
      "holderShare"
     ]
    },
    "symbol": "WRT",
-   "priceUsd": 0.00211585,
+   "priceUsd": 0.00225052,
    "tx30d": 21024,
-   "tvlUsd": 603042,
+   "tvlUsd": 647304,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -346,7 +346,7 @@
    "symbol": null,
    "priceUsd": null,
    "tx30d": 9075,
-   "tvlUsd": 1251910,
+   "tvlUsd": 1342492,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -402,7 +402,7 @@
    "symbol": null,
    "priceUsd": null,
    "tx30d": 43160,
-   "tvlUsd": 4162584,
+   "tvlUsd": 4340352,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -410,8 +410,8 @@
   {
    "id": "surf-lending",
    "name": "Surf Lending",
-   "freeFloatUsd": 1129899.4915449999,
-   "fdvUsd": 1412375,
+   "freeFloatUsd": 1225099.4487049999,
+   "fdvUsd": 1531375,
    "floatToFdv": 0.7999996399999999,
    "rules": {
     "1": null,
@@ -455,9 +455,9 @@
     ]
    },
    "symbol": "SURF",
-   "priceUsd": 0.056495,
+   "priceUsd": 0.061255,
    "tx30d": null,
-   "tvlUsd": 2267713,
+   "tvlUsd": 2390465,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -466,7 +466,7 @@
    "id": "fluidtokens",
    "name": "FluidTokens",
    "freeFloatUsd": 0,
-   "fdvUsd": 2597206,
+   "fdvUsd": 2938041,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -508,9 +508,9 @@
     ]
    },
    "symbol": "FLDT",
-   "priceUsd": 0.02597206,
+   "priceUsd": 0.02938041,
    "tx30d": 1797,
-   "tvlUsd": 1927012,
+   "tvlUsd": 2156510,
    "holdersRevenue90dUsd": 0,
    "newTokens90d": null,
    "sources": {}
@@ -518,8 +518,8 @@
   {
    "id": "strike-finance",
    "name": "Strike Finance",
-   "freeFloatUsd": 7370910,
-   "fdvUsd": 10237375,
+   "freeFloatUsd": 7734654,
+   "fdvUsd": 10742575,
    "floatToFdv": 0.72,
    "rules": {
     "1": null,
@@ -561,10 +561,10 @@
     ]
    },
    "symbol": "STRIKE",
-   "priceUsd": 0.409495,
+   "priceUsd": 0.429703,
    "tx30d": 12,
-   "tvlUsd": 1454963,
-   "holdersRevenue90dUsd": 116975,
+   "tvlUsd": 1507705,
+   "holdersRevenue90dUsd": 116967,
    "newTokens90d": null,
    "sources": {}
   },
@@ -617,7 +617,7 @@
    "symbol": "VYFI",
    "priceUsd": 0.00264156,
    "tx30d": 5550,
-   "tvlUsd": 343482,
+   "tvlUsd": 368512,
    "holdersRevenue90dUsd": null,
    "newTokens90d": null,
    "sources": {}
@@ -626,7 +626,7 @@
    "id": "cswap",
    "name": "CSWAP",
    "freeFloatUsd": 0,
-   "fdvUsd": 379725,
+   "fdvUsd": 405500.00000000006,
    "floatToFdv": 0,
    "rules": {
     "1": null,
@@ -670,7 +670,7 @@
     ]
    },
    "symbol": "CSWAP",
-   "priceUsd": 0.00015189,
+   "priceUsd": 0.0001622,
    "tx30d": null,
    "tvlUsd": null,
    "holdersRevenue90dUsd": null,

@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-18T13:43:15.848Z",
+ "fetchedAt": "2026-12-19T12:06:07.310Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7396341
+    "tvlUsd": 7907153
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 74412
+    "tvlUsd": 80005
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 40
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9817748
+    "tvlUsd": 10606195
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 286
+    "tvlUsd": 306
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4162584
+    "tvlUsd": 4340352
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 441407
+    "tvlUsd": 523407
    }
   },
   {
@@ -164,37 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3151580
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Strike Finance Perpetuals",
-   "website": "https://www.strikefinance.org/",
-   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
-   "category": "Derivatives",
-   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
-   "github": null,
-   "twitter": "https://x.com/strikeperps",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1454963
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V3",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v3",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2867591
+    "tvlUsd": 3182859
    }
   },
   {
@@ -209,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2592516
+    "tvlUsd": 2783583
    }
   },
   {
@@ -224,7 +194,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2497364
+    "tvlUsd": 2717948
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2571612
    }
   },
   {
@@ -239,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2267713
+    "tvlUsd": 2390465
    }
   },
   {
@@ -254,7 +239,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1927012
+    "tvlUsd": 2156510
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Strike Finance Perpetuals",
+   "website": "https://www.strikefinance.org/",
+   "description": "Strike Finance is an open-source derivatives protocol built on top of Cardano offering options, forwards, and perpetual contract trading",
+   "category": "Derivatives",
+   "url": "https://defillama.com/protocol/strike-finance-perpetuals",
+   "github": null,
+   "twitter": "https://x.com/strikeperps",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1507705
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1598063
+    "tvlUsd": 1387806
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1251910
+    "tvlUsd": 1342492
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 195746
+    "tvlUsd": 215536
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 603042
+    "tvlUsd": 647304
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 354166
+    "tvlUsd": 380370
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 343482
+    "tvlUsd": 368512
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 311132
+    "tvlUsd": 333602
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 80431
+    "tvlUsd": 87113
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 229150
+    "tvlUsd": 244989
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 192320
+    "tvlUsd": 205711
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 97430
+    "tvlUsd": 103910
    }
   },
   {
@@ -434,22 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 86073
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "MuesliSwap",
-   "website": "https://muesliswap.com",
-   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/muesliswap",
-   "github": "https://github.com/MuesliSwapTeam",
-   "twitter": "https://x.com/MuesliSwapTeam",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 67846
+    "tvlUsd": 91426
    }
   },
   {
@@ -469,6 +454,21 @@
   },
   {
    "source": "defillama",
+   "name": "MuesliSwap",
+   "website": "https://muesliswap.com",
+   "description": "A live and operating Orderbook and AMM DEX on Cardano L1 and Milkomeda - based on the simplistic, research-driven order book protocol tailored for Cardano UTXOs.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/muesliswap",
+   "github": "https://github.com/MuesliSwapTeam",
+   "twitter": "https://x.com/MuesliSwapTeam",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 71884
+   }
+  },
+  {
+   "source": "defillama",
    "name": "Yamfore",
    "website": "https://www.yamfore.com",
    "description": "Yamfore is a decentralized, non-custodial lending and borrowing protocol built specifically for Cardano's eUTXO account model. The platform enables users to securely lend and borrow digital assets without intermediaries, leveraging smart contracts to automate transactions and manage collateral.                ",
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33782
+    "tvlUsd": 36257
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33368
+    "tvlUsd": 35663
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26899
+    "tvlUsd": 28966
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19076
+    "tvlUsd": 20592
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9495
+    "tvlUsd": 10145
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5105
+    "tvlUsd": 5499
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4531
+    "tvlUsd": 4718
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3029
+    "tvlUsd": 3247
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1820
+    "tvlUsd": 1946
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1219
+    "tvlUsd": 1316
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 868
+    "tvlUsd": 911
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 821
+    "tvlUsd": 876
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 191
+    "tvlUsd": 207
    }
   },
   {

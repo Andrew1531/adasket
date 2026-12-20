@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:06:07.561Z",
+ "generatedAt": "2026-12-20T12:16:37.427Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "stage": "Early Mainnet",
@@ -32,15 +32,15 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 1387806
+    "tvlUsd": 1265684
    },
    "builderScore": {
     "provisional": true,
-    "score": 96,
+    "score": 95,
     "coverage": 90,
     "parts": {
      "build": 100,
-     "traction": 85,
+     "traction": 83,
      "delivery": 100,
      "capital": null,
      "transparency": 100
@@ -119,7 +119,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2390465
+    "tvlUsd": 2334111
    },
    "builderScore": {
     "provisional": true,
@@ -401,15 +401,15 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 1342492
+    "tvlUsd": 1305927
    },
    "builderScore": {
     "provisional": true,
-    "score": 88,
+    "score": 89,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 83,
+     "traction": 85,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -483,7 +483,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 368512
+    "tvlUsd": 359623
    },
    "builderScore": {
     "provisional": true,
@@ -572,7 +572,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 103910
+    "tvlUsd": 101251
    },
    "builderScore": {
     "provisional": true,
@@ -661,7 +661,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 71884
+    "tvlUsd": 70445
    },
    "builderScore": {
     "provisional": true,
@@ -753,7 +753,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 380370
+    "tvlUsd": 372728
    },
    "builderScore": {
     "provisional": true,
@@ -835,7 +835,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 10606195
+    "tvlUsd": 10253614
    },
    "builderScore": {
     "provisional": true,
@@ -926,7 +926,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 205711
+    "tvlUsd": 199704
    },
    "builderScore": {
     "provisional": true,
@@ -1015,7 +1015,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 2717948
+    "tvlUsd": 2667262
    },
    "builderScore": {
     "provisional": true,
@@ -1109,7 +1109,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 3182859
+    "tvlUsd": 3186719
    },
    "builderScore": {
     "provisional": true,
@@ -1187,7 +1187,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 244989
+    "tvlUsd": 239015
    },
    "builderScore": {
     "provisional": true,
@@ -1279,7 +1279,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 215536
+    "tvlUsd": 211418
    },
    "builderScore": {
     "provisional": true,
@@ -1358,7 +1358,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 647304
+    "tvlUsd": 639893
    },
    "builderScore": {
     "provisional": true,
@@ -1521,7 +1521,7 @@
      "start": "2026-11-15T21:45:03",
      "end": "2026-12-15T21:44:47"
     },
-    "tvlUsd": 2156510
+    "tvlUsd": 2319154
    },
    "builderScore": {
     "provisional": true,
@@ -1759,92 +1759,6 @@
   },
   {
    "rankInStage": 22,
-   "id": "bodega-market",
-   "name": "Bodega Market",
-   "description": "Prediction market on Cardano for speculating on real-world event outcomes. Settles outcomes on-chain using oracle data and Plutus smart contracts.",
-   "category": "NFT",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://v3.bodegamarket.io/",
-    "github": "https://github.com/bodega-market/bodega-market-smart-contracts",
-    "twitter": "https://x.com/BodegaCardano"
-   },
-   "metrics": {
-    "tvlUsd": 911
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 60,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 44,
-     "delivery": null,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 3,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 1076000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    },
-    "recentProposals": [
-     {
-      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
-      "fund": "Fund 15",
-      "status": "canceled",
-      "requested": 200000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f15"
-     },
-     {
-      "title": "Strike Finance Bodega Market: Predection Market Perps",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 506000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/strike-finance-bodega-market-predection-market-perps-f14"
-     },
-     {
-      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
-      "fund": "Fund 14",
-      "status": "unfunded",
-      "requested": 370000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f14"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 23,
    "id": "daedalus",
    "name": "Daedalus",
    "description": "Full-node Cardano wallet developed by IOG, one of the three organizations that launched Cardano. Validates the chain locally rather than trusting third parties.",
@@ -1918,7 +1832,7 @@
    ]
   },
   {
-   "rankInStage": 24,
+   "rankInStage": 23,
    "id": "pool-pm",
    "name": "Pool PM",
    "description": "Cardano block explorer that visualizes transactions as interactive UTXO graphs, making asset flows and stake operations easy to follow.",
@@ -1999,7 +1913,7 @@
    ]
   },
   {
-   "rankInStage": 25,
+   "rankInStage": 24,
    "id": "asteria",
    "name": "Asteria",
    "description": "Fully on-chain strategy game built for developers. Pilot a spaceship across a 2D grid where every entity is a Cardano eUTXO and Plutus contract.",
@@ -2081,7 +1995,7 @@
    ]
   },
   {
-   "rankInStage": 26,
+   "rankInStage": 25,
    "id": "andamio",
    "name": "Andamio",
    "description": "Verified trust protocol for distributed work on Cardano. Organizations mint credentials and find contributors; individuals learn, join, and launch projects.",
@@ -2164,6 +2078,92 @@
     "catalyst",
     "cardano-org",
     "adastack"
+   ]
+  },
+  {
+   "rankInStage": 26,
+   "id": "bodega-market",
+   "name": "Bodega Market",
+   "description": "Prediction market on Cardano for speculating on real-world event outcomes. Settles outcomes on-chain using oracle data and Plutus smart contracts.",
+   "category": "NFT",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://v3.bodegamarket.io/",
+    "github": "https://github.com/bodega-market/bodega-market-smart-contracts",
+    "twitter": "https://x.com/BodegaCardano"
+   },
+   "metrics": {
+    "tvlUsd": 248
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 58,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 41,
+     "delivery": null,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 3,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 1076000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    },
+    "recentProposals": [
+     {
+      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
+      "fund": "Fund 15",
+      "status": "canceled",
+      "requested": 200000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f15"
+     },
+     {
+      "title": "Strike Finance Bodega Market: Predection Market Perps",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 506000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/strike-finance-bodega-market-predection-market-perps-f14"
+     },
+     {
+      "title": "Bodega Market V4 - Central Limit Order Book (CLOB)",
+      "fund": "Fund 14",
+      "status": "unfunded",
+      "requested": 370000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/bodega-market-v4-central-limit-order-book-clob-f14"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
    ]
   },
   {
@@ -2439,7 +2439,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3247
+    "tvlUsd": 3358
    },
    "builderScore": {
     "provisional": true,
@@ -2694,7 +2694,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4718
+    "tvlUsd": 4691
    },
    "builderScore": {
     "provisional": true,
@@ -2956,7 +2956,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1946
+    "tvlUsd": 1923
    },
    "builderScore": {
     "provisional": true,
@@ -3742,7 +3742,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 35663
+    "tvlUsd": 34673
    },
    "builderScore": {
     "provisional": true,

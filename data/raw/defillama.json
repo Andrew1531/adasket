@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-19T12:06:07.310Z",
+ "fetchedAt": "2026-12-20T12:16:37.124Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7907153
+    "tvlUsd": 7718027
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 80005
+    "tvlUsd": 80169
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 40
+    "tvlUsd": 39
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10606195
+    "tvlUsd": 10253614
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 306
+    "tvlUsd": 299
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4340352
+    "tvlUsd": 4300243
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 523407
+    "tvlUsd": 519573
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3182859
+    "tvlUsd": 3186719
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2783583
+    "tvlUsd": 2704159
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2717948
+    "tvlUsd": 2667262
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2571612
+    "tvlUsd": 2547222
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2390465
+    "tvlUsd": 2334111
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2156510
+    "tvlUsd": 2319154
    }
   },
   {
@@ -254,22 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1507705
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1387806
+    "tvlUsd": 1477797
    }
   },
   {
@@ -284,7 +269,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1342492
+    "tvlUsd": 1305927
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1265684
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 215536
+    "tvlUsd": 211418
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 647304
+    "tvlUsd": 639893
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 380370
+    "tvlUsd": 372728
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 368512
+    "tvlUsd": 359623
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 333602
+    "tvlUsd": 324400
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 87113
+    "tvlUsd": 82889
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 244989
+    "tvlUsd": 239015
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 205711
+    "tvlUsd": 199704
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 103910
+    "tvlUsd": 101251
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 91426
+    "tvlUsd": 89289
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 71884
+    "tvlUsd": 70445
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 36257
+    "tvlUsd": 35325
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 35663
+    "tvlUsd": 34673
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 28966
+    "tvlUsd": 28114
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 20592
+    "tvlUsd": 19937
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10145
+    "tvlUsd": 10874
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5499
+    "tvlUsd": 5342
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4718
+    "tvlUsd": 4691
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3247
+    "tvlUsd": 3358
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1946
+    "tvlUsd": 1923
    }
   },
   {
@@ -614,22 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1316
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bodega Market",
-   "website": "https://www.bodegamarket.io",
-   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
-   "category": "Prediction Market",
-   "url": "https://defillama.com/protocol/bodega-market",
-   "github": "https://github.com/bodega-market",
-   "twitter": "https://x.com/BodegaCardano",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 911
+    "tvlUsd": 1279
    }
   },
   {
@@ -644,7 +629,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 876
+    "tvlUsd": 856
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bodega Market",
+   "website": "https://www.bodegamarket.io",
+   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
+   "category": "Prediction Market",
+   "url": "https://defillama.com/protocol/bodega-market",
+   "github": "https://github.com/bodega-market",
+   "twitter": "https://x.com/BodegaCardano",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 248
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 207
+    "tvlUsd": 201
    }
   },
   {

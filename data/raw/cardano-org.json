@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-20T12:16:34.705Z",
+ "fetchedAt": "2026-12-21T15:19:32.228Z",
  "records": [
   {
    "source": "cardano-org",
@@ -261,10 +261,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 855,
+    "txCount30d": 796,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -280,10 +280,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 45862,
+    "txCount30d": 49192,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -299,10 +299,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 518,
+    "txCount30d": 489,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -318,10 +318,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 157082,
+    "txCount30d": 144392,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -389,10 +389,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 21024,
+    "txCount30d": 18411,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -449,8 +449,8 @@
    "metrics": {
     "txCount30d": 6,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -609,10 +609,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1190,
+    "txCount30d": 1023,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -628,10 +628,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 4175,
+    "txCount30d": 4054,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -712,10 +712,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 43160,
+    "txCount30d": 39343,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -874,10 +874,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 11324,
+    "txCount30d": 10226,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -893,10 +893,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1797,
+    "txCount30d": 1831,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -912,10 +912,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 178,
+    "txCount30d": 356,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -931,10 +931,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 5550,
+    "txCount30d": 5019,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -950,10 +950,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 9075,
+    "txCount30d": 7558,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1021,10 +1021,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 12,
+    "txCount30d": 10,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1040,10 +1040,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 553,
+    "txCount30d": 243,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1072,10 +1072,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 21,
+    "txCount30d": 11,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1195,10 +1195,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 3335,
+    "txCount30d": 3314,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1279,10 +1279,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 188,
+    "txCount30d": 204,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1350,10 +1350,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 7138,
+    "txCount30d": 6108,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },
@@ -1421,10 +1421,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 111,
+    "txCount30d": 85,
     "txWindow": {
-     "start": "2026-11-15T21:45:03",
-     "end": "2026-12-15T21:44:47"
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
     }
    }
   },

@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-20T12:16:37.124Z",
+ "fetchedAt": "2026-12-21T15:19:34.510Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7718027
+    "tvlUsd": 7357779
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 80169
+    "tvlUsd": 78991
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 39
+    "tvlUsd": 37
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10253614
+    "tvlUsd": 9747699
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 299
+    "tvlUsd": 285
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4300243
+    "tvlUsd": 4203193
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 519573
+    "tvlUsd": 520832
    }
   },
   {
@@ -164,22 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3186719
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Djed Stablecoin",
-   "website": null,
-   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
-   "category": "Dual-Token Stablecoin",
-   "url": "https://defillama.com/protocol/djed-stablecoin",
-   "github": null,
-   "twitter": "https://x.com/DjedAlliance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2704159
+    "tvlUsd": 3181655
    }
   },
   {
@@ -194,7 +179,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2667262
+    "tvlUsd": 2616641
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2573679
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2547222
+    "tvlUsd": 2426068
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2334111
+    "tvlUsd": 2335464
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2319154
+    "tvlUsd": 2320686
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1477797
+    "tvlUsd": 1498744
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1305927
+    "tvlUsd": 1250244
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1265684
+    "tvlUsd": 1152325
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 211418
+    "tvlUsd": 200105
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 639893
+    "tvlUsd": 616398
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 372728
+    "tvlUsd": 358732
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 359623
+    "tvlUsd": 344597
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 324400
+    "tvlUsd": 310739
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 82889
+    "tvlUsd": 80966
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 239015
+    "tvlUsd": 229346
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 199704
+    "tvlUsd": 190997
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 101251
+    "tvlUsd": 97387
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 89289
+    "tvlUsd": 86337
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 70445
+    "tvlUsd": 67336
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 35325
+    "tvlUsd": 33977
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34673
+    "tvlUsd": 33348
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 28114
+    "tvlUsd": 27120
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19937
+    "tvlUsd": 19252
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10874
+    "tvlUsd": 10519
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5342
+    "tvlUsd": 5165
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4691
+    "tvlUsd": 4645
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3358
+    "tvlUsd": 3411
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1923
+    "tvlUsd": 1846
    }
   },
   {
@@ -614,22 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1279
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Lending Pond",
-   "website": null,
-   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/lending-pond",
-   "github": null,
-   "twitter": "https://x.com/lendingpond_ada",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 856
+    "tvlUsd": 1220
    }
   },
   {
@@ -644,7 +629,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 248
+    "tvlUsd": 889
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Lending Pond",
+   "website": null,
+   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/lending-pond",
+   "github": null,
+   "twitter": "https://x.com/lendingpond_ada",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 822
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 201
+    "tvlUsd": 195
    }
   },
   {
@@ -674,7 +674,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 5
+    "tvlUsd": 4
    }
   },
   {

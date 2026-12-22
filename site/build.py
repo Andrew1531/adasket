@@ -219,7 +219,7 @@ home = head(title='ADASKET · Cardano index token, staking & project scoreboard'
 </div>
 <div class="side">
 <div class="card"><h3>How the score adds up</h3>
-<div class="rows"><div><span>Build progress</span><span>35%</span></div><div><span>Traction (real users)</span><span>25%</span></div><div><span>Delivery record</span><span>20%</span></div><div><span>Capital efficiency</span><span>10%</span></div><div><span>Transparency</span><span>10%</span></div></div>
+<div class="rows"><div><span>Build progress</span><span>35%</span></div><div><span>Traction (on-chain use)</span><span>25%</span></div><div><span>Delivery record</span><span>20%</span></div><div><span>Capital efficiency</span><span>10%</span></div><div><span>Transparency</span><span>10%</span></div></div>
 <p class="small mt-16">Data, not advice. Nobody can pay to change a score. Wrong data about your project? <a href="https://github.com/Andrew1531/adasket/issues">Tell us on GitHub</a>.</p></div>
 </div>
 </div>
@@ -270,16 +270,16 @@ write('index.html', home)
 # ---------------------------------------------------------------- Top 5 Index
 rules = [
     ('Live for 12+ months', 'The platform has run on Cardano mainnet for at least a year.'),
-    ('Real usage', 'At least 1,000 transactions a month, or $1M locked in it.'),
-    ('Its own Cardano token', 'Not a stablecoin.'),
+    ('Real usage', 'At least 1,000 transactions in the last 30 days, or $1M of value locked.'),
+    ('Its own Cardano token', 'Not a stablecoin, a wrapped asset or a token with no platform behind it.'),
     ('The token has a use', 'It does something on the platform, beyond trading.'),
     ('Audited', 'A public security audit of its contracts.'),
     ('Actively developed', 'Code or releases in the last 90 days.'),
-    ('Enough liquidity', 'Trades of the Index size do not move the price much.'),
+    ('Enough liquidity', 'At least ₳50,000 of DEX trading a day on average, and a ₳10,000 trade moves the price 2% or less.'),
     ('Insider transparency', 'Team and treasury wallets disclosed, with a public vesting schedule.'),
-    ('No unlock cliff', 'Less than 5% of supply unlocks in the next 90 days.'),
+    ('No unlock cliff', 'Less than 5% of circulating supply unlocks in the next 90 days.'),
     ('Token traded 12+ months', 'A young token from an older platform waits.'),
-    ('No conflict of interest', "Nothing tied to ADASKET's own people, ever."),
+    ('No conflict of interest', "No token tied to ADASKET's team or to the stake pool operators who approve its actions, ever."),
 ]
 rule_cards = '\n'.join(f'<div class="card"><span class="badge b-blue">Rule {i}</span><h3 class="mt-16">{t}</h3><p>{b}</p></div>' for i, (t, b) in enumerate(rules, 1))
 top5 = head(title='Cardano Top 5 Index: one token for Cardano DeFi · ADASKET', path='/top5.html', priority='0.9',
@@ -294,7 +294,7 @@ top5 = head(title='Cardano Top 5 Index: one token for Cardano DeFi · ADASKET', 
 <section class="block" style="padding-top:32px"><div class="wrap">
 <div class="grid grid-3">
 <div class="stat" style="background:#EEF4FD"><p class="n" style="color:#1464B8">40%</p><h3>Staked ADA</h3><p>The base of the vault, staked with independent pools for rewards every epoch.</p></div>
-<div class="stat" style="background:#E9F6EF"><p class="n" style="color:#137A4B">60%</p><h3>Five platform tokens</h3><p>Each between 10% and 30% of this part, weighted by size and capped so no single project dominates.</p></div>
+<div class="stat" style="background:#E9F6EF"><p class="n" style="color:#137A4B">60%</p><h3>Five platform tokens</h3><p>Each between 10% and 30% of this part, weighted by the square root of its size so no single project dominates.</p></div>
 <div class="stat" style="background:#FFF9EC"><p class="n" style="color:#8A5A00">0.25%</p><h3>A year, capped at 0.50%</h3><p>Free to deposit and withdraw. The fee is taken as new shares to a public treasury address.</p></div>
 </div>
 </div></section>
@@ -302,7 +302,7 @@ top5 = head(title='Cardano Top 5 Index: one token for Cardano DeFi · ADASKET', 
 <section class="block soft"><div class="wrap">
 <p class="kicker">The rulebook</p>
 <h2>Eleven rules every member must pass</h2>
-<p class="intro">Missing data never counts as a pass. A newcomer must be 20% bigger than a current member to replace it, so the Index doesn't churn.</p>
+<p class="intro">Missing data never counts as a pass. A newcomer must be 20% bigger than a current member to replace it, so the Index doesn't churn. These are draft thresholds from whitepaper v0.11, open for feedback and tuned on the testnet before launch.</p>
 <div class="grid grid-3">
 {rule_cards}
 </div>
@@ -384,8 +384,8 @@ board = head(title='Cardano projects ranked: Builder Scoreboard · ADASKET', pat
 </div>
 <div class="side">
 <div class="card"><h3>How the score works</h3>
-<div class="rows"><div><span>Build progress</span><span>35%</span></div><div><span>Traction (real users)</span><span>25%</span></div><div><span>Delivery record</span><span>20%</span></div><div><span>Capital efficiency</span><span>10%</span></div><div><span>Transparency</span><span>10%</span></div></div>
-<p class="small mt-16">Penalties: −10 for each missed milestone, −10 for 30+ days without a public update, −25 for an unresolved security incident, −25 for team tokens sold outside the vesting schedule.</p></div>
+<div class="rows"><div><span>Build progress</span><span>35%</span></div><div><span>Traction (on-chain use)</span><span>25%</span></div><div><span>Delivery record</span><span>20%</span></div><div><span>Capital efficiency</span><span>10%</span></div><div><span>Transparency</span><span>10%</span></div></div>
+<p class="small mt-16">Scores are drafts. Capital efficiency and penalties need a manual review and aren't counted yet, so each score is worked out from the parts that have public data. Planned penalties: −10 for each missed milestone, −10 for 30+ days without a public update, −25 for an unresolved security incident, −25 for team tokens sold outside the vesting schedule.</p></div>
 <div class="card"><h3>Is your project's data wrong?</h3><p>Missing, merged with another project, in the wrong stage or showing wrong numbers? Tell us and we fix the data in public. Scores are never changed for payment.</p><a class="btn btn-ghost btn-sm mt-16" href="https://github.com/Andrew1531/adasket/issues">Report it on GitHub</a></div>
 <div class="callout"><strong>Data, not advice.</strong> Stages and scores are automatic drafts until reviewed. A high score is not a reason to buy anything.</div>
 </div>
@@ -992,15 +992,15 @@ guide('cardano-projects-ranked.html', f'Cardano projects ranked by what they bui
 <h2>How the Builder Score works</h2>
 <p>The Builder Score rates each project from 0 to 100 on what it builds and delivers. <strong>Price is never part of the score</strong>, so a project can't buy its way up by pumping a token. It has five parts:</p>
 <ul>
-<li><strong>Build progress (35%):</strong> public code, shipped releases and how far along the product is.</li>
-<li><strong>Traction (25%):</strong> real use on Cardano, such as transactions in the last 30 days and value locked.</li>
-<li><strong>Delivery record (20%):</strong> how many Project Catalyst proposals were funded and completed.</li>
-<li><strong>Capital efficiency (10%):</strong> what was delivered for the funding received.</li>
-<li><strong>Transparency (10%):</strong> public links, open code and regular updates.</li>
+<li><strong>Build progress (35%):</strong> the share of its funded milestones a project has completed.</li>
+<li><strong>Traction (25%):</strong> use on Cardano: transactions in the last 30 days and value locked, ranked against every other project with data.</li>
+<li><strong>Delivery record (20%):</strong> of the funded proposals that have ended, the share that were completed.</li>
+<li><strong>Capital efficiency (10%):</strong> what was delivered for the funding received. Not scored yet: it needs a manual review.</li>
+<li><strong>Transparency (10%):</strong> public code and open-source status today; regular updates and disclosed wallets are planned.</li>
 </ul>
-<p>Penalties apply for missed milestones, long silences, unresolved security incidents and team tokens sold outside their vesting schedule. Projects are ranked within their stage (idea, testnet, early mainnet) so a new team isn't compared with one that has been live for years.</p>
+<p>Today's scores are <strong>drafts</strong>: each one is worked out from the parts that have public data, and the page shows how much of the formula is covered. Penalties for missed milestones, long silences, unresolved security incidents and team tokens sold outside their vesting schedule are planned but not applied yet, because they need milestone due dates and update history. Projects are ranked within their stage (idea, testnet, early mainnet) so a new team isn't compared with one that has been live for years.</p>
 <h2>Where the data comes from</h2>
-<p>Project Catalyst records, DefiLlama and on-chain data, collected automatically every night. The full data set is open on <a href="https://github.com/Andrew1531/adasket/tree/main/data">GitHub</a>. Scores are drafts until reviewed; if a project's data is wrong, email hello@adasket.net and it is fixed in public. Scores are never changed for payment.</p>
+<p>Project Catalyst records from the Catalyst Explorer, value locked from DefiLlama, 30-day transaction counts published with the cardano.org app list, and project details from public directories such as CardanoCube, ADAStack and Built on Cardano, collected automatically every night. The full data set is open on <a href="https://github.com/Andrew1531/adasket/tree/main/data">GitHub</a>. Scores are drafts until reviewed; if a project's data is wrong, email hello@adasket.net and it is fixed in public. Scores are never changed for payment.</p>
 ''', updated=UPDATED or '2026-12-17')
 
 guide('what-is-a-cardano-index-token.html', 'What is a Cardano index token? · ADASKET', 'What is a Cardano index token?',
@@ -1066,20 +1066,27 @@ guide('project-catalyst-explained.html', 'Project Catalyst explained: Cardano\'s
       'How Cardano\'s community innovation fund works: proposals, community review, ADA-holder voting and milestone payments, and how to check what a funded project delivered.',
       'Guide · Cardano funding', f'''
 <h2>What Project Catalyst is</h2>
-<p>Project Catalyst is Cardano's community innovation fund. Since 2020, teams have proposed projects (developer tools, apps, integrations, community work) and ADA holders have decided which ones get funded from Cardano's treasury. It has run in numbered rounds called funds.</p>
-<h2>How a round works</h2>
+<p>Project Catalyst is Cardano's community innovation fund. Since 2020, teams have proposed projects (developer tools, apps, integrations, community work) and ADA holders have decided which ones get funded from Cardano's treasury. It ran in numbered rounds called funds, up to Fund 14.</p>
+<h2>What changed in 2026</h2>
+<ul>
+<li><strong>New steward:</strong> running Catalyst moved from Input Output to the Cardano Foundation in 2026.</li>
+<li><strong>Funds 15 and 16 did not run as planned.</strong> The ADA set aside for them was returned to Cardano's treasury.</li>
+<li><strong>A smaller Catalyst Pilot</strong> opened in August 2026. Proposals were chosen by a panel of community experts instead of a public ADA-holder vote, and most payments are tied to how much each project is actually used after launch.</li>
+<li><strong>Treasury funding now goes through on-chain governance:</strong> large withdrawals from Cardano's treasury need approval from DReps, the delegated representatives ADA holders choose.</li>
+</ul>
+<h2>How the classic rounds worked (Funds 1 to 14)</h2>
 <ol>
 <li><strong>Proposals:</strong> teams submit a proposal with a budget, milestones and a team description.</li>
 <li><strong>Community review:</strong> reviewers assess proposals for impact, feasibility and value for money.</li>
 <li><strong>Voting:</strong> registered ADA holders vote on the proposals they want funded.</li>
 <li><strong>Milestones:</strong> funded teams are paid as they deliver agreed milestones, and report on their progress.</li>
 </ol>
-<p>The program keeps evolving, including how voting power is counted and who runs it. Always check <a href="https://projectcatalyst.io" rel="noopener">projectcatalyst.io</a> for the current round and its rules.</p>
+<p>The program keeps evolving, so always check <a href="https://projectcatalyst.io" rel="noopener">projectcatalyst.io</a> and the Cardano Foundation's announcements for the current round and its rules.</p>
 <h2>How to check what a funded project delivered</h2>
 <p>Every proposal, its budget and its status are public. ADASKET's <a href="/scoreboard.html">Builder Scoreboard</a> brings this together for {len(LISTED):,} Cardano projects: how many proposals each submitted, how many were funded and completed, and whether the project is now used on-chain. Look up any project in the <a href="/projects/">directory</a>.</p>
 <h2>Why delivery matters</h2>
 <p>Funding is a promise; delivery is the result. A project that completed several funded proposals and now has real users is a different bet from one that was funded once and went quiet. That is why ADASKET's Builder Score weighs delivery and real use, and never price.</p>
-''')
+''', updated='2026-12-22')
 
 guide('cardano-defi-safety.html', 'How to stay safe in Cardano DeFi · ADASKET', 'How to stay safe in Cardano DeFi',
       'Practical rules for using Cardano DeFi safely: protecting your recovery phrase, checking token policy IDs, spotting fake sites and reading what you sign.',
@@ -1142,7 +1149,7 @@ GLOSSARY = [
     ('Wallet', 'An app or device that holds your keys and signs transactions, such as Lace, Eternl, VESPR or a Ledger. See <a href="/learn/best-cardano-wallets.html">the best Cardano wallets</a>.'),
 ]
 gl = '\n'.join(f'<h3 id="{slug(t)}">{esc(t)}</h3><p>{d}</p>' for t, d in GLOSSARY)
-guide('cardano-defi-glossary.html', 'Cardano DeFi glossary: 30 terms explained · ADASKET', 'Cardano DeFi glossary',
+guide('cardano-defi-glossary.html', f'Cardano DeFi glossary: {len(GLOSSARY)} terms explained · ADASKET', 'Cardano DeFi glossary',
       'Plain-English definitions of the Cardano and DeFi terms you\'ll meet: eUTxO, epochs, stake pools, policy IDs, DEXs, oracles, TVL and more.',
       'Guide · Glossary', '<p>' + ' · '.join(f'<a href="#{slug(t)}">{esc(t)}</a>' for t, _ in GLOSSARY) + '</p>\n' + gl)
 

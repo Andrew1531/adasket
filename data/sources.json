@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:19:34.837Z",
+ "generatedAt": "2026-12-22T15:13:05.174Z",
  "sources": [
   {
    "id": "catalyst",
@@ -7,8 +7,8 @@
    "homepage": "https://www.catalystexplorer.com",
    "method": "Public REST API",
    "state": "ok",
-   "records": 9576,
-   "fetchedAt": "2026-12-21T15:19:31.000Z",
+   "records": 9569,
+   "fetchedAt": "2026-12-22T15:13:01.409Z",
    "error": null
   },
   {
@@ -18,7 +18,7 @@
    "method": "Open-source data files on GitHub (cardano-foundation/cardano-org)",
    "state": "ok",
    "records": 108,
-   "fetchedAt": "2026-12-21T15:19:32.228Z",
+   "fetchedAt": "2026-12-22T15:13:02.650Z",
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "method": "Open-source data file on GitHub (adastackio/adastack.io)",
    "state": "ok",
    "records": 693,
-   "fetchedAt": "2026-12-21T15:19:33.305Z",
+   "fetchedAt": "2026-12-22T15:13:03.735Z",
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "method": "Open-source Markdown file on GitHub",
    "state": "ok",
    "records": 290,
-   "fetchedAt": "2026-12-21T15:19:34.270Z",
+   "fetchedAt": "2026-12-22T15:13:04.653Z",
    "error": null
   },
   {
@@ -48,7 +48,7 @@
    "method": "Free public API (api.llama.fi)",
    "state": "ok",
    "records": 63,
-   "fetchedAt": "2026-12-21T15:19:34.510Z",
+   "fetchedAt": "2026-12-22T15:13:04.885Z",
    "error": null
   },
   {

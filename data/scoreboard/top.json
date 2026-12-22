@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T15:19:34.837Z",
+ "generatedAt": "2026-12-22T15:13:05.174Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
-  "Early Mainnet": 77,
-  "Testnet": 1895,
-  "Idea": 7421
+  "Early Mainnet": 78,
+  "Testnet": 1899,
+  "Idea": 7407
  },
  "weights": {
   "build": 35,
@@ -24,26 +24,13 @@
     "score": 95,
     "provisional": true,
     "tx30d": 4054,
-    "tvlUsd": 1152325,
+    "tvlUsd": 1083449,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
    },
    {
     "rank": 2,
-    "name": "Surf Lending",
-    "category": "Lending",
-    "stage": "Early Mainnet",
-    "score": 93,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": 2335464,
-    "funded": 0,
-    "applied": 1,
-    "website": "https://surflending.org/"
-   },
-   {
-    "rank": 3,
     "name": "adahandle",
     "category": "Identity",
     "stage": "Early Mainnet",
@@ -56,7 +43,7 @@
     "website": "https://handle.me/"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "name": "Empowa",
     "category": "NFT",
     "stage": "Early Mainnet",
@@ -69,7 +56,7 @@
     "website": "https://empowa.io/"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "name": "PoolTool",
     "category": "Staking & Launchpads",
     "stage": "Early Mainnet",
@@ -82,6 +69,19 @@
     "website": "https://pooltool.io/"
    },
    {
+    "rank": 5,
+    "name": "Surf Lending",
+    "category": "Lending",
+    "stage": "Early Mainnet",
+    "score": 91,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": 2307107,
+    "funded": 0,
+    "applied": 1,
+    "website": "https://surflending.org/"
+   },
+   {
     "rank": 6,
     "name": "Splash",
     "category": "DEX",
@@ -89,7 +89,7 @@
     "score": 89,
     "provisional": true,
     "tx30d": 7558,
-    "tvlUsd": 1250244,
+    "tvlUsd": 1218053,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -102,7 +102,7 @@
     "score": 83,
     "provisional": true,
     "tx30d": 5019,
-    "tvlUsd": 344597,
+    "tvlUsd": 333753,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
@@ -115,88 +115,88 @@
     "score": 78,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 97387,
+    "tvlUsd": 95470,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
    },
    {
     "rank": 9,
+    "name": "SundaeSwap",
+    "category": "DEX",
+    "stage": "Early Mainnet",
+    "score": 75,
+    "provisional": true,
+    "tx30d": 49192,
+    "tvlUsd": 3122736,
+    "funded": 1,
+    "applied": 1,
+    "website": "https://app.sundae.fi/"
+   },
+   {
+    "rank": 10,
     "name": "MuesliSwap",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 74,
     "provisional": true,
     "tx30d": 796,
-    "tvlUsd": 67336,
+    "tvlUsd": 66360,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "name": "CSWAP",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 71,
     "provisional": true,
     "tx30d": 10226,
-    "tvlUsd": 358732,
+    "tvlUsd": 350526,
     "funded": 0,
     "applied": 2,
     "website": "https://www.cswap.fi/"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "name": "Minswap",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 70,
     "provisional": true,
     "tx30d": 144392,
-    "tvlUsd": 9747699,
+    "tvlUsd": 9544475,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "name": "Atrium",
     "category": "Other",
     "stage": "Early Mainnet",
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 190997,
+    "tvlUsd": 188754,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "name": "Indigo",
     "category": "Lending",
     "stage": "Early Mainnet",
     "score": 68,
     "provisional": true,
     "tx30d": 3314,
-    "tvlUsd": 2616641,
+    "tvlUsd": 2562067,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
-   },
-   {
-    "rank": 14,
-    "name": "SundaeSwap",
-    "category": "DEX",
-    "stage": "Early Mainnet",
-    "score": 68,
-    "provisional": true,
-    "tx30d": 49192,
-    "tvlUsd": 3181655,
-    "funded": 2,
-    "applied": 2,
-    "website": "https://app.sundae.fi/"
    },
    {
     "rank": 15,
@@ -206,7 +206,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 229346,
+    "tvlUsd": 224352,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
@@ -219,7 +219,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 200105,
+    "tvlUsd": 194188,
     "funded": 0,
     "applied": 2,
     "website": "https://rosen.tech/"
@@ -232,13 +232,26 @@
     "score": 66,
     "provisional": true,
     "tx30d": 18411,
-    "tvlUsd": 616398,
+    "tvlUsd": 607125,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
    },
    {
     "rank": 18,
+    "name": "FluidTokens",
+    "category": "Lending",
+    "stage": "Early Mainnet",
+    "score": 65,
+    "provisional": true,
+    "tx30d": 1831,
+    "tvlUsd": 2309867,
+    "funded": 2,
+    "applied": 4,
+    "website": "https://fluidtokens.com/"
+   },
+   {
+    "rank": 19,
     "name": "Eternl",
     "category": "Wallet",
     "stage": "Early Mainnet",
@@ -249,19 +262,6 @@
     "funded": 2,
     "applied": 2,
     "website": "https://eternl.io/"
-   },
-   {
-    "rank": 19,
-    "name": "FluidTokens",
-    "category": "Lending",
-    "stage": "Early Mainnet",
-    "score": 64,
-    "provisional": true,
-    "tx30d": 1831,
-    "tvlUsd": 2320686,
-    "funded": 2,
-    "applied": 4,
-    "website": "https://fluidtokens.com/"
    },
    {
     "rank": 20,
@@ -291,19 +291,45 @@
    },
    {
     "rank": 22,
+    "name": "GeroWallet",
+    "category": "Wallet",
+    "stage": "Early Mainnet",
+    "score": 62,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 2,
+    "applied": 7,
+    "website": "https://gerowallet.io/"
+   },
+   {
+    "rank": 23,
+    "name": "VESPR",
+    "category": "Wallet",
+    "stage": "Early Mainnet",
+    "score": 62,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 2,
+    "applied": 10,
+    "website": "https://vespr.xyz/"
+   },
+   {
+    "rank": 24,
     "name": "Bodega Market",
     "category": "NFT",
     "stage": "Early Mainnet",
     "score": 60,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 889,
+    "tvlUsd": 874,
     "funded": 0,
     "applied": 3,
     "website": "https://v3.bodegamarket.io/"
    },
    {
-    "rank": 23,
+    "rank": 25,
     "name": "Daedalus",
     "category": "Wallet",
     "stage": "Early Mainnet",
@@ -314,32 +340,6 @@
     "funded": 1,
     "applied": 2,
     "website": "https://daedaluswallet.io/"
-   },
-   {
-    "rank": 24,
-    "name": "Pool PM",
-    "category": "Analytics",
-    "stage": "Early Mainnet",
-    "score": 60,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 5,
-    "website": "https://pool.pm/"
-   },
-   {
-    "rank": 25,
-    "name": "Asteria",
-    "category": "Gaming",
-    "stage": "Early Mainnet",
-    "score": 59,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 6,
-    "applied": 8,
-    "website": "https://asteria.txpipe.io/"
    }
   ],
   "Testnet": [
@@ -423,19 +423,6 @@
    },
    {
     "rank": 7,
-    "name": "[5PC] Cardano Education Video on TikTok for the Vietnamese C",
-    "category": "Other",
-    "stage": "Testnet",
-    "score": 92,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 2,
-    "website": null
-   },
-   {
-    "rank": 8,
     "name": "@chain-lib Cardano API Plugins",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -448,7 +435,7 @@
     "website": null
    },
    {
-    "rank": 9,
+    "rank": 8,
     "name": "@chain-lib Documentation Website",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -461,7 +448,7 @@
     "website": null
    },
    {
-    "rank": 10,
+    "rank": 9,
     "name": "ADA Pay Plugin",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -474,7 +461,7 @@
     "website": null
    },
    {
-    "rank": 11,
+    "rank": 10,
     "name": "ADAO Summon",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -487,7 +474,7 @@
     "website": null
    },
    {
-    "rank": 12,
+    "rank": 11,
     "name": "ADAO-Multi-sig Wallet Web Interface",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -500,20 +487,7 @@
     "website": null
    },
    {
-    "rank": 13,
-    "name": "AdaPulse",
-    "category": "Other",
-    "stage": "Testnet",
-    "score": 92,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 1,
-    "website": null
-   },
-   {
-    "rank": 14,
+    "rank": 12,
     "name": "Adatar.me Website Widget",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -526,7 +500,7 @@
     "website": null
    },
    {
-    "rank": 15,
+    "rank": 13,
     "name": "Agora",
     "category": "Governance",
     "stage": "Testnet",
@@ -539,7 +513,7 @@
     "website": null
    },
    {
-    "rank": 16,
+    "rank": 14,
     "name": "AMA with Cross-Chain Communities",
     "category": "Bridge & Layer 2",
     "stage": "Testnet",
@@ -552,33 +526,7 @@
     "website": null
    },
    {
-    "rank": 17,
-    "name": "Amplifi",
-    "category": "Other",
-    "stage": "Testnet",
-    "score": 92,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 1,
-    "website": null
-   },
-   {
-    "rank": 18,
-    "name": "Anastasia Labs X MoneyKit",
-    "category": "Other",
-    "stage": "Testnet",
-    "score": 92,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 2,
-    "website": null
-   },
-   {
-    "rank": 19,
+    "rank": 15,
     "name": "Automate, Educate, Communicate",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -591,7 +539,7 @@
     "website": null
    },
    {
-    "rank": 20,
+    "rank": 16,
     "name": "AVOUM on Cardano",
     "category": "DeFi",
     "stage": "Testnet",
@@ -604,7 +552,7 @@
     "website": null
    },
    {
-    "rank": 21,
+    "rank": 17,
     "name": "Batch tx generator for cardano-cli",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -617,7 +565,7 @@
     "website": null
    },
    {
-    "rank": 22,
+    "rank": 18,
     "name": "Bloxbean",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -630,7 +578,7 @@
     "website": "https://www.bloxbean.com/"
    },
    {
-    "rank": 23,
+    "rank": 19,
     "name": "Broaden open source wallet options",
     "category": "Infrastructure",
     "stage": "Testnet",
@@ -643,20 +591,7 @@
     "website": null
    },
    {
-    "rank": 24,
-    "name": "Cardano Analytics Platform powered by LLM",
-    "category": "Other",
-    "stage": "Testnet",
-    "score": 92,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 1,
-    "website": null
-   },
-   {
-    "rank": 25,
+    "rank": 20,
     "name": "Cardano Catalyst TV",
     "category": "Other",
     "stage": "Testnet",
@@ -667,6 +602,71 @@
     "funded": 1,
     "applied": 5,
     "website": null
+   },
+   {
+    "rank": 21,
+    "name": "Cardano development library in C++",
+    "category": "Infrastructure",
+    "stage": "Testnet",
+    "score": 92,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 1,
+    "applied": 1,
+    "website": null
+   },
+   {
+    "rank": 22,
+    "name": "Cardano Rust SDK Babbage",
+    "category": "Infrastructure",
+    "stage": "Testnet",
+    "score": 92,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 1,
+    "applied": 1,
+    "website": null
+   },
+   {
+    "rank": 23,
+    "name": "Cardano Tools & Software for ARM",
+    "category": "Infrastructure",
+    "stage": "Testnet",
+    "score": 92,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 1,
+    "applied": 1,
+    "website": null
+   },
+   {
+    "rank": 24,
+    "name": "Cardano Wallet Flutter SDK",
+    "category": "Other",
+    "stage": "Testnet",
+    "score": 92,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 1,
+    "applied": 3,
+    "website": null
+   },
+   {
+    "rank": 25,
+    "name": "Cardano-Tools Python Library",
+    "category": "Infrastructure",
+    "stage": "Testnet",
+    "score": 92,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 1,
+    "applied": 1,
+    "website": null
    }
   ],
   "Idea": [
@@ -675,7 +675,7 @@
     "name": "AgroTradeNet",
     "category": "Other",
     "stage": "Idea",
-    "score": 11,
+    "score": 8,
     "provisional": true,
     "tx30d": null,
     "tvlUsd": null,
@@ -685,23 +685,10 @@
    },
    {
     "rank": 2,
-    "name": "Initiation to Cardano for International students.",
-    "category": "Other",
-    "stage": "Idea",
-    "score": 11,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 2,
-    "website": null
-   },
-   {
-    "rank": 3,
     "name": "NODO",
     "category": "Other",
     "stage": "Idea",
-    "score": 11,
+    "score": 8,
     "provisional": true,
     "tx30d": null,
     "tvlUsd": null,
@@ -710,11 +697,11 @@
     "website": "https://ai.nodo.xyz/"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "name": "Proposal for the development of Community Health Management ",
     "category": "Infrastructure",
     "stage": "Idea",
-    "score": 11,
+    "score": 8,
     "provisional": true,
     "tx30d": null,
     "tvlUsd": null,
@@ -723,7 +710,7 @@
     "website": null
    },
    {
-    "rank": 5,
+    "rank": 4,
     "name": "Africa Anti-counterfeit Marketplace",
     "category": "Other",
     "stage": "Idea",
@@ -736,20 +723,7 @@
     "website": null
    },
    {
-    "rank": 6,
-    "name": "AgroTechnology Cardano",
-    "category": "Other",
-    "stage": "Idea",
-    "score": 0,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": null,
-    "funded": 1,
-    "applied": 3,
-    "website": null
-   },
-   {
-    "rank": 7,
+    "rank": 5,
     "name": "Algae Token a Sustainable Future",
     "category": "Other",
     "stage": "Idea",
@@ -762,7 +736,7 @@
     "website": null
    },
    {
-    "rank": 8,
+    "rank": 6,
     "name": "BANGK",
     "category": "Other",
     "stage": "Idea",
@@ -775,7 +749,7 @@
     "website": null
    },
    {
-    "rank": 9,
+    "rank": 7,
     "name": "Case Study",
     "category": "Payments",
     "stage": "Idea",
@@ -788,7 +762,7 @@
     "website": null
    },
    {
-    "rank": 10,
+    "rank": 8,
     "name": "e-Learning DAO,Revenue share policy",
     "category": "Other",
     "stage": "Idea",
@@ -801,7 +775,7 @@
     "website": null
    },
    {
-    "rank": 11,
+    "rank": 9,
     "name": "Education impact and monetization",
     "category": "Other",
     "stage": "Idea",
@@ -814,7 +788,7 @@
     "website": null
    },
    {
-    "rank": 12,
+    "rank": 10,
     "name": "Factpage",
     "category": "Other",
     "stage": "Idea",
@@ -827,7 +801,7 @@
     "website": null
    },
    {
-    "rank": 13,
+    "rank": 11,
     "name": "Harvesting AirWater for Agriculture",
     "category": "Other",
     "stage": "Idea",
@@ -840,7 +814,7 @@
     "website": null
    },
    {
-    "rank": 14,
+    "rank": 12,
     "name": "Impact Measurement For Businesses",
     "category": "Other",
     "stage": "Idea",
@@ -853,7 +827,7 @@
     "website": null
    },
    {
-    "rank": 15,
+    "rank": 13,
     "name": "Impact monetization 4 entrepreneurs",
     "category": "Other",
     "stage": "Idea",
@@ -866,7 +840,7 @@
     "website": null
    },
    {
-    "rank": 16,
+    "rank": 14,
     "name": "Pet Registry dApp + ₳Pay API",
     "category": "Other",
     "stage": "Idea",
@@ -879,7 +853,7 @@
     "website": "https://adaverse.com/"
    },
    {
-    "rank": 17,
+    "rank": 15,
     "name": "Put cNFTs into public circulation as admission tickets. カルダノ",
     "category": "Other",
     "stage": "Idea",
@@ -892,7 +866,7 @@
     "website": null
    },
    {
-    "rank": 18,
+    "rank": 16,
     "name": "Shopify Plugin",
     "category": "Payments",
     "stage": "Idea",
@@ -905,7 +879,7 @@
     "website": null
    },
    {
-    "rank": 19,
+    "rank": 17,
     "name": "STUDENTS TAKING THE PLUTUS PLB",
     "category": "Other",
     "stage": "Idea",
@@ -918,7 +892,7 @@
     "website": null
    },
    {
-    "rank": 20,
+    "rank": 18,
     "name": "The NFT Gaming Podcast",
     "category": "Bridge & Layer 2",
     "stage": "Idea",
@@ -931,7 +905,7 @@
     "website": null
    },
    {
-    "rank": 21,
+    "rank": 19,
     "name": "Wada Web3 Education DAO Valuation",
     "category": "Other",
     "stage": "Idea",
@@ -944,7 +918,7 @@
     "website": null
    },
    {
-    "rank": 22,
+    "rank": 20,
     "name": "- Optim Finance OADA",
     "category": "Other",
     "stage": "Idea",
@@ -957,7 +931,7 @@
     "website": null
    },
    {
-    "rank": 23,
+    "rank": 21,
     "name": "- Signing Git commits with Zero-Knowledge proofs on Midnight",
     "category": "Other",
     "stage": "Idea",
@@ -970,7 +944,7 @@
     "website": null
    },
    {
-    "rank": 24,
+    "rank": 22,
     "name": ": Enhancing the capacities of SMEs in Northern Ghana to take",
     "category": "Other",
     "stage": "Idea",
@@ -983,7 +957,7 @@
     "website": null
    },
    {
-    "rank": 25,
+    "rank": 23,
     "name": ": Multilingual Outreach Initiative for Cardano Blockchain Ed",
     "category": "Other",
     "stage": "Idea",
@@ -994,6 +968,32 @@
     "funded": 0,
     "applied": 1,
     "website": null
+   },
+   {
+    "rank": 24,
+    "name": ".Net Identus SDK",
+    "category": "Infrastructure",
+    "stage": "Idea",
+    "score": null,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 0,
+    "applied": 1,
+    "website": "https://bsandmann.github.io/OpenPrismNode"
+   },
+   {
+    "rank": 25,
+    "name": ".NET SDK for CardanoBI API",
+    "category": "Infrastructure",
+    "stage": "Idea",
+    "score": null,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": null,
+    "funded": 0,
+    "applied": 3,
+    "website": "https://cardanobi.io/"
    }
   ]
  }

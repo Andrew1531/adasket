@@ -196,7 +196,7 @@ home = head(title='ADASKET · Cardano index token, staking & project scoreboard'
 <p class="kicker">How it will work</p>
 <h2>From wallet to working projects in three steps</h2>
 <div class="grid grid-3">
-<div class="card"><span class="step-n">1</span><h3 class="mt-16">Connect your wallet</h3><p>Lace, Eternl, VESPR or Typhon, with Ledger or Keystone through them. Sign one free message. No sign-up form.</p></div>
+<div class="card"><span class="step-n">1</span><h3 class="mt-16">Connect your wallet</h3><p>Lace, Eternl, VESPR or Typhon, with Ledger or Keystone through them. Sign one free message. No sign-up form. <a href="/learn/best-cardano-wallets.html">Compare Cardano wallets</a>.</p></div>
 <div class="card"><span class="step-n">2</span><h3 class="mt-16">Deposit ADA, get ADASKET5</h3><p>Your ADA buys the basket in the right mix. ADASKET5 is your receipt: proof of your share of the vault.</p></div>
 <div class="card"><span class="step-n">3</span><h3 class="mt-16">Earn, and leave any time</h3><p>Staking rewards every 5 days. Withdraw your share of every token whenever you want, with no one's permission.</p></div>
 </div>
@@ -971,6 +971,9 @@ GUIDE_LIST = [
     ('/learn/project-catalyst-explained.html', 'Project Catalyst explained', ''),
     ('/learn/cardano-defi-safety.html', 'How to stay safe in Cardano DeFi', ''),
     ('/learn/cardano-defi-glossary.html', 'Cardano DeFi glossary', ''),
+    ('/learn/best-cardano-wallets.html', 'The best Cardano wallets, compared', ''),
+    ('/learn/how-to-connect-a-cardano-wallet.html', 'How to connect a Cardano wallet', ''),
+    ('/learn/cardano-hardware-wallets.html', 'Cardano hardware wallets', ''),
 ]
 
 top_live = by_stage['Early Mainnet'][:15]
@@ -1039,7 +1042,7 @@ guide('how-ada-staking-works.html', 'How ADA staking works: rewards, epochs and 
 <p>Staking ADA means delegating it to a stake pool, a server run by an operator that helps produce Cardano blocks. Your ADA never leaves your wallet, there is no lock-up, and you can spend it at any time. In return for helping secure the network, you earn a share of the rewards the pool earns.</p>
 <h2>How to start</h2>
 <ol>
-<li>Use a wallet you control, such as Lace, Eternl, Yoroi or Daedalus, or a hardware wallet like Ledger or Trezor.</li>
+<li>Use a wallet you control, such as Lace, Eternl, VESPR or Daedalus, or a hardware wallet like Ledger, Trezor or Keystone. See <a href="/learn/best-cardano-wallets.html">the best Cardano wallets</a>.</li>
 <li>Open the wallet's staking section and pick a pool by its ticker.</li>
 <li>Confirm the delegation. The first time, the wallet registers your stake key, which needs a <strong>2 ADA deposit</strong> (you get it back when you stop staking) plus a small network fee.</li>
 </ol>
@@ -1136,12 +1139,140 @@ GLOSSARY = [
     ('Staking', 'Delegating ADA to a stake pool to help secure Cardano and earn rewards. See <a href="/learn/how-ada-staking-works.html">how ADA staking works</a>.'),
     ('Timelock', 'A rule that makes a change wait a set time before it can apply, giving users time to react.'),
     ('TVL', 'Total value locked: the value of the tokens held in a protocol\'s smart contracts.'),
-    ('Wallet', 'An app or device that holds your keys and signs transactions, such as Lace, Eternl, Yoroi or a Ledger.'),
+    ('Wallet', 'An app or device that holds your keys and signs transactions, such as Lace, Eternl, VESPR or a Ledger. See <a href="/learn/best-cardano-wallets.html">the best Cardano wallets</a>.'),
 ]
 gl = '\n'.join(f'<h3 id="{slug(t)}">{esc(t)}</h3><p>{d}</p>' for t, d in GLOSSARY)
 guide('cardano-defi-glossary.html', 'Cardano DeFi glossary: 30 terms explained · ADASKET', 'Cardano DeFi glossary',
       'Plain-English definitions of the Cardano and DeFi terms you\'ll meet: eUTxO, epochs, stake pools, policy IDs, DEXs, oracles, TVL and more.',
       'Guide · Glossary', '<p>' + ' · '.join(f'<a href="#{slug(t)}">{esc(t)}</a>' for t, _ in GLOSSARY) + '</p>\n' + gl)
+
+# ---------------------------------------------------------------- Wallet guides
+WALLETS = [
+    # name, type, platforms, hardware, best for, url
+    ('Lace', 'Light wallet by Input Output (IOG)', 'Browser extension, iOS, Android', 'Ledger, Trezor, Keystone',
+     'An all-round first wallet; Lace 2.0 also holds Bitcoin and Midnight', 'https://www.lace.io'),
+    ('Eternl', 'Light wallet by Tastenkunst', 'Browser extension, iOS, Android', 'Ledger, Trezor, Keystone',
+     'Power users: sub-accounts, multi-sig, in-wallet swaps, governance', 'https://eternl.io'),
+    ('VESPR', 'Mobile-first light wallet', 'iOS, Android, browser extension', 'Ledger, Keystone',
+     'Beginners who mostly use their phone', 'https://vespr.xyz'),
+    ('Typhon', 'Light wallet from the makers of Cardanoscan', 'Browser extension, web', 'Ledger, Trezor',
+     'Desktop users who want a fast, clean extension', 'https://typhonwallet.io'),
+    ('Begin', 'Light wallet with payment links', 'Browser extension, iOS, Android', 'Ledger, Keystone',
+     'Sending and requesting ADA with links and usernames', 'https://begin.is'),
+    ('Daedalus', 'Full-node wallet by Input Output (IOG)', 'Desktop (Windows, macOS, Linux)', 'Ledger, Trezor',
+     'Running your own copy of the chain; needs lots of disk space and sync time', 'https://daedaluswallet.io'),
+]
+_wrows = ''.join(f'<tr><td><strong>{esc(n)}</strong><br><span class="small">{esc(t)}</span></td><td>{esc(p)}</td><td>{esc(h)}</td><td>{esc(b)}</td></tr>'
+                 for n, t, p, h, b, u in WALLETS)
+WALLET_TABLE = f'''<div class="table-wrap"><table>
+<thead><tr><th>Wallet</th><th>Where it runs</th><th>Hardware wallets</th><th>Best for</th></tr></thead>
+<tbody>{_wrows}</tbody></table></div>'''
+WALLET_LINKS = ' · '.join(f'<a href="{u}" rel="nofollow noopener">{esc(n)}</a>' for n, t, p, h, b, u in WALLETS)
+
+guide('best-cardano-wallets.html', 'Best Cardano wallets in 2026, compared · ADASKET', 'The best Cardano wallets, compared',
+      'Lace, Eternl, VESPR, Typhon, Begin and Daedalus side by side: where each runs, which hardware wallets it pairs with, who it suits, and how to choose a safe ADA wallet.',
+      'Guide · Wallets', f'''
+<h2>The short answer</h2>
+<p>For most people, a <strong>Cardano-native light wallet</strong> is the right start: it is free, sets up in minutes, stakes ADA, and connects to Cardano apps. <strong>Lace</strong> and <strong>Eternl</strong> are the two most widely supported on desktop, <strong>VESPR</strong> is the easiest on a phone, and once you hold more than you would be comfortable losing, pair your wallet with a <a href="/learn/cardano-hardware-wallets.html">hardware wallet</a> such as a Ledger, Trezor or Keystone.</p>
+<p>No one paid to be on this page, and the order is not a ranking. Every wallet here is <strong>non-custodial</strong>: only you hold the keys.</p>
+<h2>Cardano wallets side by side</h2>
+{WALLET_TABLE}
+<p class="small">Official sites: {WALLET_LINKS}. Always install from the official site or the official app store listing; fake wallet apps are a common scam.</p>
+<h2>Light wallet, full-node wallet, hardware wallet</h2>
+<ul>
+<li><strong>Light wallets</strong> (Lace, Eternl, VESPR, Typhon, Begin) read the blockchain through a server, so they open instantly. Your keys stay on your device.</li>
+<li><strong>Full-node wallets</strong> (Daedalus) download and check the whole Cardano blockchain yourself. Most trust-minimizing, but slow to sync and heavy on disk.</li>
+<li><strong>Hardware wallets</strong> (Ledger, Trezor, Keystone) keep your keys on a separate device that signs each transaction. You use them <em>through</em> a light wallet. See <a href="/learn/cardano-hardware-wallets.html">Cardano hardware wallets</a>.</li>
+</ul>
+<h2>How to choose a Cardano wallet</h2>
+<ul>
+<li><strong>Cardano-native or multi-chain?</strong> Cardano-native wallets support native tokens, NFTs, staking, governance and Cardano apps fully. Multi-chain apps often only send and receive ADA.</li>
+<li><strong>Where will you use it?</strong> On a laptop, pick a browser extension; mostly on your phone, pick a mobile-first wallet.</li>
+<li><strong>Does it connect to apps?</strong> To use Cardano DEXs, lending or ADASKET, the wallet needs a dApp connector (the CIP-30 standard). Every light wallet above has one.</li>
+<li><strong>Hardware wallet support:</strong> check that it pairs with the device you own or plan to buy.</li>
+<li><strong>Track record:</strong> prefer open-source wallets with a long history, public audits and an active team.</li>
+</ul>
+<h2>What happened to Yoroi?</h2>
+<p>Yoroi, long one of Cardano's main light wallets, was renamed <strong>SecondFi</strong> by EMURGO in April 2026. In June 2026 SecondFi suffered a wallet-draining exploit affecting several hundred wallets, and EMURGO set out a plan to return funds. If you still use a Yoroi or SecondFi wallet, check EMURGO's official announcements and consider moving to a fresh wallet with a new recovery phrase.</p>
+<h2>Keep your wallet safe</h2>
+<ul>
+<li><strong>Write your recovery phrase on paper</strong> and keep it offline. Never type it into a website, a chat or a "support" form.</li>
+<li><strong>No real wallet, app or support agent will ever ask for it.</strong> Anyone who does is trying to steal your funds.</li>
+<li><strong>Read what you sign.</strong> Connecting a wallet is free and harmless; a transaction that moves your tokens is not. See <a href="/learn/how-to-connect-a-cardano-wallet.html">how connecting a wallet works</a>.</li>
+<li>More in <a href="/learn/cardano-defi-safety.html">how to stay safe in Cardano DeFi</a>.</li>
+</ul>
+<h2>Staking from your wallet</h2>
+<p>Every wallet in the table can stake ADA: you delegate to a stake pool, your ADA never leaves your wallet, and rewards arrive every five-day epoch. Read <a href="/learn/how-ada-staking-works.html">how ADA staking works</a>.</p>
+''', updated='2026-12-18')
+
+guide('how-to-connect-a-cardano-wallet.html', 'How to connect a Cardano wallet to a dApp, safely · ADASKET', 'How to connect a Cardano wallet',
+      'What happens when you connect Lace, Eternl, VESPR or another Cardano wallet to an app: the connect prompt, signing a message, signing a transaction, and the red flags to watch for.',
+      'Guide · Wallets', '''
+<h2>Connecting is not paying</h2>
+<p>Cardano apps talk to your wallet through a shared standard called <strong>CIP-30</strong>. When you press "Connect wallet" on a site, your wallet asks whether to let that site see your public addresses and balance. Connecting <strong>can't move your funds</strong>. Only a transaction you sign can.</p>
+<h2>The three prompts you'll see</h2>
+<ol>
+<li><strong>Connect:</strong> the site asks to see your addresses. Check the site address in the prompt matches the site you meant to visit, then approve.</li>
+<li><strong>Sign a message:</strong> the site asks you to sign a short piece of text to prove you own the wallet, instead of a password. It is free and moves nothing. Read the text: it should say what it is for.</li>
+<li><strong>Sign a transaction:</strong> this one does move assets and costs a small network fee. Your wallet shows exactly what leaves and what arrives. If the amounts don't match what you expected, reject it.</li>
+</ol>
+<h2>Step by step</h2>
+<ol>
+<li>Install a Cardano wallet from its official site, such as Lace, Eternl, Typhon or Begin as a browser extension, or VESPR on mobile. See <a href="/learn/best-cardano-wallets.html">the wallets compared</a>.</li>
+<li>Open the app and choose <strong>Connect wallet</strong>, then pick your wallet from the list.</li>
+<li>Approve the connection in the wallet pop-up. On mobile, use the wallet's built-in browser or a QR or WalletConnect-style link if the app offers one.</li>
+<li>Using a Ledger, Trezor or Keystone? Connect the light wallet that holds your hardware account; each signature is then confirmed on the device. See <a href="/learn/cardano-hardware-wallets.html">hardware wallets</a>.</li>
+<li>When you're done, you can remove the site under your wallet's connected apps or dApp settings.</li>
+</ol>
+<h2>Red flags</h2>
+<ul>
+<li>A site or person asks for your <strong>recovery phrase</strong>. Always a scam.</li>
+<li>A "free airdrop" or "wallet validation" that needs you to sign a transaction.</li>
+<li>A transaction that sends far more than you expected, or sends tokens you didn't mean to touch.</li>
+<li>A look-alike web address. Bookmark the apps you use.</li>
+</ul>
+<h2>Connecting to ADASKET</h2>
+<p>ADASKET uses wallet-only sign-in: no username, password or email. You connect your wallet and sign one free message. Deposits will need a signed transaction that shows the ADA you send and the ADASKET5 tokens you receive. Nothing is live on mainnet yet, and no mainnet deposits open until an independent audit is published; follow progress on the <a href="/testnet.html">testnet page</a>.</p>
+''', updated='2026-12-18')
+
+guide('cardano-hardware-wallets.html', 'Cardano hardware wallets: Ledger, Trezor and Keystone · ADASKET', 'Cardano hardware wallets',
+      'How to keep ADA on a Ledger, Trezor or Keystone: which Cardano wallets they pair with, how staking and dApps work with a hardware wallet, and what to watch out for.',
+      'Guide · Wallets', '''
+<h2>Why use a hardware wallet</h2>
+<p>A hardware wallet keeps your Cardano keys on a small separate device. Your computer or phone prepares a transaction, but only the device can sign it, after you check and confirm it on its own screen. Malware on your computer can't sign for you. For any balance you couldn't afford to lose, it is the strongest everyday protection.</p>
+<h2>Devices that support Cardano</h2>
+<ul>
+<li><strong>Ledger</strong> (Nano S Plus, Nano X, Stax, Flex): install the Cardano app on the device, then pair it with a Cardano wallet.</li>
+<li><strong>Trezor</strong> (Model T, Safe 3, Safe 5): Cardano support is built in.</li>
+<li><strong>Keystone</strong> (Keystone 3 Pro): air-gapped, signs by scanning QR codes, so it never plugs into your computer.</li>
+</ul>
+<h2>Which Cardano wallets they pair with</h2>
+<p>You use a hardware wallet <em>through</em> a Cardano software wallet, which shows your balance, stakes and connects to apps:</p>
+<ul>
+<li><strong>Lace:</strong> Ledger, Trezor and Keystone.</li>
+<li><strong>Eternl:</strong> Ledger, Trezor and Keystone.</li>
+<li><strong>Typhon:</strong> Ledger and Trezor.</li>
+<li><strong>VESPR</strong> and <strong>Begin:</strong> Ledger and Keystone.</li>
+<li><strong>Daedalus:</strong> Ledger and Trezor.</li>
+</ul>
+<p>Support changes as wallets update, so check the wallet's own help pages before you buy. Compare the wallets in <a href="/learn/best-cardano-wallets.html">the best Cardano wallets</a>.</p>
+<h2>Set up, step by step</h2>
+<ol>
+<li>Buy the device only from the maker's official store, never second-hand.</li>
+<li>Set it up on the device itself and write the recovery phrase on paper. Never photograph it or type it anywhere.</li>
+<li>For Ledger, install the Cardano app with Ledger's own app.</li>
+<li>In your Cardano wallet, choose <strong>Add wallet → Hardware wallet</strong> and follow the prompts (USB for Ledger and Trezor, QR codes for Keystone).</li>
+<li>Send a small test amount first, then the rest.</li>
+</ol>
+<h2>Staking and apps with a hardware wallet</h2>
+<p>Staking works the same as with any wallet: delegate to a pool from the software wallet and confirm on the device. Your ADA keeps earning rewards every epoch and never leaves your control. Cardano apps work too: when an app asks you to sign, the request goes to the device, and you check the amounts on its screen. See <a href="/learn/how-ada-staking-works.html">how ADA staking works</a> and <a href="/learn/how-to-connect-a-cardano-wallet.html">how connecting a wallet works</a>.</p>
+<h2>Things to watch for</h2>
+<ul>
+<li>Some complex smart-contract transactions show less detail on a small screen; read what the device shows and reject anything you don't recognise.</li>
+<li>Your recovery phrase is the real backup. If you lose the device, the phrase restores everything; if someone gets the phrase, they get everything.</li>
+<li>Keep the device's firmware and the Cardano app up to date from the maker's official software.</li>
+</ul>
+''', updated='2026-12-18')
 
 learn_html = head('Learn Cardano DeFi: guides on staking, index tokens and projects · ADASKET', '/learn/',
                   'Plain-English guides to Cardano: how ADA staking works, what an index token is, Project Catalyst, staying safe in DeFi, and the top Cardano projects ranked.',

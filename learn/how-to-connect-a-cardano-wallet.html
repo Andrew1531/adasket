@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PS7DKT5S');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to connect a Cardano wallet to a dApp, safely · ADASKET</title>
+<meta name="description" content="What happens when you connect Lace, Eternl, VESPR or another Cardano wallet to an app: the connect prompt, signing a message, signing a transaction, and the red flags to watch for.">
+<meta property="og:title" content="How to connect a Cardano wallet to a dApp, safely · ADASKET">
+<meta property="og:description" content="What happens when you connect Lace, Eternl, VESPR or another Cardano wallet to an app: the connect prompt, signing a message, signing a transaction, and the red flags to watch for.">
+<meta property="og:image" content="https://adasket.net/assets/adasket-social-preview.png">
+<meta property="og:url" content="https://adasket.net/learn/how-to-connect-a-cardano-wallet.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ADASKET">
+<link rel="canonical" href="https://adasket.net/learn/how-to-connect-a-cardano-wallet.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://adasket.net/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://adasket.net/learn/"}, {"@type": "ListItem", "position": 3, "name": "How to connect a Cardano wallet", "item": "https://adasket.net/learn/how-to-connect-a-cardano-wallet.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to connect a Cardano wallet", "description": "What happens when you connect Lace, Eternl, VESPR or another Cardano wallet to an app: the connect prompt, signing a message, signing a transaction, and the red flags to watch for.", "url": "https://adasket.net/learn/how-to-connect-a-cardano-wallet.html", "dateModified": "2026-12-18", "datePublished": "2026-12-17", "author": {"@type": "Organization", "name": "ADASKET", "url": "https://adasket.net/"}, "publisher": {"@type": "Organization", "name": "ADASKET", "logo": {"@type": "ImageObject", "url": "https://adasket.net/assets/adasket-icon.png"}}}</script>
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@adasket_">
+<meta name="theme-color" content="#002A5C">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/adasket-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7DKT5S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- ADASKET · The Cardano Market · https://adasket.net · Copyright (c) 2026 LAD MEDIA. ADASKET is a project of LAD MEDIA. SPDX-License-Identifier: Apache-2.0 -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/"><img src="/assets/adasket-icon.png" alt=""><span>ADASKET</span></a>
+<nav class="nav" aria-label="Main">
+<a href="/">Home</a>
+<a href="/top5.html">Top 5 Index</a>
+<a href="/scoreboard.html">Scoreboard</a>
+<a href="/proof-of-vault.html">Proof of Vault</a>
+<a href="/testnet.html">Testnet</a>
+<a href="/learn/" aria-current="page">Learn</a>
+<a href="/whitepaper.html">Whitepaper</a>
+</nav>
+<a class="btn btn-primary btn-sm" href="/testnet.html#join">Join the testnet list</a>
+</div>
+</header>
+<div class="notice" role="note"><div class="wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B07A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg><span><strong>In development.</strong> Nothing is live and no deposits are accepted. There is no wallet to connect yet: anyone asking you to connect or send funds is not ADASKET.</span></div></div>
+
+<main id="main">
+<section class="page-head"><div class="wrap">
+<p class="small"><a href="/learn/">Learn</a></p>
+<p class="kicker mt-16">Guide · Wallets</p>
+<h1>How to connect a Cardano wallet</h1>
+<p class="intro">What happens when you connect Lace, Eternl, VESPR or another Cardano wallet to an app: the connect prompt, signing a message, signing a transaction, and the red flags to watch for.</p>
+<p class="small mt-16">Updated 2026-12-18</p>
+</div></section>
+<section class="block" style="padding-top:24px"><div class="wrap split">
+<article class="legal main">
+
+<h2>Connecting is not paying</h2>
+<p>Cardano apps talk to your wallet through a shared standard called <strong>CIP-30</strong>. When you press "Connect wallet" on a site, your wallet asks whether to let that site see your public addresses and balance. Connecting <strong>can't move your funds</strong>. Only a transaction you sign can.</p>
+<h2>The three prompts you'll see</h2>
+<ol>
+<li><strong>Connect:</strong> the site asks to see your addresses. Check the site address in the prompt matches the site you meant to visit, then approve.</li>
+<li><strong>Sign a message:</strong> the site asks you to sign a short piece of text to prove you own the wallet, instead of a password. It is free and moves nothing. Read the text: it should say what it is for.</li>
+<li><strong>Sign a transaction:</strong> this one does move assets and costs a small network fee. Your wallet shows exactly what leaves and what arrives. If the amounts don't match what you expected, reject it.</li>
+</ol>
+<h2>Step by step</h2>
+<ol>
+<li>Install a Cardano wallet from its official site, such as Lace, Eternl, Typhon or Begin as a browser extension, or VESPR on mobile. See <a href="/learn/best-cardano-wallets.html">the wallets compared</a>.</li>
+<li>Open the app and choose <strong>Connect wallet</strong>, then pick your wallet from the list.</li>
+<li>Approve the connection in the wallet pop-up. On mobile, use the wallet's built-in browser or a QR or WalletConnect-style link if the app offers one.</li>
+<li>Using a Ledger, Trezor or Keystone? Connect the light wallet that holds your hardware account; each signature is then confirmed on the device. See <a href="/learn/cardano-hardware-wallets.html">hardware wallets</a>.</li>
+<li>When you're done, you can remove the site under your wallet's connected apps or dApp settings.</li>
+</ol>
+<h2>Red flags</h2>
+<ul>
+<li>A site or person asks for your <strong>recovery phrase</strong>. Always a scam.</li>
+<li>A "free airdrop" or "wallet validation" that needs you to sign a transaction.</li>
+<li>A transaction that sends far more than you expected, or sends tokens you didn't mean to touch.</li>
+<li>A look-alike web address. Bookmark the apps you use.</li>
+</ul>
+<h2>Connecting to ADASKET</h2>
+<p>ADASKET uses wallet-only sign-in: no username, password or email. You connect your wallet and sign one free message. Deposits will need a signed transaction that shows the ADA you send and the ADASKET5 tokens you receive. Nothing is live on mainnet yet, and no mainnet deposits open until an independent audit is published; follow progress on the <a href="/testnet.html">testnet page</a>.</p>
+
+<div class="callout mt-24"><strong>Not financial advice.</strong> This guide explains how things work. Crypto assets are volatile and can lose most or all of their value; decide for yourself.</div>
+</article>
+<div class="side"><div class="card"><h3>More guides</h3><ul class="list mt-16"><li><a href="/learn/cardano-projects-ranked.html">Cardano projects ranked by what they build</a></li><li><a href="/learn/what-is-a-cardano-index-token.html">What is a Cardano index token?</a></li><li><a href="/learn/how-ada-staking-works.html">How ADA staking works</a></li><li><a href="/learn/project-catalyst-explained.html">Project Catalyst explained</a></li><li><a href="/learn/cardano-defi-safety.html">How to stay safe in Cardano DeFi</a></li><li><a href="/learn/cardano-defi-glossary.html">Cardano DeFi glossary</a></li><li><a href="/learn/best-cardano-wallets.html">The best Cardano wallets, compared</a></li><li><a href="/learn/cardano-hardware-wallets.html">Cardano hardware wallets</a></li></ul></div>
+<div class="card mt-24"><h3>Cardano projects</h3><p>Every funded Cardano project, ranked on what it builds.</p><a class="btn btn-ghost btn-sm mt-16" href="/projects/">Browse the directory</a></div></div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<span>© 2026 LAD MEDIA · ADASKET is a project of <a href="https://ladmedia.co">LAD MEDIA</a> · adasket.net</span>
+<span class="links"><a href="/projects/">Cardano projects</a><a href="/learn/">Learn</a><a href="/whitepaper.html">Whitepaper</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="https://x.com/adasket_">X @adasket_</a><a href="https://github.com/Andrew1531/adasket">GitHub</a><a href="mailto:hello@adasket.net">hello@adasket.net</a></span>
+<p class="fine">ADASKET is in development. Nothing here is financial advice. Crypto assets are volatile and can lose most or all of their value. Example numbers are marked as examples. The Builder Scoreboard and the candidate screen are drafts made automatically from public data. Official channels are listed above; anything claiming to be ADASKET elsewhere is not official. This website uses Google Analytics to count visits; it never sees your wallet or your funds. See the <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms of Use</a>.</p>
+</div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

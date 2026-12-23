@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-22T15:13:04.885Z",
+ "fetchedAt": "2026-12-23T14:08:56.038Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7169618
+    "tvlUsd": 7364883
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 78907
+    "tvlUsd": 78020
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 36
+    "tvlUsd": 37
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9544475
+    "tvlUsd": 9712793
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 279
+    "tvlUsd": 287
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4162241
+    "tvlUsd": 4222401
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 495782
+    "tvlUsd": 493801
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1509047
+    "tvlUsd": 1535631
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3122736
+    "tvlUsd": 3139785
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2562067
+    "tvlUsd": 2615173
    }
   },
   {
@@ -209,37 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2528218
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V3",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v3",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2371626
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "FluidTokens",
-   "website": "https://app.fluidtokens.com",
-   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/fluidtokens",
-   "github": "https://github.com/FluidTokens",
-   "twitter": "https://x.com/FluidTokens",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2309867
+    "tvlUsd": 2589353
    }
   },
   {
@@ -254,7 +224,37 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2307107
+    "tvlUsd": 2428923
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2420943
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "FluidTokens",
+   "website": "https://app.fluidtokens.com",
+   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/fluidtokens",
+   "github": "https://github.com/FluidTokens",
+   "twitter": "https://x.com/FluidTokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2403675
    }
   },
   {
@@ -269,22 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1218053
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Liqwid",
-   "website": "https://v2.liqwid.finance/",
-   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/liqwid",
-   "github": null,
-   "twitter": "https://x.com/liqwidfinance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1083449
+    "tvlUsd": 1250453
    }
   },
   {
@@ -299,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 194188
+    "tvlUsd": 206664
    }
   },
   {
@@ -314,7 +299,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 607125
+    "tvlUsd": 621762
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Liqwid",
+   "website": "https://v2.liqwid.finance/",
+   "description": "Decentralized interest rate curves for lending and borrowing on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/liqwid",
+   "github": null,
+   "twitter": "https://x.com/liqwidfinance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 590679
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 350526
+    "tvlUsd": 361958
    }
   },
   {
@@ -344,22 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 333753
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V2",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v2",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 302997
+    "tvlUsd": 342903
    }
   },
   {
@@ -374,7 +359,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 78872
+    "tvlUsd": 84385
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V2",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v2",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 306956
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 224352
+    "tvlUsd": 229967
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 188754
+    "tvlUsd": 193791
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 95470
+    "tvlUsd": 97356
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 85349
+    "tvlUsd": 86899
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 66360
+    "tvlUsd": 68051
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33377
+    "tvlUsd": 33909
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32763
+    "tvlUsd": 33289
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26348
+    "tvlUsd": 27121
    }
   },
   {
@@ -524,22 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18841
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Saturn Swap",
-   "website": null,
-   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/saturn-swap",
-   "github": "https://github.com/Orion-Crypto",
-   "twitter": "https://x.com/SaturnSwapIO",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 10393
+    "tvlUsd": 19230
    }
   },
   {
@@ -554,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5022
+    "tvlUsd": 5161
    }
   },
   {
@@ -569,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4617
+    "tvlUsd": 4650
    }
   },
   {
@@ -584,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3343
+    "tvlUsd": 3394
    }
   },
   {
@@ -599,7 +584,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1831
+    "tvlUsd": 1861
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Saturn Swap",
+   "website": null,
+   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/saturn-swap",
+   "github": "https://github.com/Orion-Crypto",
+   "twitter": "https://x.com/SaturnSwapIO",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1849
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1197
+    "tvlUsd": 1229
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 874
+    "tvlUsd": 879
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 812
+    "tvlUsd": 828
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 189
+    "tvlUsd": 194
    }
   },
   {
@@ -771,8 +771,8 @@
    "source": "defillama",
    "name": "World Mobile Token",
    "website": "https://my.worldmobile.io",
-   "description": "World Mobile Token (WMT) is a cryptocurrency used to power the World Mobile Network, a decentralized mobile network that provides affordable and reliable internet access to remote areas.",
-   "category": "Services",
+   "description": "World Mobile Token (WMTX) is the utility token that powers the World Mobile network, a decentralized mobile network at the forefront of the DePIN space. World Mobile aims to connect the world by leveraging blockchain technology and a sharing economy. By becoming an AirNode operator or a token staker, anyone can earn rewards for providing telco services to customers or securing the network. The World Mobile network is disrupting the trillion-dollar telco industry and creating a more inclusive, sustainable, and privacy-respecting internet for everyone.",
+   "category": "DePIN",
    "url": "https://defillama.com/protocol/world-mobile-token",
    "github": null,
    "twitter": "https://x.com/wmchain",

@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-22T15:13:02.650Z",
+ "fetchedAt": "2026-12-23T14:08:53.677Z",
  "records": [
   {
    "source": "cardano-org",
@@ -329,7 +329,7 @@
    "source": "cardano-org",
    "name": "GameChanger Wallet",
    "website": "https://gamechanger.finance",
-   "description": "The ultimate wallet experience for the Web, with native NFT and token features, powered by Cardano and third party applications.",
+   "description": "Non-custodial Cardano meta-wallet with multisig, QR, hardware and extension wallet support. NFT minter, GCScript DSL IDE; connects to devices and DApps via links, QR and NFC.",
    "category": "wallet",
    "url": "https://cardano.org/apps",
    "github": null,
@@ -1528,6 +1528,19 @@
    "url": "https://cardano.org/apps",
    "github": null,
    "openSource": false,
+   "onMainnet": true,
+   "maintainerPick": false,
+   "metrics": {}
+  },
+  {
+   "source": "cardano-org",
+   "name": "NeonSoup",
+   "website": "https://neonsoup.trade",
+   "description": "Cardano DEX with shared liquidity that fills swaps from on-chain offers. Orders are grouped, built and batched in your own wallet, with no batchers or central order book.",
+   "category": "dex",
+   "url": "https://cardano.org/apps",
+   "github": "https://github.com/GameChangerFinance/NeonSoup",
+   "openSource": true,
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {}

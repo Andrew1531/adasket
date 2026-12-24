@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-23T14:08:56.038Z",
+ "fetchedAt": "2026-12-24T13:59:57.924Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7364883
+    "tvlUsd": 7614590
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 78020
+    "tvlUsd": 80498
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 38
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9712793
+    "tvlUsd": 9788507
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 287
+    "tvlUsd": 295
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4222401
+    "tvlUsd": 4193711
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 493801
+    "tvlUsd": 489946
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1535631
+    "tvlUsd": 1527669
    }
   },
   {
@@ -179,22 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3139785
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Indigo",
-   "website": "https://app.indigoprotocol.io/",
-   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
-   "category": "CDP",
-   "url": "https://defillama.com/protocol/indigo",
-   "github": "https://github.com/IndigoProtocol",
-   "twitter": "https://x.com/Indigo_protocol",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2615173
+    "tvlUsd": 3139451
    }
   },
   {
@@ -209,22 +194,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2589353
+    "tvlUsd": 2669075
    }
   },
   {
    "source": "defillama",
-   "name": "Surf Lending",
-   "website": "https://surflending.org/",
-   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/surf-lending",
-   "github": "https://github.com/flow-lending",
-   "twitter": "https://x.com/surfcardano",
+   "name": "Indigo",
+   "website": "https://app.indigoprotocol.io/",
+   "description": "Indigo is a decentralized non-custodial synthetic assets protocol built for Cardano",
+   "category": "CDP",
+   "url": "https://defillama.com/protocol/indigo",
+   "github": "https://github.com/IndigoProtocol",
+   "twitter": "https://x.com/Indigo_protocol",
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2428923
+    "tvlUsd": 2660483
    }
   },
   {
@@ -239,7 +224,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2420943
+    "tvlUsd": 2439603
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Surf Lending",
+   "website": "https://surflending.org/",
+   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/surf-lending",
+   "github": "https://github.com/flow-lending",
+   "twitter": "https://x.com/surfcardano",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2409078
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2403675
+    "tvlUsd": 2366070
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1250453
+    "tvlUsd": 1282995
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 206664
+    "tvlUsd": 217019
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 621762
+    "tvlUsd": 635821
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 590679
+    "tvlUsd": 576529
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 361958
+    "tvlUsd": 367640
    }
   },
   {
@@ -344,22 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 342903
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "ChainPort",
-   "website": "https://app.chainport.io",
-   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/chainport",
-   "github": null,
-   "twitter": "https://x.com/chain_port",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 84385
+    "tvlUsd": 350973
    }
   },
   {
@@ -374,7 +359,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 306956
+    "tvlUsd": 317070
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ChainPort",
+   "website": "https://app.chainport.io",
+   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/chainport",
+   "github": null,
+   "twitter": "https://x.com/chain_port",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 87317
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 229967
+    "tvlUsd": 236240
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 193791
+    "tvlUsd": 198590
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 97356
+    "tvlUsd": 100503
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 86899
+    "tvlUsd": 88253
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 68051
+    "tvlUsd": 69702
    }
   },
   {
@@ -479,13 +479,13 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33909
+    "tvlUsd": 34882
    }
   },
   {
    "source": "defillama",
    "name": "Optim Finance",
-   "website": "https://optim.finance",
+   "website": null,
    "description": "Optim Finance is a suite of DeFi protocols focused on yield optimization for the Cardano blockchain. OADA is our flagship product, offering superior yields and enhanced DeFi composability.",
    "category": "Staking Rental",
    "url": "https://defillama.com/protocol/optim-finance",
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33289
+    "tvlUsd": 34364
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27121
+    "tvlUsd": 27886
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19230
+    "tvlUsd": 19868
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5161
+    "tvlUsd": 5319
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4650
+    "tvlUsd": 4661
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3394
+    "tvlUsd": 3387
    }
   },
   {
@@ -584,22 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1861
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Saturn Swap",
-   "website": null,
-   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/saturn-swap",
-   "github": "https://github.com/Orion-Crypto",
-   "twitter": "https://x.com/SaturnSwapIO",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1849
+    "tvlUsd": 1895
    }
   },
   {
@@ -614,22 +599,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1229
+    "tvlUsd": 1265
    }
   },
   {
    "source": "defillama",
-   "name": "Bodega Market",
-   "website": "https://www.bodegamarket.io",
-   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
-   "category": "Prediction Market",
-   "url": "https://defillama.com/protocol/bodega-market",
-   "github": "https://github.com/bodega-market",
-   "twitter": "https://x.com/BodegaCardano",
+   "name": "Saturn Swap",
+   "website": null,
+   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/saturn-swap",
+   "github": "https://github.com/Orion-Crypto",
+   "twitter": "https://x.com/SaturnSwapIO",
    "onMainnet": true,
-   "audits": 0,
+   "audits": 2,
    "metrics": {
-    "tvlUsd": 879
+    "tvlUsd": 959
    }
   },
   {
@@ -644,7 +629,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 828
+    "tvlUsd": 844
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bodega Market",
+   "website": "https://www.bodegamarket.io",
+   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
+   "category": "Prediction Market",
+   "url": "https://defillama.com/protocol/bodega-market",
+   "github": "https://github.com/bodega-market",
+   "twitter": "https://x.com/BodegaCardano",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 247
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 194
+    "tvlUsd": 200
    }
   },
   {

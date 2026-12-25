@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-24T13:59:57.924Z",
+ "fetchedAt": "2026-12-25T13:47:42.862Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7614590
+    "tvlUsd": 7735854
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 80498
+    "tvlUsd": 86984
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 38
+    "tvlUsd": 39
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9788507
+    "tvlUsd": 10004726
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 295
+    "tvlUsd": 301
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4193711
+    "tvlUsd": 4278674
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 489946
+    "tvlUsd": 517917
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1527669
+    "tvlUsd": 1528866
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3139451
+    "tvlUsd": 3142376
    }
   },
   {
@@ -194,7 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2669075
+    "tvlUsd": 2716106
    }
   },
   {
@@ -209,7 +209,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2660483
+    "tvlUsd": 2672248
    }
   },
   {
@@ -224,7 +224,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2439603
+    "tvlUsd": 2479457
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2409078
+    "tvlUsd": 2413365
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2366070
+    "tvlUsd": 2382731
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1282995
+    "tvlUsd": 1301168
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 217019
+    "tvlUsd": 220163
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 635821
+    "tvlUsd": 634540
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 576529
+    "tvlUsd": 553978
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 367640
+    "tvlUsd": 373087
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 350973
+    "tvlUsd": 359150
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 317070
+    "tvlUsd": 324319
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 87317
+    "tvlUsd": 89021
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 236240
+    "tvlUsd": 241284
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 198590
+    "tvlUsd": 201639
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 100503
+    "tvlUsd": 102488
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 88253
+    "tvlUsd": 90022
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 69702
+    "tvlUsd": 70819
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34882
+    "tvlUsd": 35543
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34364
+    "tvlUsd": 34970
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27886
+    "tvlUsd": 28351
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19868
+    "tvlUsd": 20073
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5319
+    "tvlUsd": 5372
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4661
+    "tvlUsd": 4698
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3387
+    "tvlUsd": 3656
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1895
+    "tvlUsd": 1934
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1265
+    "tvlUsd": 1284
    }
   },
   {
@@ -614,22 +614,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 959
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Lending Pond",
-   "website": null,
-   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/lending-pond",
-   "github": null,
-   "twitter": "https://x.com/lendingpond_ada",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 844
+    "tvlUsd": 972
    }
   },
   {
@@ -644,7 +629,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 247
+    "tvlUsd": 937
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Lending Pond",
+   "website": null,
+   "description": "Provide or Receive ADA through Cardano's premier P2P lending marketplace.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/lending-pond",
+   "github": null,
+   "twitter": "https://x.com/lendingpond_ada",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 863
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 200
+    "tvlUsd": 204
    }
   },
   {

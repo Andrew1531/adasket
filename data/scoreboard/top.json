@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-26T13:17:29.718Z",
+ "generatedAt": "2026-12-27T13:21:31.637Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
-  "Early Mainnet": 78,
-  "Testnet": 1899,
-  "Idea": 7407
+  "Early Mainnet": 77,
+  "Testnet": 1904,
+  "Idea": 7409
  },
  "weights": {
   "build": 35,
@@ -24,7 +24,7 @@
     "score": 95,
     "provisional": true,
     "tx30d": 4054,
-    "tvlUsd": 535683,
+    "tvlUsd": 525934,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
@@ -37,7 +37,7 @@
     "score": 93,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 2356382,
+    "tvlUsd": 2378990,
     "funded": 0,
     "applied": 1,
     "website": "https://surflending.org/"
@@ -89,7 +89,7 @@
     "score": 89,
     "provisional": true,
     "tx30d": 7558,
-    "tvlUsd": 1243530,
+    "tvlUsd": 1249113,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -102,62 +102,62 @@
     "score": 83,
     "provisional": true,
     "tx30d": 5019,
-    "tvlUsd": 343599,
+    "tvlUsd": 344843,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
    },
    {
     "rank": 8,
+    "name": "Orcfax",
+    "category": "Oracle",
+    "stage": "Early Mainnet",
+    "score": 79,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": 0,
+    "funded": 1,
+    "applied": 2,
+    "website": "https://orcfax.io/"
+   },
+   {
+    "rank": 9,
     "name": "JPG Store",
     "category": "NFT",
     "stage": "Early Mainnet",
     "score": 78,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 98031,
+    "tvlUsd": 98075,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "name": "SundaeSwap",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 75,
     "provisional": true,
     "tx30d": 49192,
-    "tvlUsd": 3134975,
+    "tvlUsd": 3147724,
     "funded": 1,
     "applied": 1,
     "website": "https://app.sundae.fi/"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "name": "MuesliSwap",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 74,
     "provisional": true,
     "tx30d": 796,
-    "tvlUsd": 67495,
+    "tvlUsd": 67703,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
-   },
-   {
-    "rank": 11,
-    "name": "CSWAP",
-    "category": "DEX",
-    "stage": "Early Mainnet",
-    "score": 71,
-    "provisional": true,
-    "tx30d": 10226,
-    "tvlUsd": 360848,
-    "funded": 0,
-    "applied": 2,
-    "website": "https://www.cswap.fi/"
    },
    {
     "rank": 12,
@@ -167,7 +167,7 @@
     "score": 70,
     "provisional": true,
     "tx30d": 144392,
-    "tvlUsd": 9689706,
+    "tvlUsd": 9957351,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
@@ -180,7 +180,7 @@
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 193449,
+    "tvlUsd": 192411,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
@@ -193,7 +193,7 @@
     "score": 68,
     "provisional": true,
     "tx30d": 3314,
-    "tvlUsd": 2583468,
+    "tvlUsd": 2589137,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
@@ -206,7 +206,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 231297,
+    "tvlUsd": 230373,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
@@ -219,7 +219,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 212792,
+    "tvlUsd": 211862,
     "funded": 0,
     "applied": 2,
     "website": "https://rosen.tech/"
@@ -232,7 +232,7 @@
     "score": 66,
     "provisional": true,
     "tx30d": 18411,
-    "tvlUsd": 609536,
+    "tvlUsd": 614060,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
@@ -258,7 +258,7 @@
     "score": 64,
     "provisional": true,
     "tx30d": 1831,
-    "tvlUsd": 2333511,
+    "tvlUsd": 2345492,
     "funded": 2,
     "applied": 4,
     "website": "https://fluidtokens.com/"
@@ -273,7 +273,7 @@
     "tx30d": null,
     "tvlUsd": null,
     "funded": 3,
-    "applied": 13,
+    "applied": 12,
     "website": "https://cardanoscan.io/"
    },
    {
@@ -299,7 +299,7 @@
     "tx30d": null,
     "tvlUsd": null,
     "funded": 2,
-    "applied": 7,
+    "applied": 8,
     "website": "https://gerowallet.io/"
    },
    {
@@ -323,7 +323,7 @@
     "score": 60,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 914,
+    "tvlUsd": 916,
     "funded": 0,
     "applied": 3,
     "website": "https://v3.bodegamarket.io/"

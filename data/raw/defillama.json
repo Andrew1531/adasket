@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-27T13:21:31.411Z",
+ "fetchedAt": "2026-12-28T16:59:14.817Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7404982
+    "tvlUsd": 7128882
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 82571
+    "tvlUsd": 81746
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 36
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9957351
+    "tvlUsd": 9677439
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 288
+    "tvlUsd": 277
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4212253
+    "tvlUsd": 3923570
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 513984
+    "tvlUsd": 507919
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1534034
+    "tvlUsd": 1484739
    }
   },
   {
@@ -179,22 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3147724
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Djed Stablecoin",
-   "website": null,
-   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
-   "category": "Dual-Token Stablecoin",
-   "url": "https://defillama.com/protocol/djed-stablecoin",
-   "github": null,
-   "twitter": "https://x.com/DjedAlliance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2600783
+    "tvlUsd": 3141490
    }
   },
   {
@@ -209,7 +194,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2589137
+    "tvlUsd": 2508114
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2501976
    }
   },
   {
@@ -224,22 +224,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2443366
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Surf Lending",
-   "website": "https://surflending.org/",
-   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/surf-lending",
-   "github": "https://github.com/flow-lending",
-   "twitter": "https://x.com/surfcardano",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2378990
+    "tvlUsd": 2393577
    }
   },
   {
@@ -254,7 +239,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2345492
+    "tvlUsd": 2369992
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Surf Lending",
+   "website": "https://surflending.org/",
+   "description": "Surf Lending is a capital-efficient pooled lending protocol enabling investors to earn interest and borrowers to obtain instant loans on Cardano",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/surf-lending",
+   "github": "https://github.com/flow-lending",
+   "twitter": "https://x.com/surfcardano",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2283860
    }
   },
   {
@@ -269,22 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1249113
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Rosen Bridge",
-   "website": "https://rosen.tech",
-   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/rosen-bridge",
-   "github": null,
-   "twitter": "https://x.com/RosenBridge_erg",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 211862
+    "tvlUsd": 1192794
    }
   },
   {
@@ -299,7 +284,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 614060
+    "tvlUsd": 590519
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Rosen Bridge",
+   "website": "https://rosen.tech",
+   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/rosen-bridge",
+   "github": null,
+   "twitter": "https://x.com/RosenBridge_erg",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 58235
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 525934
+    "tvlUsd": 562677
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 362759
+    "tvlUsd": 347205
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 344843
+    "tvlUsd": 330029
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 310809
+    "tvlUsd": 299565
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 84861
+    "tvlUsd": 78966
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 230373
+    "tvlUsd": 223581
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 192411
+    "tvlUsd": 185508
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 98075
+    "tvlUsd": 93387
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 86788
+    "tvlUsd": 82927
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 67703
+    "tvlUsd": 65930
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34094
+    "tvlUsd": 32718
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32706
+    "tvlUsd": 31260
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27225
+    "tvlUsd": 26255
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19311
+    "tvlUsd": 18530
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5187
+    "tvlUsd": 4969
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4640
+    "tvlUsd": 4564
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3510
+    "tvlUsd": 3466
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1862
+    "tvlUsd": 1777
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1233
+    "tvlUsd": 1183
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1038
+    "tvlUsd": 992
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 916
+    "tvlUsd": 921
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 829
+    "tvlUsd": 795
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 196
+    "tvlUsd": 186
    }
   },
   {

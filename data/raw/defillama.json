@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-28T16:59:14.817Z",
+ "fetchedAt": "2026-12-29T14:58:10.099Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7128882
+    "tvlUsd": 7169888
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 81746
+    "tvlUsd": 75164
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9677439
+    "tvlUsd": 9819581
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 277
+    "tvlUsd": 279
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3923570
+    "tvlUsd": 3841208
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 507919
+    "tvlUsd": 524830
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1484739
+    "tvlUsd": 1475680
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3141490
+    "tvlUsd": 3145291
    }
   },
   {
@@ -194,22 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2508114
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Djed Stablecoin",
-   "website": null,
-   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
-   "category": "Dual-Token Stablecoin",
-   "url": "https://defillama.com/protocol/djed-stablecoin",
-   "github": null,
-   "twitter": "https://x.com/DjedAlliance",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 2501976
+    "tvlUsd": 2642459
    }
   },
   {
@@ -224,7 +209,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2393577
+    "tvlUsd": 2403649
    }
   },
   {
@@ -239,7 +224,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2369992
+    "tvlUsd": 2344085
    }
   },
   {
@@ -254,7 +239,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2283860
+    "tvlUsd": 2246036
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Djed Stablecoin",
+   "website": null,
+   "description": "Djed is an autonomous crypto-backed stablecoin protocol that has been implemented in multiple smart contract programming languages and deployed to multiple blockchains. The Djed Alliance is a global and open network of contributors with the mission to bring stability to the cryptocurrency industry. It is the steward of the Djed Stablecoin Protocol.",
+   "category": "Dual-Token Stablecoin",
+   "url": "https://defillama.com/protocol/djed-stablecoin",
+   "github": null,
+   "twitter": "https://x.com/DjedAlliance",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 1692766
    }
   },
   {
@@ -269,22 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1192794
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "WingRiders",
-   "website": "https://www.wingriders.com",
-   "description": "The DEX on Cardano. Native and fast AMM decentralized exchange platform.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/wingriders",
-   "github": "https://github.com/WingRiders",
-   "twitter": "https://x.com/wingriderscom",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 590519
+    "tvlUsd": 1195325
    }
   },
   {
@@ -299,7 +284,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 58235
+    "tvlUsd": 62577
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "WingRiders",
+   "website": "https://www.wingriders.com",
+   "description": "The DEX on Cardano. Native and fast AMM decentralized exchange platform.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/wingriders",
+   "github": "https://github.com/WingRiders",
+   "twitter": "https://x.com/wingriderscom",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 608782
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 562677
+    "tvlUsd": 528883
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 347205
+    "tvlUsd": 349490
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 330029
+    "tvlUsd": 324907
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 299565
+    "tvlUsd": 302176
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 78966
+    "tvlUsd": 79610
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 223581
+    "tvlUsd": 223589
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 185508
+    "tvlUsd": 186755
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 93387
+    "tvlUsd": 94278
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 82927
+    "tvlUsd": 83683
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 65930
+    "tvlUsd": 67177
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32718
+    "tvlUsd": 33142
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 31260
+    "tvlUsd": 31601
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26255
+    "tvlUsd": 26186
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18530
+    "tvlUsd": 18688
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 4969
+    "tvlUsd": 5023
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4564
+    "tvlUsd": 4581
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3466
+    "tvlUsd": 3497
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1777
+    "tvlUsd": 1793
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1183
+    "tvlUsd": 1195
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 992
+    "tvlUsd": 997
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 921
+    "tvlUsd": 915
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 795
+    "tvlUsd": 799
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 186
+    "tvlUsd": 189
    }
   },
   {

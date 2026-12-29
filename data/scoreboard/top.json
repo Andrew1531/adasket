@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T16:59:15.261Z",
+ "generatedAt": "2026-12-29T14:58:10.362Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "byStage": {
@@ -24,13 +24,26 @@
     "score": 95,
     "provisional": true,
     "tx30d": 4054,
-    "tvlUsd": 562677,
+    "tvlUsd": 528883,
     "funded": 4,
     "applied": 5,
     "website": "https://app.liqwid.finance/"
    },
    {
     "rank": 2,
+    "name": "Surf Lending",
+    "category": "Lending",
+    "stage": "Early Mainnet",
+    "score": 93,
+    "provisional": true,
+    "tx30d": null,
+    "tvlUsd": 2246036,
+    "funded": 0,
+    "applied": 1,
+    "website": "https://surflending.org/"
+   },
+   {
+    "rank": 3,
     "name": "adahandle",
     "category": "Identity",
     "stage": "Early Mainnet",
@@ -43,7 +56,7 @@
     "website": "https://handle.me/"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "name": "Empowa",
     "category": "NFT",
     "stage": "Early Mainnet",
@@ -56,7 +69,7 @@
     "website": "https://empowa.io/"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "name": "PoolTool",
     "category": "Staking & Launchpads",
     "stage": "Early Mainnet",
@@ -69,19 +82,6 @@
     "website": "https://pooltool.io/"
    },
    {
-    "rank": 5,
-    "name": "Surf Lending",
-    "category": "Lending",
-    "stage": "Early Mainnet",
-    "score": 91,
-    "provisional": true,
-    "tx30d": null,
-    "tvlUsd": 2283860,
-    "funded": 0,
-    "applied": 1,
-    "website": "https://surflending.org/"
-   },
-   {
     "rank": 6,
     "name": "Splash",
     "category": "DEX",
@@ -89,7 +89,7 @@
     "score": 89,
     "provisional": true,
     "tx30d": 7558,
-    "tvlUsd": 1192794,
+    "tvlUsd": 1195325,
     "funded": 0,
     "applied": 2,
     "website": "https://www.splash.trade/"
@@ -102,7 +102,7 @@
     "score": 83,
     "provisional": true,
     "tx30d": 5019,
-    "tvlUsd": 330029,
+    "tvlUsd": 324907,
     "funded": 0,
     "applied": 8,
     "website": "https://vyfi.io/"
@@ -115,7 +115,7 @@
     "score": 79,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 93387,
+    "tvlUsd": 94278,
     "funded": 0,
     "applied": 6,
     "website": "https://www.jpg.store/"
@@ -141,7 +141,7 @@
     "score": 75,
     "provisional": true,
     "tx30d": 49192,
-    "tvlUsd": 3141490,
+    "tvlUsd": 3145291,
     "funded": 1,
     "applied": 1,
     "website": "https://app.sundae.fi/"
@@ -154,7 +154,7 @@
     "score": 74,
     "provisional": true,
     "tx30d": 796,
-    "tvlUsd": 65930,
+    "tvlUsd": 67177,
     "funded": 0,
     "applied": 5,
     "website": "https://muesliswap.com/"
@@ -167,7 +167,7 @@
     "score": 70,
     "provisional": true,
     "tx30d": 144392,
-    "tvlUsd": 9677439,
+    "tvlUsd": 9819581,
     "funded": 7,
     "applied": 9,
     "website": "https://minswap.org/"
@@ -180,7 +180,7 @@
     "score": 69,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 185508,
+    "tvlUsd": 186755,
     "funded": 1,
     "applied": 8,
     "website": "https://atrium.io/"
@@ -193,7 +193,7 @@
     "score": 68,
     "provisional": true,
     "tx30d": 3314,
-    "tvlUsd": 2508114,
+    "tvlUsd": 2642459,
     "funded": 7,
     "applied": 7,
     "website": "https://indigoprotocol.io/"
@@ -206,36 +206,36 @@
     "score": 66,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 223581,
+    "tvlUsd": 223589,
     "funded": 4,
     "applied": 11,
     "website": "https://www.clarity.community/"
    },
    {
     "rank": 16,
+    "name": "FluidTokens",
+    "category": "Lending",
+    "stage": "Early Mainnet",
+    "score": 66,
+    "provisional": true,
+    "tx30d": 1831,
+    "tvlUsd": 2344085,
+    "funded": 2,
+    "applied": 4,
+    "website": "https://fluidtokens.com/"
+   },
+   {
+    "rank": 17,
     "name": "WingRiders",
     "category": "DEX",
     "stage": "Early Mainnet",
     "score": 66,
     "provisional": true,
     "tx30d": 18411,
-    "tvlUsd": 590519,
+    "tvlUsd": 608782,
     "funded": 2,
     "applied": 9,
     "website": "https://www.wingriders.com/"
-   },
-   {
-    "rank": 17,
-    "name": "FluidTokens",
-    "category": "Lending",
-    "stage": "Early Mainnet",
-    "score": 65,
-    "provisional": true,
-    "tx30d": 1831,
-    "tvlUsd": 2369992,
-    "funded": 2,
-    "applied": 4,
-    "website": "https://fluidtokens.com/"
    },
    {
     "rank": 18,
@@ -310,7 +310,7 @@
     "score": 60,
     "provisional": true,
     "tx30d": null,
-    "tvlUsd": 921,
+    "tvlUsd": 915,
     "funded": 0,
     "applied": 3,
     "website": "https://v3.bodegamarket.io/"

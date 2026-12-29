@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T16:59:15.261Z",
+ "generatedAt": "2026-12-29T14:58:10.362Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "rule": "Every Cardano project that has publicly applied for community funding (Project Catalyst), ranked within its stage.",
@@ -37,7 +37,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 562677
+    "tvlUsd": 528883
    },
    "builderScore": {
     "provisional": true,
@@ -111,6 +111,72 @@
   },
   {
    "rankInStage": 2,
+   "id": "surf-lending",
+   "name": "Surf Lending",
+   "description": "Pooled lending protocol with isolated markets, each with its own risk profile, for earning interest and borrowing against Cardano native tokens.",
+   "category": "Lending",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://surflending.org/",
+    "github": "https://github.com/flow-lending",
+    "twitter": "https://x.com/surfcardano"
+   },
+   "metrics": {
+    "tvlUsd": 2246036
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 93,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 90,
+     "delivery": null,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 1,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 200000,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    },
+    "recentProposals": [
+     {
+      "title": "Surf V2 - Open Source Lending Pools",
+      "fund": "Fund 15",
+      "status": "canceled",
+      "requested": 200000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/surf-v2-open-source-lending-pools-f15"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "cardano-org",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 3,
    "id": "adahandle",
    "name": "adahandle",
    "description": "Standardized NFT that maps a Cardano wallet address to a human-readable handle. Used by wallets and dApps as the network's de facto naming layer.",
@@ -183,7 +249,7 @@
    ]
   },
   {
-   "rankInStage": 3,
+   "rankInStage": 4,
    "id": "empowa",
    "name": "Empowa",
    "description": "Join a RWA project looking to enable 1 million African families to become owners of a climate-smart home across Africa by 2030.",
@@ -247,7 +313,7 @@
    ]
   },
   {
-   "rankInStage": 4,
+   "rankInStage": 5,
    "id": "pooltool",
    "name": "PoolTool",
    "description": "Feature-rich, unbiased Cardano pool tool with delegation analytics, missed-block detection, and a companion native mobile app.",
@@ -321,72 +387,6 @@
    ]
   },
   {
-   "rankInStage": 5,
-   "id": "surf-lending",
-   "name": "Surf Lending",
-   "description": "Pooled lending protocol with isolated markets, each with its own risk profile, for earning interest and borrowing against Cardano native tokens.",
-   "category": "Lending",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://surflending.org/",
-    "github": "https://github.com/flow-lending",
-    "twitter": "https://x.com/surfcardano"
-   },
-   "metrics": {
-    "tvlUsd": 2283860
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 91,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 88,
-     "delivery": null,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 1,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 200000,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    },
-    "recentProposals": [
-     {
-      "title": "Surf V2 - Open Source Lending Pools",
-      "fund": "Fund 15",
-      "status": "canceled",
-      "requested": 200000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/surf-v2-open-source-lending-pools-f15"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "cardano-org",
-    "defillama"
-   ]
-  },
-  {
    "rankInStage": 6,
    "id": "splash",
    "name": "Splash",
@@ -406,7 +406,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 1192794
+    "tvlUsd": 1195325
    },
    "builderScore": {
     "provisional": true,
@@ -488,7 +488,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 330029
+    "tvlUsd": 324907
    },
    "builderScore": {
     "provisional": true,
@@ -577,7 +577,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 93387
+    "tvlUsd": 94278
    },
    "builderScore": {
     "provisional": true,
@@ -740,7 +740,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 3141490
+    "tvlUsd": 3145291
    },
    "builderScore": {
     "provisional": true,
@@ -813,7 +813,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 65930
+    "tvlUsd": 67177
    },
    "builderScore": {
     "provisional": true,
@@ -905,7 +905,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 9677439
+    "tvlUsd": 9819581
    },
    "builderScore": {
     "provisional": true,
@@ -996,7 +996,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 185508
+    "tvlUsd": 186755
    },
    "builderScore": {
     "provisional": true,
@@ -1085,7 +1085,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 2508114
+    "tvlUsd": 2642459
    },
    "builderScore": {
     "provisional": true,
@@ -1174,7 +1174,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 223581
+    "tvlUsd": 223589
    },
    "builderScore": {
     "provisional": true,
@@ -1253,6 +1253,96 @@
   },
   {
    "rankInStage": 16,
+   "id": "fluidtokens",
+   "name": "FluidTokens",
+   "description": "Cardano-Bitcoin DeFi protocol covering lending, borrowing, staking, sponsored transactions, rental positions, and boosted-stake products.",
+   "category": "Lending",
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "links": {
+    "website": "https://fluidtokens.com/",
+    "github": "https://github.com/fluidtokens",
+    "twitter": "https://x.com/FluidTokens"
+   },
+   "metrics": {
+    "txCount30d": 1831,
+    "txWindow": {
+     "start": "2026-11-20T21:45:43",
+     "end": "2026-12-20T21:43:58"
+    },
+    "tvlUsd": 2344085
+   },
+   "builderScore": {
+    "provisional": true,
+    "score": 66,
+    "coverage": 90,
+    "parts": {
+     "build": 17,
+     "traction": 92,
+     "delivery": 100,
+     "capital": null,
+     "transparency": 100
+    },
+    "penalties": null,
+    "notes": [
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   },
+   "funding": {
+    "totals": {
+     "applied": 4,
+     "funded": 2,
+     "completed": 1,
+     "requestedAda": 1688000,
+     "receivedAda": 913150,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 2,
+     "milestonesTotal": 12
+    },
+    "recentProposals": [
+     {
+      "title": "Bifrost: Bitcoin-Cardano bridge secured by Cardano SPOs",
+      "fund": "Fund 14",
+      "status": "in_progress",
+      "requested": 739000,
+      "received": 628150,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/bifrost-bitcoin-cardano-bridge-secured-by-cardano-spos-f14"
+     },
+     {
+      "title": "FluidTokens: Feeless transactions and automatic Smart Contracts",
+      "fund": "Fund 11",
+      "status": "complete",
+      "requested": 285000,
+      "received": 285000,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/fluidtokens-feeless-transactions-and-automatic-smart-contracts-f11"
+     },
+     {
+      "title": "FluiDeFi - EVM/BTC wallets with any Cardano DApp",
+      "fund": "Fund 13",
+      "status": "unfunded",
+      "requested": 484000,
+      "received": 0,
+      "currency": "ADA",
+      "link": "https://www.catalystexplorer.com/en/proposals/fluidefi-evmbtc-wallets-with-any-cardano-dapp-f13"
+     }
+    ]
+   },
+   "sources": [
+    "catalyst",
+    "catalyst",
+    "catalyst",
+    "cardano-org",
+    "adastack",
+    "defillama"
+   ]
+  },
+  {
+   "rankInStage": 17,
    "id": "wingriders",
    "name": "WingRiders",
    "description": "Native AMM DEX on Cardano focused on fast settlement and predictable fees, with stableswap pools and an integrated yield-farming layer.",
@@ -1271,7 +1361,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 590519
+    "tvlUsd": 608782
    },
    "builderScore": {
     "provisional": true,
@@ -1338,96 +1428,6 @@
     "cardano-org",
     "adastack",
     "essential-cardano",
-    "defillama"
-   ]
-  },
-  {
-   "rankInStage": 17,
-   "id": "fluidtokens",
-   "name": "FluidTokens",
-   "description": "Cardano-Bitcoin DeFi protocol covering lending, borrowing, staking, sponsored transactions, rental positions, and boosted-stake products.",
-   "category": "Lending",
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "links": {
-    "website": "https://fluidtokens.com/",
-    "github": "https://github.com/fluidtokens",
-    "twitter": "https://x.com/FluidTokens"
-   },
-   "metrics": {
-    "txCount30d": 1831,
-    "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
-    },
-    "tvlUsd": 2369992
-   },
-   "builderScore": {
-    "provisional": true,
-    "score": 65,
-    "coverage": 90,
-    "parts": {
-     "build": 17,
-     "traction": 90,
-     "delivery": 100,
-     "capital": null,
-     "transparency": 100
-    },
-    "penalties": null,
-    "notes": [
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   },
-   "funding": {
-    "totals": {
-     "applied": 4,
-     "funded": 2,
-     "completed": 1,
-     "requestedAda": 1688000,
-     "receivedAda": 913150,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 2,
-     "milestonesTotal": 12
-    },
-    "recentProposals": [
-     {
-      "title": "Bifrost: Bitcoin-Cardano bridge secured by Cardano SPOs",
-      "fund": "Fund 14",
-      "status": "in_progress",
-      "requested": 739000,
-      "received": 628150,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/bifrost-bitcoin-cardano-bridge-secured-by-cardano-spos-f14"
-     },
-     {
-      "title": "FluidTokens: Feeless transactions and automatic Smart Contracts",
-      "fund": "Fund 11",
-      "status": "complete",
-      "requested": 285000,
-      "received": 285000,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/fluidtokens-feeless-transactions-and-automatic-smart-contracts-f11"
-     },
-     {
-      "title": "FluiDeFi - EVM/BTC wallets with any Cardano DApp",
-      "fund": "Fund 13",
-      "status": "unfunded",
-      "requested": 484000,
-      "received": 0,
-      "currency": "ADA",
-      "link": "https://www.catalystexplorer.com/en/proposals/fluidefi-evmbtc-wallets-with-any-cardano-dapp-f13"
-     }
-    ]
-   },
-   "sources": [
-    "catalyst",
-    "catalyst",
-    "catalyst",
-    "cardano-org",
-    "adastack",
     "defillama"
    ]
   },
@@ -1853,7 +1853,7 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 921
+    "tvlUsd": 915
    },
    "builderScore": {
     "provisional": true,
@@ -2301,7 +2301,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 58235
+    "tvlUsd": 62577
    },
    "builderScore": {
     "provisional": true,
@@ -2802,7 +2802,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3466
+    "tvlUsd": 3497
    },
    "builderScore": {
     "provisional": true,
@@ -3063,7 +3063,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1777
+    "tvlUsd": 1793
    },
    "builderScore": {
     "provisional": true,
@@ -3232,7 +3232,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4564
+    "tvlUsd": 4581
    },
    "builderScore": {
     "provisional": true,
@@ -3736,7 +3736,7 @@
      "start": "2026-11-20T21:45:43",
      "end": "2026-12-20T21:43:58"
     },
-    "tvlUsd": 347205
+    "tvlUsd": 349490
    },
    "builderScore": {
     "provisional": true,
@@ -3821,7 +3821,7 @@
     "twitter": "https://x.com/OptimFi"
    },
    "metrics": {
-    "tvlUsd": 31260
+    "tvlUsd": 31601
    },
    "builderScore": {
     "provisional": true,

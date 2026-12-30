@@ -1,6 +1,6 @@
 {
  "source": "cardano-org",
- "fetchedAt": "2026-12-29T14:58:07.789Z",
+ "fetchedAt": "2026-12-30T14:15:14.372Z",
  "records": [
   {
    "source": "cardano-org",
@@ -261,10 +261,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 796,
+    "txCount30d": 949,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -280,10 +280,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 49192,
+    "txCount30d": 52504,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -299,10 +299,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 489,
+    "txCount30d": 472,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -318,10 +318,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 144392,
+    "txCount30d": 137422,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -389,10 +389,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 18411,
+    "txCount30d": 17828,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -449,8 +449,8 @@
    "metrics": {
     "txCount30d": 6,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -556,7 +556,13 @@
    "openSource": false,
    "onMainnet": true,
    "maintainerPick": false,
-   "metrics": {}
+   "metrics": {
+    "txCount30d": 200,
+    "txWindow": {
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
+    }
+   }
   },
   {
    "source": "cardano-org",
@@ -609,10 +615,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1023,
+    "txCount30d": 926,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -628,10 +634,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 4054,
+    "txCount30d": 3989,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -712,10 +718,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 39343,
+    "txCount30d": 36334,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -874,10 +880,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 10226,
+    "txCount30d": 9468,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -893,10 +899,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 1831,
+    "txCount30d": 1866,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -912,10 +918,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 356,
+    "txCount30d": 597,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -931,10 +937,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 5019,
+    "txCount30d": 4922,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -950,10 +956,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 7558,
+    "txCount30d": 6767,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -981,7 +987,13 @@
    "openSource": false,
    "onMainnet": true,
    "maintainerPick": false,
-   "metrics": {}
+   "metrics": {
+    "txCount30d": 22,
+    "txWindow": {
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
+    }
+   }
   },
   {
    "source": "cardano-org",
@@ -1007,7 +1019,13 @@
    "openSource": false,
    "onMainnet": true,
    "maintainerPick": false,
-   "metrics": {}
+   "metrics": {
+    "txCount30d": 23,
+    "txWindow": {
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
+    }
+   }
   },
   {
    "source": "cardano-org",
@@ -1021,10 +1039,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 10,
+    "txCount30d": 11,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1040,10 +1058,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 243,
+    "txCount30d": 173,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1072,10 +1090,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 11,
+    "txCount30d": 5,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1195,10 +1213,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 3314,
+    "txCount30d": 3400,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1279,10 +1297,10 @@
    "onMainnet": true,
    "maintainerPick": false,
    "metrics": {
-    "txCount30d": 204,
+    "txCount30d": 186,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1350,10 +1368,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 6108,
+    "txCount30d": 5967,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1421,10 +1439,10 @@
    "onMainnet": true,
    "maintainerPick": true,
    "metrics": {
-    "txCount30d": 85,
+    "txCount30d": 98,
     "txWindow": {
-     "start": "2026-11-20T21:45:43",
-     "end": "2026-12-20T21:43:58"
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
     }
    }
   },
@@ -1497,7 +1515,7 @@
    "source": "cardano-org",
    "name": "1694.io",
    "website": "https://www.1694.io",
-   "description": "DRep campaign platform on Cardano where DReps build profiles, share updates, and connect with delegators, with live voting history and CIP-1694 resources.",
+   "description": "Governance platform where DReps vote, draft rationales with AI, and share notes and CIP-179 polls with delegators. Includes treasury analytics and in-wallet delegation.",
    "category": "governance",
    "url": "https://cardano.org/apps",
    "github": "https://github.com/lidonation/www.1694.io",
@@ -1530,7 +1548,13 @@
    "openSource": false,
    "onMainnet": true,
    "maintainerPick": false,
-   "metrics": {}
+   "metrics": {
+    "txCount30d": 160,
+    "txWindow": {
+     "start": "2026-11-25T21:45:14",
+     "end": "2026-12-25T21:44:38"
+    }
+   }
   },
   {
    "source": "cardano-org",

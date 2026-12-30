@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-29T14:58:10.099Z",
+ "fetchedAt": "2026-12-30T14:15:16.808Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7169888
+    "tvlUsd": 7240236
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 75164
+    "tvlUsd": 81720
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 36
+    "tvlUsd": 37
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9819581
+    "tvlUsd": 9931224
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 279
+    "tvlUsd": 282
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3841208
+    "tvlUsd": 3852917
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 524830
+    "tvlUsd": 568196
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1475680
+    "tvlUsd": 1426862
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3145291
+    "tvlUsd": 3122759
    }
   },
   {
@@ -194,22 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2642459
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V3",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v3",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2403649
+    "tvlUsd": 2688890
    }
   },
   {
@@ -224,7 +209,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2344085
+    "tvlUsd": 2521959
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2454795
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2246036
+    "tvlUsd": 2272454
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1692766
+    "tvlUsd": 1617537
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1195325
+    "tvlUsd": 1217468
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 62577
+    "tvlUsd": 59825
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 608782
+    "tvlUsd": 631581
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 528883
+    "tvlUsd": 537043
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 349490
+    "tvlUsd": 362776
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 324907
+    "tvlUsd": 331229
    }
   },
   {
@@ -359,22 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 302176
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "ChainPort",
-   "website": "https://app.chainport.io",
-   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/chainport",
-   "github": null,
-   "twitter": "https://x.com/chain_port",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 79610
+    "tvlUsd": 305388
    }
   },
   {
@@ -389,7 +374,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 223589
+    "tvlUsd": 227849
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "ChainPort",
+   "website": "https://app.chainport.io",
+   "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/chainport",
+   "github": null,
+   "twitter": "https://x.com/chain_port",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 81025
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 186755
+    "tvlUsd": 189455
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 94278
+    "tvlUsd": 95350
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 83683
+    "tvlUsd": 84878
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 67177
+    "tvlUsd": 67664
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33142
+    "tvlUsd": 33331
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 31601
+    "tvlUsd": 32014
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26186
+    "tvlUsd": 26623
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18688
+    "tvlUsd": 18922
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5023
+    "tvlUsd": 5079
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4581
+    "tvlUsd": 4388
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3497
+    "tvlUsd": 3363
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1793
+    "tvlUsd": 1813
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1195
+    "tvlUsd": 1204
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 997
+    "tvlUsd": 1010
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 915
+    "tvlUsd": 946
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 799
+    "tvlUsd": 807
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 189
+    "tvlUsd": 190
    }
   },
   {
@@ -770,7 +770,7 @@
   {
    "source": "defillama",
    "name": "World Mobile Token",
-   "website": "https://my.worldmobile.io",
+   "website": "https://worldmobilechain.com/",
    "description": "World Mobile Token (WMTX) is the utility token that powers the World Mobile network, a decentralized mobile network at the forefront of the DePIN space. World Mobile aims to connect the world by leveraging blockchain technology and a sharing economy. By becoming an AirNode operator or a token staker, anyone can earn rewards for providing telco services to customers or securing the network. The World Mobile network is disrupting the trillion-dollar telco industry and creating a more inclusive, sustainable, and privacy-respecting internet for everyone.",
    "category": "DePIN",
    "url": "https://defillama.com/protocol/world-mobile-token",

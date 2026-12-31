@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-30T14:15:16.808Z",
+ "fetchedAt": "2026-12-31T14:28:02.615Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7240236
+    "tvlUsd": 7621166
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 81720
+    "tvlUsd": 84467
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 37
+    "tvlUsd": 38
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9931224
+    "tvlUsd": 10010969
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 282
+    "tvlUsd": 292
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3852917
+    "tvlUsd": 3982267
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 568196
+    "tvlUsd": 564562
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1426862
+    "tvlUsd": 1490184
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3122759
+    "tvlUsd": 3157776
    }
   },
   {
@@ -194,22 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2688890
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "FluidTokens",
-   "website": "https://app.fluidtokens.com",
-   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
-   "category": "Lending",
-   "url": "https://defillama.com/protocol/fluidtokens",
-   "github": "https://github.com/FluidTokens",
-   "twitter": "https://x.com/FluidTokens",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2521959
+    "tvlUsd": 2755508
    }
   },
   {
@@ -224,7 +209,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2454795
+    "tvlUsd": 2488686
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "FluidTokens",
+   "website": "https://app.fluidtokens.com",
+   "description": "Lend and borrow using your NFTs on Cardano's fluid NFT-DeFi bridge.",
+   "category": "Lending",
+   "url": "https://defillama.com/protocol/fluidtokens",
+   "github": "https://github.com/FluidTokens",
+   "twitter": "https://x.com/FluidTokens",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2448778
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2272454
+    "tvlUsd": 2358150
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1617537
+    "tvlUsd": 1588522
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1217468
+    "tvlUsd": 1266205
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 59825
+    "tvlUsd": 64753
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 631581
+    "tvlUsd": 658923
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 537043
+    "tvlUsd": 544212
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 362776
+    "tvlUsd": 366001
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 331229
+    "tvlUsd": 338882
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 305388
+    "tvlUsd": 314823
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 227849
+    "tvlUsd": 229757
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 81025
+    "tvlUsd": 83908
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 189455
+    "tvlUsd": 196660
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 95350
+    "tvlUsd": 98821
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 84878
+    "tvlUsd": 87679
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 67664
+    "tvlUsd": 70048
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33331
+    "tvlUsd": 34567
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 32014
+    "tvlUsd": 33274
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 26623
+    "tvlUsd": 27611
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 18922
+    "tvlUsd": 19639
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5079
+    "tvlUsd": 5268
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4388
+    "tvlUsd": 4631
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3363
+    "tvlUsd": 3329
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1813
+    "tvlUsd": 1880
    }
   },
   {
@@ -599,22 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1204
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Saturn Swap",
-   "website": null,
-   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/saturn-swap",
-   "github": "https://github.com/Orion-Crypto",
-   "twitter": "https://x.com/SaturnSwapIO",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 1010
+    "tvlUsd": 1254
    }
   },
   {
@@ -629,7 +614,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 946
+    "tvlUsd": 969
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Saturn Swap",
+   "website": null,
+   "description": "Saturn Swap is a no batcher order book DEX on Cardano. Saturn Swap is the fastest DEX on the chain by several multiples due to batcher removal allowing near instant swaps",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/saturn-swap",
+   "github": "https://github.com/Orion-Crypto",
+   "twitter": "https://x.com/SaturnSwapIO",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 944
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 807
+    "tvlUsd": 839
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 190
+    "tvlUsd": 197
    }
   },
   {

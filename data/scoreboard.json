@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:15:17.122Z",
+ "generatedAt": "2026-12-31T14:28:02.887Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "rule": "Every Cardano project that has publicly applied for community funding (Project Catalyst), ranked within its stage.",
@@ -37,7 +37,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 537043
+    "tvlUsd": 544212
    },
    "builderScore": {
     "provisional": true,
@@ -124,7 +124,7 @@
     "twitter": "https://x.com/surfcardano"
    },
    "metrics": {
-    "tvlUsd": 2272454
+    "tvlUsd": 2358150
    },
    "builderScore": {
     "provisional": true,
@@ -269,7 +269,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 1217468
+    "tvlUsd": 1266205
    },
    "builderScore": {
     "provisional": true,
@@ -351,7 +351,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 331229
+    "tvlUsd": 338882
    },
    "builderScore": {
     "provisional": true,
@@ -440,7 +440,7 @@
     "twitter": "https://x.com/jpgstoreNFT"
    },
    "metrics": {
-    "tvlUsd": 95350
+    "tvlUsd": 98821
    },
    "builderScore": {
     "provisional": true,
@@ -681,7 +681,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 3122759
+    "tvlUsd": 3157776
    },
    "builderScore": {
     "provisional": true,
@@ -754,7 +754,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 67664
+    "tvlUsd": 70048
    },
    "builderScore": {
     "provisional": true,
@@ -915,7 +915,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 9931224
+    "tvlUsd": 10010969
    },
    "builderScore": {
     "provisional": true,
@@ -1006,7 +1006,7 @@
     "twitter": "https://x.com/atrium_lab"
    },
    "metrics": {
-    "tvlUsd": 189455
+    "tvlUsd": 196660
    },
    "builderScore": {
     "provisional": true,
@@ -1095,7 +1095,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 2688890
+    "tvlUsd": 2755508
    },
    "builderScore": {
     "provisional": true,
@@ -1184,7 +1184,7 @@
     "twitter": "https://x.com/clarity_dao"
    },
    "metrics": {
-    "tvlUsd": 227849
+    "tvlUsd": 229757
    },
    "builderScore": {
     "provisional": true,
@@ -1281,7 +1281,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 2521959
+    "tvlUsd": 2448778
    },
    "builderScore": {
     "provisional": true,
@@ -1371,7 +1371,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 631581
+    "tvlUsd": 658923
    },
    "builderScore": {
     "provisional": true,
@@ -1863,15 +1863,15 @@
     "twitter": "https://x.com/BodegaCardano"
    },
    "metrics": {
-    "tvlUsd": 946
+    "tvlUsd": 969
    },
    "builderScore": {
     "provisional": true,
-    "score": 60,
+    "score": 61,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 44,
+     "traction": 46,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -2311,7 +2311,7 @@
     "twitter": "https://x.com/RosenBridge_erg"
    },
    "metrics": {
-    "tvlUsd": 59825
+    "tvlUsd": 64753
    },
    "builderScore": {
     "provisional": true,
@@ -2812,7 +2812,7 @@
     "twitter": "https://x.com/MeteraProtocol"
    },
    "metrics": {
-    "tvlUsd": 3363
+    "tvlUsd": 3329
    },
    "builderScore": {
     "provisional": true,
@@ -3073,7 +3073,7 @@
     "twitter": "https://x.com/ENCOINS1"
    },
    "metrics": {
-    "tvlUsd": 1813
+    "tvlUsd": 1880
    },
    "builderScore": {
     "provisional": true,
@@ -3421,7 +3421,7 @@
     "twitter": "https://x.com/GeniusyieldO"
    },
    "metrics": {
-    "tvlUsd": 4388
+    "tvlUsd": 4631
    },
    "builderScore": {
     "provisional": true,
@@ -3834,7 +3834,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 362776
+    "tvlUsd": 366001
    },
    "builderScore": {
     "provisional": true,
@@ -3924,7 +3924,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 32014
+    "tvlUsd": 33274
    },
    "builderScore": {
     "provisional": true,

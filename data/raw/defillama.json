@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2026-12-31T14:28:02.615Z",
+ "fetchedAt": "2027-01-01T14:55:40.226Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7621166
+    "tvlUsd": 7553558
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 84467
+    "tvlUsd": 82969
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 10010969
+    "tvlUsd": 9918911
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 292
+    "tvlUsd": 290
    }
   },
   {
@@ -134,7 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3982267
+    "tvlUsd": 3972504
    }
   },
   {
@@ -149,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 564562
+    "tvlUsd": 565442
    }
   },
   {
@@ -164,7 +164,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1490184
+    "tvlUsd": 1488658
    }
   },
   {
@@ -179,7 +179,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3157776
+    "tvlUsd": 3155678
    }
   },
   {
@@ -194,22 +194,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2755508
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "SundaeSwap V3",
-   "website": "https://sundae.fi/",
-   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
-   "category": "Dexs",
-   "url": "https://defillama.com/protocol/sundaeswap-v3",
-   "github": null,
-   "twitter": "https://x.com/SundaeSwap",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 2488686
+    "tvlUsd": 2757950
    }
   },
   {
@@ -224,7 +209,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2448778
+    "tvlUsd": 2572410
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "SundaeSwap V3",
+   "website": "https://sundae.fi/",
+   "description": "The first native AMM-based decentralized exchange and liquidity provision protocol on Cardano.",
+   "category": "Dexs",
+   "url": "https://defillama.com/protocol/sundaeswap-v3",
+   "github": null,
+   "twitter": "https://x.com/SundaeSwap",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 2488405
    }
   },
   {
@@ -239,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2358150
+    "tvlUsd": 2360558
    }
   },
   {
@@ -254,7 +254,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1588522
+    "tvlUsd": 1566858
    }
   },
   {
@@ -269,7 +269,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1266205
+    "tvlUsd": 1257942
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 64753
+    "tvlUsd": 58914
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 658923
+    "tvlUsd": 652310
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 544212
+    "tvlUsd": 535660
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 366001
+    "tvlUsd": 365749
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 338882
+    "tvlUsd": 343142
    }
   },
   {
@@ -364,21 +364,6 @@
   },
   {
    "source": "defillama",
-   "name": "Clarity",
-   "website": "https://www.clarity.community/",
-   "description": "Clarity is a DAO tooling platform on Cardano.",
-   "category": "DAO Service Provider",
-   "url": "https://defillama.com/protocol/clarity",
-   "github": "https://github.com/ClearContracts",
-   "twitter": "https://x.com/clarity_dao",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 229757
-   }
-  },
-  {
-   "source": "defillama",
    "name": "ChainPort",
    "website": "https://app.chainport.io",
    "description": "ChainPort is a next-gen blockchain secure bridge that lets you hop across various blockchains at a click ",
@@ -389,7 +374,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 83908
+    "tvlUsd": 81167
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Clarity",
+   "website": "https://www.clarity.community/",
+   "description": "Clarity is a DAO tooling platform on Cardano.",
+   "category": "DAO Service Provider",
+   "url": "https://defillama.com/protocol/clarity",
+   "github": "https://github.com/ClearContracts",
+   "twitter": "https://x.com/clarity_dao",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 228393
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 196660
+    "tvlUsd": 195466
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 98821
+    "tvlUsd": 98678
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 87679
+    "tvlUsd": 85248
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 70048
+    "tvlUsd": 69711
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 34567
+    "tvlUsd": 33563
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33274
+    "tvlUsd": 33102
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27611
+    "tvlUsd": 27544
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19639
+    "tvlUsd": 19020
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5268
+    "tvlUsd": 5113
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4631
+    "tvlUsd": 4641
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3329
+    "tvlUsd": 3417
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1880
+    "tvlUsd": 1826
    }
   },
   {
@@ -599,22 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1254
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Bodega Market",
-   "website": "https://www.bodegamarket.io",
-   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
-   "category": "Prediction Market",
-   "url": "https://defillama.com/protocol/bodega-market",
-   "github": "https://github.com/bodega-market",
-   "twitter": "https://x.com/BodegaCardano",
-   "onMainnet": true,
-   "audits": 0,
-   "metrics": {
-    "tvlUsd": 969
+    "tvlUsd": 1215
    }
   },
   {
@@ -629,7 +614,22 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 944
+    "tvlUsd": 1020
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Bodega Market",
+   "website": "https://www.bodegamarket.io",
+   "description": "Bodega Market is Cardano's leading decentralized prediction market platform that lets users bet on events and create their own markets for secure, transparent wagering.",
+   "category": "Prediction Market",
+   "url": "https://defillama.com/protocol/bodega-market",
+   "github": "https://github.com/bodega-market",
+   "twitter": "https://x.com/BodegaCardano",
+   "onMainnet": true,
+   "audits": 0,
+   "metrics": {
+    "tvlUsd": 998
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 839
+    "tvlUsd": 813
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 197
+    "tvlUsd": 192
    }
   },
   {
@@ -769,11 +769,11 @@
   },
   {
    "source": "defillama",
-   "name": "World Mobile Token",
+   "name": "WMTX Staking",
    "website": "https://worldmobilechain.com/",
-   "description": "World Mobile Token (WMTX) is the utility token that powers the World Mobile network, a decentralized mobile network at the forefront of the DePIN space. World Mobile aims to connect the world by leveraging blockchain technology and a sharing economy. By becoming an AirNode operator or a token staker, anyone can earn rewards for providing telco services to customers or securing the network. The World Mobile network is disrupting the trillion-dollar telco industry and creating a more inclusive, sustainable, and privacy-respecting internet for everyone.",
+   "description": "Tracks World Mobile Token (WMTX) staked in the World Mobile staking contracts on Cardano and Base.",
    "category": "DePIN",
-   "url": "https://defillama.com/protocol/world-mobile-token",
+   "url": "https://defillama.com/protocol/wmtx-staking",
    "github": null,
    "twitter": "https://x.com/wmchain",
    "onMainnet": true,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:28:02.887Z",
+ "generatedAt": "2027-01-01T14:55:40.590Z",
  "generator": "adasket-indexer 0.1 (https://github.com/Andrew1531/adasket/tree/main/indexer)",
  "note": "Collected from public sources. Not financial advice. Stages and scores are automatic drafts until reviewed.",
  "count": 9915,
@@ -94620,7 +94620,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 19639
+    "tvlUsd": 19020
    },
    "funding": {
     "appliedForFunding": false,
@@ -94680,7 +94680,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 27611
+    "tvlUsd": 27544
    },
    "funding": {
     "appliedForFunding": false,
@@ -97217,7 +97217,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 196660
+    "tvlUsd": 195466
    },
    "funding": {
     "appliedForFunding": true,
@@ -123391,7 +123391,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 969
+    "tvlUsd": 998
    },
    "funding": {
     "appliedForFunding": true,
@@ -123500,11 +123500,11 @@
    "stageReviewed": false,
    "builderScore": {
     "provisional": true,
-    "score": 61,
+    "score": 60,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 46,
+     "traction": 44,
      "delivery": null,
      "capital": null,
      "transparency": 100
@@ -267569,7 +267569,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 197
+    "tvlUsd": 192
    },
    "funding": {
     "appliedForFunding": false,
@@ -270213,7 +270213,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 83908
+    "tvlUsd": 81167
    },
    "funding": {
     "appliedForFunding": false,
@@ -273318,7 +273318,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 5268
+    "tvlUsd": 5113
    },
    "funding": {
     "appliedForFunding": false,
@@ -276689,7 +276689,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 229757
+    "tvlUsd": 228393
    },
    "funding": {
     "appliedForFunding": true,
@@ -281722,7 +281722,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 7621166
+    "tvlUsd": 7553558
    },
    "funding": {
     "appliedForFunding": false,
@@ -310214,7 +310214,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 366001
+    "tvlUsd": 365749
    },
    "funding": {
     "appliedForFunding": true,
@@ -314519,7 +314519,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 3982267
+    "tvlUsd": 3972504
    },
    "funding": {
     "appliedForFunding": false,
@@ -357007,7 +357007,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 1588522
+    "tvlUsd": 1566858
    },
    "funding": {
     "appliedForFunding": false,
@@ -391182,7 +391182,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 1880
+    "tvlUsd": 1826
    },
    "funding": {
     "appliedForFunding": true,
@@ -420821,7 +420821,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 2448778
+    "tvlUsd": 2572410
    },
    "funding": {
     "appliedForFunding": true,
@@ -439606,7 +439606,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 4631
+    "tvlUsd": 4641
    },
    "funding": {
     "appliedForFunding": true,
@@ -481624,7 +481624,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 2755508
+    "tvlUsd": 2757950
    },
    "funding": {
     "appliedForFunding": true,
@@ -499179,7 +499179,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 98821
+    "tvlUsd": 98678
    },
    "funding": {
     "appliedForFunding": true,
@@ -518626,7 +518626,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 839
+    "tvlUsd": 813
    },
    "funding": {
     "appliedForFunding": false,
@@ -518686,7 +518686,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 87679
+    "tvlUsd": 85248
    },
    "funding": {
     "appliedForFunding": false,
@@ -523702,7 +523702,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 544212
+    "tvlUsd": 535660
    },
    "funding": {
     "appliedForFunding": true,
@@ -547337,7 +547337,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 3329
+    "tvlUsd": 3417
    },
    "funding": {
     "appliedForFunding": true,
@@ -555103,7 +555103,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 10010969
+    "tvlUsd": 9918911
    },
    "funding": {
     "appliedForFunding": true,
@@ -563883,7 +563883,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 70048
+    "tvlUsd": 69711
    },
    "funding": {
     "appliedForFunding": true,
@@ -571913,7 +571913,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 84467
+    "tvlUsd": 82969
    },
    "funding": {
     "appliedForFunding": false,
@@ -619627,7 +619627,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 33274
+    "tvlUsd": 33102
    },
    "funding": {
     "appliedForFunding": true,
@@ -676343,7 +676343,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 1254
+    "tvlUsd": 1215
    },
    "funding": {
     "appliedForFunding": false,
@@ -687601,7 +687601,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 64753
+    "tvlUsd": 58914
    },
    "funding": {
     "appliedForFunding": true,
@@ -692651,7 +692651,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 944
+    "tvlUsd": 1020
    },
    "funding": {
     "appliedForFunding": false,
@@ -692684,11 +692684,11 @@
    "stageReviewed": false,
    "builderScore": {
     "provisional": true,
-    "score": 46,
+    "score": 47,
     "coverage": 35,
     "parts": {
      "build": null,
-     "traction": 44,
+     "traction": 46,
      "delivery": null,
      "capital": null,
      "transparency": 50
@@ -721939,7 +721939,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 1266205
+    "tvlUsd": 1257942
    },
    "funding": {
     "appliedForFunding": true,
@@ -734430,7 +734430,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 1490184
+    "tvlUsd": 1488658
    },
    "funding": {
     "appliedForFunding": false,
@@ -736340,7 +736340,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 292
+    "tvlUsd": 290
    },
    "funding": {
     "appliedForFunding": false,
@@ -738195,7 +738195,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 3157776
+    "tvlUsd": 3155678
    },
    "funding": {
     "appliedForFunding": true,
@@ -740924,7 +740924,7 @@
    "onMainnet": true,
    "openSource": true,
    "metrics": {
-    "tvlUsd": 2358150
+    "tvlUsd": 2360558
    },
    "funding": {
     "appliedForFunding": true,
@@ -807826,7 +807826,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 338882
+    "tvlUsd": 343142
    },
    "funding": {
     "appliedForFunding": true,
@@ -812149,7 +812149,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 564562
+    "tvlUsd": 565442
    },
    "funding": {
     "appliedForFunding": false,
@@ -821253,7 +821253,7 @@
      "start": "2026-11-25T21:45:14",
      "end": "2026-12-25T21:44:38"
     },
-    "tvlUsd": 658923
+    "tvlUsd": 652310
    },
    "funding": {
     "appliedForFunding": true,
@@ -822003,6 +822003,66 @@
     "notes": [
      "Build progress: no funded milestones yet",
      "Traction: no public on-chain usage data found",
+     "Delivery record: no finished funded proposals yet",
+     "Capital efficiency: needs manual review of outputs vs. funds received",
+     "Penalties: not applied yet (needs milestone due dates and update history)"
+    ]
+   }
+  },
+  {
+   "id": "wmtx-staking",
+   "name": "WMTX Staking",
+   "description": "Tracks World Mobile Token (WMTX) staked in the World Mobile staking contracts on Cardano and Base.",
+   "category": "Other",
+   "links": {
+    "website": "https://worldmobilechain.com/",
+    "github": null,
+    "twitter": "https://x.com/wmchain"
+   },
+   "onMainnet": true,
+   "openSource": false,
+   "metrics": {
+    "tvlUsd": 0
+   },
+   "funding": {
+    "appliedForFunding": false,
+    "proposals": [],
+    "links": [],
+    "totals": {
+     "applied": 0,
+     "funded": 0,
+     "completed": 0,
+     "requestedAda": 0,
+     "receivedAda": 0,
+     "requestedUsd": 0,
+     "receivedUsd": 0,
+     "milestonesDone": 0,
+     "milestonesTotal": 0
+    }
+   },
+   "sources": [
+    {
+     "id": "defillama",
+     "url": "https://defillama.com/protocol/wmtx-staking"
+    }
+   ],
+   "stage": "Early Mainnet",
+   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
+   "stageReviewed": false,
+   "builderScore": {
+    "provisional": true,
+    "score": 23,
+    "coverage": 35,
+    "parts": {
+     "build": null,
+     "traction": 32,
+     "delivery": null,
+     "capital": null,
+     "transparency": 0
+    },
+    "penalties": null,
+    "notes": [
+     "Build progress: no funded milestones yet",
      "Delivery record: no finished funded proposals yet",
      "Capital efficiency: needs manual review of outputs vs. funds received",
      "Penalties: not applied yet (needs milestone due dates and update history)"
@@ -825887,66 +825947,6 @@
    }
   },
   {
-   "id": "world-mobile-token",
-   "name": "World Mobile Token",
-   "description": "World Mobile Token (WMTX) is the utility token that powers the World Mobile network, a decentralized mobile network at the forefront of the DePIN space. World Mobile aims to connect the world by leveraging blockchain technology and a sharing economy. By becoming an AirNode operator or a token staker, anyone can earn rewards for providing telco services to customers or securing the network. The World Mobile network is disrupting the trillion-dollar telco industry and creating a more inclusive, sustainable, and privacy-respecting internet for everyone.",
-   "category": "Other",
-   "links": {
-    "website": "https://worldmobilechain.com/",
-    "github": null,
-    "twitter": "https://x.com/wmchain"
-   },
-   "onMainnet": true,
-   "openSource": false,
-   "metrics": {
-    "tvlUsd": 0
-   },
-   "funding": {
-    "appliedForFunding": false,
-    "proposals": [],
-    "links": [],
-    "totals": {
-     "applied": 0,
-     "funded": 0,
-     "completed": 0,
-     "requestedAda": 0,
-     "receivedAda": 0,
-     "requestedUsd": 0,
-     "receivedUsd": 0,
-     "milestonesDone": 0,
-     "milestonesTotal": 0
-    }
-   },
-   "sources": [
-    {
-     "id": "defillama",
-     "url": "https://defillama.com/protocol/world-mobile-token"
-    }
-   ],
-   "stage": "Early Mainnet",
-   "stageReason": "Listed as live on mainnet, or has on-chain activity or value locked",
-   "stageReviewed": false,
-   "builderScore": {
-    "provisional": true,
-    "score": 23,
-    "coverage": 35,
-    "parts": {
-     "build": null,
-     "traction": 32,
-     "delivery": null,
-     "capital": null,
-     "transparency": 0
-    },
-    "penalties": null,
-    "notes": [
-     "Build progress: no funded milestones yet",
-     "Delivery record: no finished funded proposals yet",
-     "Capital efficiency: needs manual review of outputs vs. funds received",
-     "Penalties: not applied yet (needs milestone due dates and update history)"
-    ]
-   }
-  },
-  {
    "id": "world-of-pirates",
    "name": "World of Pirates",
    "description": null,
@@ -829513,7 +829513,7 @@
    "onMainnet": true,
    "openSource": false,
    "metrics": {
-    "tvlUsd": 34567
+    "tvlUsd": 33563
    },
    "funding": {
     "appliedForFunding": false,

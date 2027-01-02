@@ -1,6 +1,6 @@
 {
  "source": "defillama",
- "fetchedAt": "2027-01-01T14:55:40.226Z",
+ "fetchedAt": "2027-01-02T13:38:49.978Z",
  "records": [
   {
    "source": "defillama",
@@ -14,7 +14,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 7553558
+    "tvlUsd": 6940521
    }
   },
   {
@@ -29,7 +29,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 82969
+    "tvlUsd": 71481
    }
   },
   {
@@ -59,7 +59,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 38
+    "tvlUsd": 35
    }
   },
   {
@@ -104,7 +104,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 9918911
+    "tvlUsd": 9253891
    }
   },
   {
@@ -119,7 +119,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 290
+    "tvlUsd": 267
    }
   },
   {
@@ -134,22 +134,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3972504
-   }
-  },
-  {
-   "source": "defillama",
-   "name": "Wan Bridge",
-   "website": "https://bridge.wanchain.org",
-   "description": "Wanchain, the Wide Area Network chain, is the worlds premier decentralised blockchain interoperability solution.",
-   "category": "Bridge",
-   "url": "https://defillama.com/protocol/wan-bridge",
-   "github": null,
-   "twitter": "https://x.com/wanchain_org",
-   "onMainnet": true,
-   "audits": 2,
-   "metrics": {
-    "tvlUsd": 565442
+    "tvlUsd": 3524120
    }
   },
   {
@@ -164,7 +149,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1488658
+    "tvlUsd": 1469684
    }
   },
   {
@@ -179,7 +164,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 3155678
+    "tvlUsd": 3141945
    }
   },
   {
@@ -194,7 +179,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2757950
+    "tvlUsd": 2586363
    }
   },
   {
@@ -209,7 +194,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2572410
+    "tvlUsd": 2453540
    }
   },
   {
@@ -224,7 +209,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 2488405
+    "tvlUsd": 2379213
    }
   },
   {
@@ -239,7 +224,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 2360558
+    "tvlUsd": 2327900
    }
   },
   {
@@ -254,7 +239,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1566858
+    "tvlUsd": 1435600
    }
   },
   {
@@ -269,7 +254,22 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1257942
+    "tvlUsd": 1104434
+   }
+  },
+  {
+   "source": "defillama",
+   "name": "Wan Bridge",
+   "website": "https://bridge.wanchain.org",
+   "description": "Wanchain, the Wide Area Network chain, is the worlds premier decentralised blockchain interoperability solution.",
+   "category": "Bridge",
+   "url": "https://defillama.com/protocol/wan-bridge",
+   "github": null,
+   "twitter": "https://x.com/wanchain_org",
+   "onMainnet": true,
+   "audits": 2,
+   "metrics": {
+    "tvlUsd": 2244
    }
   },
   {
@@ -284,7 +284,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 58914
+    "tvlUsd": 57619
    }
   },
   {
@@ -299,7 +299,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 652310
+    "tvlUsd": 601572
    }
   },
   {
@@ -314,7 +314,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 535660
+    "tvlUsd": 467965
    }
   },
   {
@@ -329,7 +329,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 365749
+    "tvlUsd": 336855
    }
   },
   {
@@ -344,7 +344,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 343142
+    "tvlUsd": 315465
    }
   },
   {
@@ -359,7 +359,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 314823
+    "tvlUsd": 286125
    }
   },
   {
@@ -374,7 +374,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 81167
+    "tvlUsd": 75193
    }
   },
   {
@@ -389,7 +389,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 228393
+    "tvlUsd": 209585
    }
   },
   {
@@ -404,7 +404,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 195466
+    "tvlUsd": 178970
    }
   },
   {
@@ -419,7 +419,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 98678
+    "tvlUsd": 90244
    }
   },
   {
@@ -434,7 +434,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 85248
+    "tvlUsd": 80650
    }
   },
   {
@@ -464,7 +464,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 69711
+    "tvlUsd": 64396
    }
   },
   {
@@ -479,7 +479,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33563
+    "tvlUsd": 31547
    }
   },
   {
@@ -494,7 +494,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 33102
+    "tvlUsd": 30170
    }
   },
   {
@@ -509,7 +509,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 27544
+    "tvlUsd": 25103
    }
   },
   {
@@ -524,7 +524,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 19020
+    "tvlUsd": 17876
    }
   },
   {
@@ -539,7 +539,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 5113
+    "tvlUsd": 4799
    }
   },
   {
@@ -554,7 +554,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4641
+    "tvlUsd": 4482
    }
   },
   {
@@ -569,7 +569,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 3417
+    "tvlUsd": 3299
    }
   },
   {
@@ -584,7 +584,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1826
+    "tvlUsd": 1716
    }
   },
   {
@@ -599,7 +599,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 1215
+    "tvlUsd": 1142
    }
   },
   {
@@ -614,7 +614,7 @@
    "onMainnet": true,
    "audits": 2,
    "metrics": {
-    "tvlUsd": 1020
+    "tvlUsd": 960
    }
   },
   {
@@ -629,7 +629,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 998
+    "tvlUsd": 891
    }
   },
   {
@@ -644,7 +644,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 813
+    "tvlUsd": 763
    }
   },
   {
@@ -659,7 +659,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 192
+    "tvlUsd": 181
    }
   },
   {
@@ -674,7 +674,7 @@
    "onMainnet": true,
    "audits": 0,
    "metrics": {
-    "tvlUsd": 4
+    "tvlUsd": 3
    }
   },
   {
